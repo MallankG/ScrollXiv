@@ -80,12 +80,20 @@ type Candidate = Paper & { embedding:string|null; quality:number }              
 
 ```ts
 type PaperIn = { id:string; version?:number; title:string; authors:string[]; abstract:string; summary?:string; topics?:string[];
-                 license?:string; code_url?:string; published_at:string; embedding?:string;
+                 license?:string; code_url?:string; published_at:string; featured_at?:string; embedding?:string;
                  votes?:number; comments?:number; stars?:number; similar?:[string, number][] }
 type VideoIn = { job_id?:string; worker?:string; paper_id:string; title:string; takeaway:string;
                  video_key:string; thumbnail_key:string; captions_key:string; duration:number; width:number; height:number;
                  storyboard:object; timeline:TimelineEntry[]; scenes:object[]; model:string; prompt_version:string }
 ```
+
+## Fresh date
+
+HF features papers days after they reach arXiv. A paper's **fresh date** is the later of `published_at` and `featured_at`. Today, This week, `age_hours` and the recommender's freshness all use it. `Paper` includes `featured_at: string|null`.
+
+Embeddings are `round(127 * unit vector)`, so similarity is the dot product divided by both lengths. Unrelated papers still score about 0.75, so do not show a "similar" paper below 0.80.
+
+`title` is clean text. `abstract` can contain simple LaTeX between dollar signs, which the app should show readably.
 
 ## Hot score
 

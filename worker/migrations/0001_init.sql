@@ -9,7 +9,8 @@ CREATE TABLE papers (
   topics TEXT NOT NULL DEFAULT '[]',  -- JSON array of ids from shared/topics.json
   license TEXT,
   code_url TEXT,
-  published_at TEXT NOT NULL,
+  published_at TEXT NOT NULL,         -- when it was submitted to arXiv
+  featured_at TEXT,                   -- when Hugging Face featured it, often days later
   added_at TEXT NOT NULL,
   embedding TEXT,                     -- base64 of 384 int8 values
   votes INTEGER NOT NULL DEFAULT 0,
@@ -105,8 +106,7 @@ CREATE TABLE events (
   device TEXT NOT NULL, paper_id TEXT NOT NULL,
   kind TEXT NOT NULL CHECK (kind IN ('impression','start','half','finish','skip','open_paper','open_sources','share','not_interested')),
   seconds REAL, created_at TEXT NOT NULL
-);
-CREATE INDEX events_created ON events(created_at);
+);                                    -- no index: it would double the writes, and ids are already in time order
 
 CREATE TABLE reports (
   id INTEGER PRIMARY KEY AUTOINCREMENT,

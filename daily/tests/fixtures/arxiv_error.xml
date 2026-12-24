@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <opensearch:totalResults xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">1</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/api/errors#max_results_must_be_an_integer</id>
+    <title>Error</title>
+    <summary>max_results must be an integer</summary>
+    <updated>2026-12-24T00:00:00-05:00</updated>
+  </entry>
+</feed>
