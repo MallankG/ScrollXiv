@@ -1,0 +1,16 @@
+[
+ {"id":"language-models","label":"Language models","keywords":["language model","llm","transformer","pretraining","tokeniz","instruction tuning"],"arxiv":["cs.CL"]},
+ {"id":"reasoning","label":"Reasoning","keywords":["reasoning","chain-of-thought","chain of thought","math problem","theorem","planning"],"arxiv":[]},
+ {"id":"agents","label":"Agents","keywords":["agent","tool use","tool-use","harness","computer use","multi-agent"],"arxiv":["cs.MA"]},
+ {"id":"vision","label":"Computer vision","keywords":["image","visual","segmentation","object detection","vision"],"arxiv":["cs.CV"]},
+ {"id":"generative-media","label":"Image and video generation","keywords":["diffusion","image generation","video generation","text-to-image","flow matching","generative model"],"arxiv":[]},
+ {"id":"3d","label":"3D and graphics","keywords":["3d","mesh","gaussian splatting","nerf","rendering","point cloud"],"arxiv":["cs.GR"]},
+ {"id":"robotics","label":"Robotics","keywords":["robot","humanoid","manipulation","locomotion","embodied"],"arxiv":["cs.RO"]},
+ {"id":"reinforcement-learning","label":"Reinforcement learning","keywords":["reinforcement learning","reward","policy optimization","rlhf","bandit"],"arxiv":[]},
+ {"id":"audio","label":"Speech and audio","keywords":["speech","audio","music","text-to-speech","speaker"],"arxiv":["cs.SD","eess.AS"]},
+ {"id":"efficiency","label":"Fast and small models","keywords":["quantization","inference","distillation","sparse","efficient","kv cache","mixture-of-experts","mixture of experts"],"arxiv":["cs.DC","cs.AR"]},
+ {"id":"safety","label":"Safety and trust","keywords":["safety","alignment","jailbreak","interpretability","bias","privacy","unlearning","hallucination"],"arxiv":["cs.CR","cs.CY"]},
+ {"id":"evaluation","label":"Benchmarks and data","keywords":["benchmark","dataset","evaluation","leaderboard"],"arxiv":[]},
+ {"id":"science","label":"AI for science","keywords":["protein","molecul","medical","clinical","physics","chemistry","biolog","weather","pde"],"arxiv":["q-bio.BM","physics.comp-ph"]},
+ {"id":"theory","label":"Learning theory","keywords":["convergence","generalization bound","scaling law","optimizer","gradient descent","theoretical"],"arxiv":["cs.LG","stat.ML"]}
+]
