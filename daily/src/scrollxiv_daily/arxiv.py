@@ -1,9 +1,14 @@
 """The newest arXiv papers in our categories. At most one request every 3 seconds, one connection."""
 
+import fcntl
 import logging
 import re
+import time
 import xml.etree.ElementTree as ET
+from collections.abc import Iterator
+from contextlib import contextmanager
 from datetime import date, timedelta
+from pathlib import Path
 from urllib.parse import urlencode
 
 from .cache import RawCache
@@ -15,6 +20,9 @@ log = logging.getLogger(__name__)
 BASE = "https://export.arxiv.org/api/query"
 PAUSE = 3.1  # seconds between requests, arXiv asks for 3
 PAGE = 200
+# The video generator uses the same file, see Throttle in generator/scrollxiv_gen/pipeline/fetch.py
+LOCK = Path.home() / ".cache" / "scrollxiv" / "arxiv.lock"
+_sleep = time.sleep
 _NS = {
     "a": "http://www.w3.org/2005/Atom",
     "x": "http://arxiv.org/schemas/atom",
@@ -82,12 +90,36 @@ def query_url(categories: list[str], today: date, days: int, start: int, size: i
     )
 
 
+@contextmanager
+def _turn() -> Iterator[None]:
+    """Only one program on this computer asks arXiv at a time, 3 seconds after the last one finished."""
+    LOCK.parent.mkdir(parents=True, exist_ok=True)
+    with open(LOCK, "a+") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)  # held until the file is closed
+        f.seek(0)
+        try:
+            last = float(f.read() or 0)
+        except ValueError:
+            last = 0.0
+        wait = min(last + PAUSE - time.time(), PAUSE)
+        if wait > 0:
+            _sleep(wait)
+        try:
+            yield
+        finally:
+            f.seek(0)
+            f.truncate()
+            f.write(str(time.time()))
+            f.flush()
+
+
 def _page(http: Http, cache: RawCache, url: str, start: int) -> tuple[list[Paper], int]:
     body = cache.get(url)
     if body is not None:
         return parse(body)
     for _ in range(3):
-        body = http.request("GET", url).content
+        with _turn():
+            body = http.request("GET", url).content
         found, total = parse(body)
         if found or start >= total:
             cache.put(url, body)

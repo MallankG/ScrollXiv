@@ -7,7 +7,7 @@ import httpx
 import numpy as np
 import pytest
 
-from scrollxiv_daily import topics
+from scrollxiv_daily import arxiv, topics
 from scrollxiv_daily.http import Http
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -18,6 +18,15 @@ TOPICS_FILE = Path(__file__).parents[2] / "shared" / "topics.json"
 def clean_environment(monkeypatch):
     for name in ("WORKER_TOKEN", "SCROLLXIV_API"):
         monkeypatch.delenv(name, raising=False)
+
+
+@pytest.fixture(autouse=True)
+def arxiv_waits(monkeypatch, tmp_path):
+    """The lock is in the test's own folder. Returns the waits, which take no time."""
+    waits = []
+    monkeypatch.setattr(arxiv, "LOCK", tmp_path / "lock" / "arxiv.lock")
+    monkeypatch.setattr(arxiv, "_sleep", waits.append)
+    return waits
 
 
 @pytest.fixture

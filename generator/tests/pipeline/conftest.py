@@ -16,6 +16,7 @@ import httpx
 import pytest
 
 from scrollxiv_gen import render
+from scrollxiv_gen.pipeline import fetch
 from scrollxiv_gen.pipeline.config import Settings
 from scrollxiv_gen.pipeline.fetch import Downloader, Throttle, fetch_paper
 from scrollxiv_gen.pipeline.llm import FakeLLM, Request
@@ -201,6 +202,7 @@ def arxiv(overrides: dict[str, tuple[int, bytes]] | None = None) -> Callable[[ht
         "/html/": (200, (FIXTURES / f"{PAPER_ID}.html").read_bytes()),
         "/pdf/": (404, b""),
         "/api/papers/": (404, b"{}"),
+        f"huggingface.co/papers/{PAPER_ID}.md": (404, b""),
     } | (overrides or {})
 
     def answer(request: httpx.Request) -> httpx.Response:
@@ -210,6 +212,13 @@ def arxiv(overrides: dict[str, tuple[int, bytes]] | None = None) -> Callable[[ht
         raise AssertionError(f"unexpected address {request.url}")
 
     return answer
+
+
+@pytest.fixture(autouse=True)
+def own_arxiv_lock(monkeypatch: pytest.MonkeyPatch, tmp_path: Path, request: pytest.FixtureRequest) -> None:
+    if request.module.__name__.endswith("test_live"):
+        return  # it asks the real arXiv, so the 3 seconds have to count between tests too
+    monkeypatch.setattr(fetch, "ARXIV_LOCK", tmp_path / "home" / "arxiv.lock")
 
 
 @pytest.fixture
@@ -227,7 +236,7 @@ def downloader(tmp_path: Path) -> Callable[..., Downloader]:
     def build(overrides: dict[str, tuple[int, bytes]] | None = None, name: str = "dl") -> Downloader:
         throttle = Throttle(tmp_path / "arxiv.lock", sleep=lambda _: None)
         client = httpx.Client(transport=httpx.MockTransport(arxiv(overrides)))
-        return Downloader(tmp_path / name, client=client, throttle=throttle)
+        return Downloader(tmp_path / name, client=client, throttle=throttle, sleep=lambda _: None)
 
     return build
 

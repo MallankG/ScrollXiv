@@ -15,6 +15,7 @@ from urllib.parse import quote, urlsplit
 import httpx
 
 from .errors import ApiError, ConfigError, LeaseLost, PipelineError
+from .excerpt import excerpt
 from .run import VideoPackage
 
 LEASE_SECONDS = 900
@@ -159,7 +160,7 @@ def publish(
     timeline = [t.model_dump() for t in result.timeline]
     for entry in timeline:
         for source in entry["sources"]:
-            source["text"] = source["text"][:300]
+            source["text"] = excerpt(entry["say"], source["text"])
     body: dict[str, Any] = {
         "paper_id": package.paper_id,
         "title": package.storyboard.title,

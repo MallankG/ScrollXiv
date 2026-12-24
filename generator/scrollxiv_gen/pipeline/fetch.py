@@ -1,4 +1,4 @@
-"""Get a paper as numbered passages: arXiv's HTML first, then the PDF, then only the abstract."""
+"""Get a paper as numbered passages: arXiv's HTML, its PDF, the copy at Hugging Face, or only the abstract."""
 
 from __future__ import annotations
 
@@ -10,6 +10,7 @@ import json
 import re
 import time
 from collections.abc import Callable, Iterator
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Literal
 
@@ -18,6 +19,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 from pydantic import BaseModel
 
 from ..schema import PaperText, Passage
+from . import markdown
 from .errors import FetchError
 from .untrusted import clean
 
@@ -26,8 +28,14 @@ ARXIV_OAI = "https://oaipmh.arxiv.org/oai"
 ARXIV_HTML = "https://arxiv.org/html"
 ARXIV_PDF = "https://export.arxiv.org/pdf"
 HF_PAPERS = "https://huggingface.co/api/papers"
+HF_MARKDOWN = "https://huggingface.co/papers"
+
+# The daily job uses the same file, see daily/src/scrollxiv_daily/arxiv.py
+ARXIV_LOCK = Path.home() / ".cache" / "scrollxiv" / "arxiv.lock"
 
 SECONDS_BETWEEN = 3.0
+RETRY_WAITS = (5.0, 20.0)  # seconds before the second and third try
+LONGEST_WAIT = 60.0
 KEEP_SECONDS = 24 * 3600
 MAX_BYTES = 40_000_000
 MAX_PAGES = 80
@@ -40,7 +48,7 @@ _OLD_ID = re.compile(r"[a-z-]+(?:\.[A-Z]{2})?/\d{7}")
 
 class Fetched(BaseModel):
     paper: PaperText
-    source: Literal["html", "pdf", "abstract"]
+    source: Literal["html", "pdf", "huggingface", "abstract"]
     notes: list[str] = []
 
     @property
@@ -99,6 +107,25 @@ class Throttle:
                 f.flush()
 
 
+class _TryAgain(FetchError):
+    """The server is busy or the connection broke. `wait` is what the server asked for."""
+
+    def __init__(self, message: str, wait: float = 0.0) -> None:
+        super().__init__(message, temporary=True)
+        self.wait = wait
+
+
+def _retry_after(r: httpx.Response) -> float:
+    raw = r.headers.get("retry-after", "").strip()
+    if raw.isdigit():
+        return float(raw)
+    try:
+        when = parsedate_to_datetime(raw)
+    except ValueError:
+        return 0.0
+    return max(0.0, when.timestamp() - time.time())
+
+
 class Downloader:
     def __init__(
         self,
@@ -107,10 +134,12 @@ class Downloader:
         throttle: Throttle | None = None,
         now: Callable[[], float] = time.time,
         hf_token: str | None = None,
+        sleep: Callable[[float], None] = time.sleep,
     ) -> None:
         self.cache = cache_dir / "papers"
-        self.throttle = throttle or Throttle(cache_dir / "arxiv.lock")
-        self._now = now
+        self.throttle = throttle or Throttle(ARXIV_LOCK)
+        self._now, self._sleep = now, sleep
+        self._down: set[str] = set()  # hosts that failed three times in a row
         self._hf_token = hf_token
         self.client = client or httpx.Client(
             timeout=60, follow_redirects=True, headers={"User-Agent": "scrollxiv-gen/0.1 (paper explainer)"}
@@ -123,16 +152,27 @@ class Downloader:
             if self._now() - path.stat().st_mtime < KEEP_SECONDS:
                 return path.read_bytes()
         host = httpx.URL(url).host
-        if host.endswith("arxiv.org"):
-            with self.throttle.turn():
-                body = self._download(url, host)
-        else:
-            body = self._download(url, host)
+        body = self._patiently(url, host)
         path.parent.mkdir(parents=True, exist_ok=True)
         temp = path.with_suffix(".part")
         temp.write_bytes(body)
         temp.replace(path)
         return body
+
+    def _patiently(self, url: str, host: str) -> bytes:
+        waits = () if host in self._down else RETRY_WAITS
+        for wait in (*waits, None):
+            try:
+                with self.throttle.turn() if host.endswith("arxiv.org") else contextlib.nullcontext():
+                    body = self._download(url, host)
+                self._down.discard(host)
+                return body
+            except _TryAgain as error:
+                if wait is None or error.wait > LONGEST_WAIT:
+                    self._down.add(host)
+                    raise
+                self._sleep(max(wait, error.wait))  # other programs may use arXiv meanwhile
+        raise AssertionError("unreachable")
 
     def _download(self, url: str, host: str) -> bytes:
         headers = {}
@@ -140,6 +180,8 @@ class Downloader:
             headers["Authorization"] = f"Bearer {self._hf_token}"
         try:
             with self.client.stream("GET", url, headers=headers) as r:
+                if r.status_code in (408, 425, 429) or r.status_code >= 500:
+                    raise _TryAgain(f"{host} answered {r.status_code}", _retry_after(r))
                 if r.status_code != 200:
                     raise FetchError(f"{host} answered {r.status_code}", r.status_code not in (404, 410))
                 body = bytearray()
@@ -148,8 +190,10 @@ class Downloader:
                     if len(body) > MAX_BYTES:
                         raise FetchError(f"the file from {host} is larger than {MAX_BYTES // 1_000_000} MB")
                 return bytes(body)
+        except httpx.ProxyError as error:  # this network does not allow the host, so waiting is useless
+            raise FetchError(f"could not reach {host} (ProxyError)", temporary=True) from error
         except httpx.HTTPError as error:
-            raise FetchError(f"could not reach {host} ({type(error).__name__})", temporary=True) from error
+            raise _TryAgain(f"could not reach {host} ({type(error).__name__})") from error
 
 
 # --- facts about the paper -------------------------------------------------
@@ -498,6 +542,25 @@ def passages_from_pages(pages: list[str]) -> list[Passage]:
     return out
 
 
+# --- Markdown from Hugging Face --------------------------------------------
+
+
+def parse_markdown(body: bytes) -> tuple[_Meta | None, list[Passage]]:
+    text = body.decode("utf-8", errors="replace")
+    if re.match(r"\s*<(?:!doctype|html)\b", text, re.I):  # an error page
+        return None, []
+    title, abstract, found = markdown.read(text)
+    passages: list[Passage] = []
+    counts: dict[str, int] = {}
+    for passage_id, section, long in found:
+        prefix = passage_id.rsplit(".", 1)[0]
+        for piece in _pieces(long):
+            counts[prefix] = n = counts.get(prefix, 0) + 1
+            passages.append(Passage(id=f"{prefix}.p{n}", section=section, text=piece))
+    meta = _Meta(title=title, authors=[], abstract=abstract) if title and abstract else None
+    return meta, passages
+
+
 # --- all together ----------------------------------------------------------
 
 
@@ -513,7 +576,7 @@ def fetch_paper(text_id: str, get: Downloader) -> Fetched:
 
     passages: list[Passage] = []
     busy = False
-    source: Literal["html", "pdf", "abstract"] = "abstract"
+    source: Literal["html", "pdf", "huggingface", "abstract"] = "abstract"
     try:
         page_meta, found = parse_html(get.get(f"{ARXIV_HTML}/{asked}"))
         meta = meta or page_meta
@@ -534,12 +597,30 @@ def fetch_paper(text_id: str, get: Downloader) -> Fetched:
         except FetchError as error:
             notes.append(f"PDF version: {error}")
             busy = busy or error.temporary
+    if not passages:
+        try:
+            body = get.get(f"{HF_MARKDOWN}/{paper_id}.md")
+            page_meta, found = parse_markdown(body)
+            meta = meta or page_meta
+            if _body_size(found) >= ENOUGH_TEXT:
+                passages, source = found, "huggingface"
+                has = markdown.web_version(body.decode("utf-8", errors="replace"), paper_id)
+                notes.append("the text came from Hugging Face")
+                if version and has != version:
+                    notes.append(f"this may not be version {version}: Hugging Face has v{has or '?'}")
+                version = has or version
+            else:
+                notes.append("Hugging Face has too little text")
+        except FetchError as error:
+            notes.append(f"Hugging Face text: {error}")
+            busy = busy or error.temporary
     if meta is None:
-        raise FetchError(f"Could not find paper {paper_id}. " + "; ".join(notes))
+        raise FetchError(f"Could not find paper {paper_id}. " + "; ".join(notes), temporary=busy)
     if source == "abstract" and busy:
         # The full text exists or may exist. A poorer video would stay, so wait instead.
         raise FetchError(
-            f"arXiv is not answering, try paper {paper_id} later. " + "; ".join(notes), temporary=True
+            f"The full text is not available now, try paper {paper_id} later. " + "; ".join(notes),
+            temporary=True,
         )
     if source == "abstract":
         notes.append("only the abstract could be read, so the video can only cover what the abstract says")

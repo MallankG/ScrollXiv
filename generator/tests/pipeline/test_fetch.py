@@ -1,3 +1,4 @@
+import fcntl
 import itertools
 import json
 import multiprocessing
@@ -272,7 +273,8 @@ def test_network_failure_has_a_plain_message(tmp_path: Path) -> None:
         raise httpx.ConnectError("boom")
 
     client = httpx.Client(transport=httpx.MockTransport(broken))
-    get = Downloader(tmp_path, client=client, throttle=Throttle(tmp_path / "l", sleep=lambda _: None))
+    throttle = Throttle(tmp_path / "l", sleep=lambda _: None)
+    get = Downloader(tmp_path, client=client, throttle=throttle, sleep=lambda _: None)
     with pytest.raises(FetchError, match=r"could not reach export\.arxiv\.org"):
         fetch_paper(PAPER_ID, get)
 
@@ -363,3 +365,152 @@ def test_failed_requests_count_too(tmp_path: Path, clock: Clock) -> None:
     with throttle.turn():
         pass
     assert clock.slept == [3.0]
+
+
+def test_the_lock_is_the_one_the_daily_job_uses(tmp_path: Path) -> None:
+    assert Downloader(tmp_path / "somewhere-else").throttle.path == fetch.ARXIV_LOCK
+    daily = Path(__file__).parents[3] / "daily" / "src" / "scrollxiv_daily" / "arxiv.py"
+    assert 'Path.home() / ".cache" / "scrollxiv" / "arxiv.lock"' in daily.read_text()
+    assert 'Path.home() / ".cache" / "scrollxiv" / "arxiv.lock"' in Path(fetch.__file__).read_text()
+
+
+# --- a server that is busy ---
+
+
+def answers(
+    tmp_path: Path, clock: Clock, *replies: httpx.Response | Exception
+) -> tuple[Downloader, list[str]]:
+    """Gives these replies one after the other, and repeats the last one."""
+    left, asked = list(replies), []
+
+    def answer(request: httpx.Request) -> httpx.Response:
+        asked.append(str(request.url))
+        reply = left.pop(0) if len(left) > 1 else left[0]
+        if isinstance(reply, Exception):
+            raise reply
+        return httpx.Response(reply.status_code, headers=reply.headers, content=reply.content)
+
+    client = httpx.Client(transport=httpx.MockTransport(answer))
+    throttle = Throttle(tmp_path / "l", sleep=lambda _: None)
+    return Downloader(tmp_path, client=client, throttle=throttle, sleep=clock.sleep), asked
+
+
+@pytest.mark.parametrize("problem", [httpx.Response(503), httpx.Response(429), httpx.ConnectError("boom")])
+def test_a_short_failure_is_tried_again(tmp_path: Path, clock: Clock, problem) -> None:
+    get, asked = answers(tmp_path, clock, problem, httpx.Response(200, content=b"paper"))
+    assert get.get("https://arxiv.org/html/1") == b"paper"
+    assert len(asked) == 2 and clock.slept == [5.0]
+
+
+def test_three_tries_and_then_one_each(tmp_path: Path, clock: Clock) -> None:
+    get, asked = answers(tmp_path, clock, httpx.Response(503))
+    for expected in (3, 4):
+        with pytest.raises(FetchError, match="answered 503") as error:
+            get.get("https://arxiv.org/html/1")
+        assert error.value.temporary and len(asked) == expected
+    assert clock.slept == [5.0, 20.0]
+
+
+def test_retry_after_is_respected(tmp_path: Path, clock: Clock) -> None:
+    busy = httpx.Response(429, headers={"Retry-After": "30"})
+    get, _ = answers(tmp_path, clock, busy, httpx.Response(200, content=b"paper"))
+    assert get.get("https://arxiv.org/html/1") == b"paper"
+    assert clock.slept == [30.0]
+
+
+@pytest.mark.parametrize(
+    "problem",
+    [
+        httpx.Response(429, headers={"Retry-After": "3600"}),
+        httpx.Response(404),
+        httpx.Response(403),
+        httpx.ProxyError("403 Forbidden"),
+    ],
+)
+def test_no_second_try_when_it_is_useless(tmp_path: Path, clock: Clock, problem) -> None:
+    get, asked = answers(tmp_path, clock, problem)
+    with pytest.raises(FetchError):
+        get.get("https://arxiv.org/html/1")
+    assert len(asked) == 1 and clock.slept == []
+
+
+def test_other_programs_can_use_arxiv_during_the_wait(tmp_path: Path) -> None:
+    free = []
+
+    def sleep(_: float) -> None:
+        with open(tmp_path / "l") as other:
+            fcntl.flock(other, fcntl.LOCK_EX | fcntl.LOCK_NB)  # raises if it is taken
+            free.append(True)
+
+    client = httpx.Client(transport=httpx.MockTransport(lambda _: httpx.Response(503)))
+    throttle = Throttle(tmp_path / "l", sleep=lambda _: None)
+    with pytest.raises(FetchError):
+        Downloader(tmp_path, client=client, throttle=throttle, sleep=sleep).get("https://arxiv.org/html/1")
+    assert free == [True, True]
+
+
+# --- the copy at Hugging Face ---
+
+HF_PAGE = f"huggingface.co/papers/{PAPER_ID}.md"
+SENTENCE = "The gate decides which layers a word needs, and that saves a lot of work in practice. "
+
+
+def hf_copy(version: str = "v3", paragraphs: int = 8) -> bytes:
+    return (
+        f"Title: Skipping Layers\n\nURL Source: https://arxiv.org/html/{PAPER_ID}\n\nMarkdown Content:\n"
+        "###### Abstract\n\nWe add a gate that skips layers.\n\n## 1 Introduction\n\n"
+        + (SENTENCE * 4 + "\n\n") * paragraphs
+        + f"See [Figure 1](https://arxiv.org/html/{PAPER_ID}{version}#S1.F1) for all of the details.\n\n"
+    ).encode()
+
+
+def test_hugging_face_text_comes_after_the_pdf(downloader) -> None:
+    lines = ["1 Introduction"] + [SENTENCE] * 40
+    pdf = {"/html/": (404, b""), "/pdf/": (200, make_pdf(lines)), HF_PAGE: (200, hf_copy())}
+    assert fetch_paper(PAPER_ID, downloader(pdf, name="a")).source == "pdf"
+    got = fetch_paper(PAPER_ID, downloader(pdf | {"/pdf/": (404, b"")}, name="b"))
+    assert got.source == "huggingface" and not got.abstract_only
+    assert got.paper.license and got.paper.version == 3
+    assert got.paper.passage("s1.p1").section == "1 Introduction"
+    assert any("came from Hugging Face" in n for n in got.notes)
+
+
+@pytest.mark.parametrize("status", [429, 503])
+def test_hugging_face_text_replaces_a_busy_arxiv(downloader, status: int) -> None:
+    down = dict.fromkeys(("/api/query", "/oai", "/html/", "/pdf/"), (status, b""))
+    got = fetch_paper(PAPER_ID, downloader(down | {HF_PAGE: (200, hf_copy())}))
+    assert got.source == "huggingface"
+    assert got.paper.title == "Skipping Layers" and got.paper.abstract == "We add a gate that skips layers."
+    assert got.paper.license is None and got.paper.version == 3
+
+
+def test_another_version_is_said(downloader) -> None:
+    pages = {"/html/": (404, b""), HF_PAGE: (200, hf_copy("v3"))}
+    got = fetch_paper(PAPER_ID + "v1", downloader(pages, name="a"))
+    assert got.paper.version == 3 and any("may not be version 1" in n for n in got.notes)
+    got = fetch_paper(PAPER_ID + "v3", downloader(pages, name="b"))
+    assert not any("may not be" in n for n in got.notes)
+
+
+@pytest.mark.parametrize("body", [b"", b"<!DOCTYPE html><p>Sorry</p>", hf_copy(paragraphs=1), b"\xff\xfe"])
+def test_a_useless_copy_leaves_only_the_abstract(downloader, body: bytes) -> None:
+    got = fetch_paper(PAPER_ID, downloader({"/html/": (404, b""), HF_PAGE: (200, body)}))
+    assert got.source == "abstract"
+
+
+def test_a_busy_hugging_face_does_not_lead_to_a_poorer_video(downloader) -> None:
+    with pytest.raises(FetchError, match="later") as error:
+        fetch_paper(PAPER_ID, downloader({"/html/": (404, b""), HF_PAGE: (429, b"")}))
+    assert error.value.temporary
+
+
+def test_long_paragraphs_from_hugging_face_are_split() -> None:
+    body = (
+        b"## Abstract\n\nShort.\n\n## 1. Method\n\n"
+        + (SENTENCE * 80).encode()
+        + b"\n\nThe last one is short.\n"
+    )
+    _, passages = fetch.parse_markdown(b"# Title\n\n" + body)
+    assert len(passages) >= 3 and max(len(p.text) for p in passages) <= fetch.LONGEST_PASSAGE
+    assert len({p.id for p in passages}) == len(passages)
+    assert " ".join(p.text for p in passages).count("The gate decides") == 80

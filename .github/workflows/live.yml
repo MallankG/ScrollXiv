@@ -1,0 +1,30 @@
+name: Real websites
+# Checks that arXiv and Hugging Face still answer the way we expect. Not part of the normal tests,
+# because a website being down is not a bug in a change.
+on:
+  schedule:
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: [.github/workflows/live.yml]
+permissions:
+  contents: read
+concurrency:
+  group: live
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Read four papers
+        run: uv sync --locked && uv run pytest tests/pipeline/test_live.py -s
+        working-directory: generator
+        env:
+          LIVE: "1"
+      - name: Collect two days of new papers, sending nothing
+        if: always()
+        run: uv sync --locked && uv run python -m scrollxiv_daily run --days 2 --dry-run --out papers.json && ls -l papers.json
+        working-directory: daily

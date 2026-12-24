@@ -821,7 +821,7 @@
      {
       "id": "abs.p1",
       "section": "Abstract",
-      "text": "… Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. …"
+      "text": "… Experiments on two machine translation tasks show these models to be superior in quality … We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing …"
      }
     ]
    },

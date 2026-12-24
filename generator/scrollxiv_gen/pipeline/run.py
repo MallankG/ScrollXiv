@@ -44,7 +44,7 @@ class VideoPackage(BaseModel):
     """Everything `publish` needs. Saved as video.json in the video's folder."""
 
     paper_id: str
-    source: Literal["html", "pdf", "abstract", "unknown"]
+    source: Literal["html", "pdf", "huggingface", "abstract", "unknown"]
     storyboard: Storyboard
     result: RenderResult
     model: str
@@ -189,14 +189,19 @@ class Maker:
         )
         for note in fetched.notes:
             self.say(f"   note: {note}")
-        kind = {"html": "web version", "pdf": "PDF", "abstract": "ABSTRACT ONLY"}[fetched.source]
+        kind = {
+            "html": "web version",
+            "pdf": "PDF",
+            "huggingface": "text from Hugging Face",
+            "abstract": "ABSTRACT ONLY",
+        }[fetched.source]
         self._done(saved, f"{fetched.paper.title} ({len(fetched.paper.passages)} passages, {kind})")
         return fetched
 
     def _finish(
         self,
         space: Workspace,
-        source: Literal["html", "pdf", "abstract"],
+        source: Literal["html", "pdf", "huggingface", "abstract"],
         paper: PaperText,
         script: _Script,
         calls_before: Counter[tuple[str, str]],

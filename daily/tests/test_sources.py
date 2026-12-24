@@ -1,4 +1,6 @@
+import fcntl
 import json
+import time
 from datetime import date
 
 import httpx
@@ -228,3 +230,38 @@ def test_arxiv_keeps_earlier_pages_when_a_later_one_fails(fake_http, cache):
         return good(request) if request.url.params["start"] == "0" else httpx.Response(500)
 
     assert len(arxiv.fetch(fake_http(reply, attempts=2), cache, ["cs.CL"], TODAY, 3, 600, ARXIV)) == 200
+
+
+def test_arxiv_shares_its_waiting_time_with_the_video_generator(fake_http, cache, arxiv_waits):
+    arxiv.LOCK.parent.mkdir()
+    arxiv.LOCK.write_text(str(time.time()))  # the generator has just finished a request
+    arxiv.fetch(fake_http(arxiv_server(5, [])), cache, ["cs.CL"], TODAY, 3, 600, ARXIV)
+    assert len(arxiv_waits) == 1 and 2 < arxiv_waits[0] <= arxiv.PAUSE
+    assert abs(time.time() - float(arxiv.LOCK.read_text())) < 5  # and the generator will wait for us
+
+
+@pytest.mark.parametrize("left", ["", "nonsense", "12.5"])
+def test_arxiv_does_not_wait_without_a_recent_request(fake_http, cache, arxiv_waits, left):
+    arxiv.LOCK.parent.mkdir()
+    arxiv.LOCK.write_text(left)
+    arxiv.fetch(fake_http(arxiv_server(5, [])), cache, ["cs.CL"], TODAY, 3, 600, ARXIV)
+    assert arxiv_waits == []
+
+
+def test_arxiv_holds_the_lock_during_the_request_and_frees_it_after_a_failure(fake_http, cache):
+    taken = []
+
+    def reply(request):
+        with open(arxiv.LOCK) as other:
+            try:
+                fcntl.flock(other, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                taken.append(True)
+        return httpx.Response(404)
+
+    with pytest.raises(HttpError):
+        arxiv.fetch(fake_http(reply), cache, ["cs.CL"], TODAY, 3, 600, ARXIV)
+    assert taken == [True]
+    with open(arxiv.LOCK) as other:
+        fcntl.flock(other, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        assert float(other.read()) > 0
