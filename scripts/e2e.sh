@@ -26,5 +26,6 @@ base="http://localhost:$port"
 for _ in $(seq 60); do curl -fs "$base/api/health" >/dev/null && break; sleep 1; done
 curl -fsS "$base/api/health" >/dev/null || { cat "$log"; exit 1; }
 
-SCROLLXIV_API="$base" WORKER_TOKEN="$token" node scripts/seed-demo.mjs
+(cd worker && npm run -s seed -- "$base" "$token")
+SCROLLXIV_API="$base" WORKER_TOKEN="$token" ADMIN_TOKEN="$admin" node scripts/load-demo.ts
 (cd web && BASE_URL="$base" ADMIN_TOKEN="$admin" npm run e2e:real)
