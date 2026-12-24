@@ -91,18 +91,18 @@ Workers and D1 on the free plan stop when the limit is reached. They do not send
 
 ## Part 2: try it on your computer
 
-You need Node 22 or newer. You do not need an account for this part.
+You need Node 22.18 or newer. You do not need an account for this part.
 
 Build the app:
 
 ```bash
-cd web && npm install && npm run build
+cd web && npm ci && npm run build
 ```
 
 Prepare the Worker and its local secrets:
 
 ```bash
-cd worker && npm install && cp .dev.vars.example .dev.vars
+cd worker && npm ci && cp .dev.vars.example .dev.vars
 ```
 
 Create the local database tables:
@@ -122,6 +122,14 @@ In a second terminal, add some real papers:
 ```bash
 cd worker && npm run seed:local
 ```
+
+Add the three demo videos. Run this in the main folder:
+
+```bash
+WORKER_TOKEN=dev-worker-token ADMIN_TOKEN=dev-admin-token node scripts/load-demo.ts
+```
+
+Reload the page and open **New Today, Videos**. You just did what the video maker does: files went to R2, rows went to D1, and the feed was built from the rows.
 
 Look inside the local database:
 
@@ -209,7 +217,13 @@ curl https://scrollxiv.yourname.workers.dev/api/health
 
 You should see `"ok":true`.
 
-**10. Let GitHub do it from now on.** This gives you automatic deploys and the daily paper update.
+**10. Add the demo videos to your real site.** Run this in the main folder, with your own address. It asks for your two tokens without showing them or saving them in your shell history:
+
+```bash
+read -rs "WORKER_TOKEN?WORKER_TOKEN: " && read -rs "ADMIN_TOKEN?ADMIN_TOKEN: " && export WORKER_TOKEN ADMIN_TOKEN && SCROLLXIV_API=https://scrollxiv.yourname.workers.dev node scripts/load-demo.ts
+```
+
+**11. Let GitHub do it from now on.** This gives you automatic deploys and the daily paper update. Both only run from the `main` branch.
 
 - In the Cloudflare dashboard, go to your API tokens and create one from the **Edit Cloudflare Workers** template. Add the permission **Account, D1, Edit**, and limit it to your account.
 - In the GitHub repo, open **Settings, Secrets and variables, Actions** and add these **secrets**: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`, `WORKER_TOKEN`, and `HF_TOKEN` (a free read token from Hugging Face).
@@ -249,6 +263,7 @@ SELECT paper_id, status, attempts, error FROM jobs ORDER BY priority DESC LIMIT 
 | Error 1101 | Our code crashed | `npx wrangler tail`, then repeat the action |
 | Error 1102 | Used more than the CPU limit | Do less work in that request |
 | 507 when uploading a video | The 8 GB guard | Reject or remove old videos |
+| Blank page on your computer after `npm run build` | The local server lost track of the new files | Stop `npm run dev` and start it again |
 | Old version still showing | The app is cached on your device | Close all tabs of the site and open it again |
 
 ## Part 6: exercises
@@ -258,8 +273,9 @@ SELECT paper_id, status, attempts, error FROM jobs ORDER BY priority DESC LIMIT 
 3. **Add a column.** Create a second migration that adds `note TEXT` to `papers`, and apply it locally.
 4. **Explain a query.** Put `EXPLAIN QUERY PLAN` in front of a feed query. Look for `USING INDEX`. `SCAN` means it reads every row.
 5. **Break it safely.** Put a wrong token in a request and trace, in the code, why you got a 401.
+6. **Follow one video.** In `/admin`, reject a demo video. Check its `status` in the `videos` table, then see that it left the feed.
 
-If you can do these five, you can say honestly that you have built and run something on Cloudflare.
+If you can do these six, you can say honestly that you have built and run something on Cloudflare.
 
 ## Read more, in this order
 

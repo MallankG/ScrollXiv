@@ -2,6 +2,8 @@
 
 ScrollXiv is reels for research. You swipe through short, vertical, animated videos that explain arXiv papers.
 
+**Status: version 1 is built and its automatic tests pass.** What is left needs your accounts, your Mac or real viewers. Those boxes are open in section 12.
+
 Updated 2026-12-24. Free limits and versions were checked that day. **Measured** means we ran a quick test on a 4-core machine with no GPU. **Estimate** means not tested yet.
 
 **Ground rules**
@@ -38,12 +40,12 @@ Accounts, comments, native mobile apps, other languages, instant video for any p
 
 ```
 GitHub Actions, short daily job
-   get new papers -> embed -> score -> build feed files
+   get new papers -> embed -> tag -> find similar
                               |
                               v
 Cloudflare (free) ----------------------------------
    Worker: website and API     D1: database and search
-   R2: videos and feed files
+   builds the feeds hourly    R2: video files
                 ^                        |
                 | upload                 v
 Your Mac: video maker              Viewer's browser
@@ -284,18 +286,21 @@ This is the most important part for quality.
 
 ## 9. Data
 
-| Table | Main columns |
-|---|---|
-| `papers` | arxiv_id, version, title, authors, abstract, summary, topics, license, code_url, published_at |
-| `papers_search` | full-text index over title, authors and abstract |
-| `paper_stats` | arxiv_id, date, votes, comments, stars, likes, saves, requests |
-| `similar` | arxiv_id, similar_id, score |
-| `videos` | arxiv_id, status, file, thumbnail, captions, sources, duration, model, prompt_version |
-| `jobs` | kind, arxiv_id, priority, status, attempts, locked_until, error |
-| `events` | anonymous session, arxiv_id, action, seconds watched, time |
-| `search_cache` | query, results, expires_at |
+Every video made is a row in `videos`, and rows are never deleted. The video feeds are built from the rows with status `published`. The MP4 files are in R2, because the database is limited to 500 MB.
 
-Embeddings are stored as files in R2, not in D1. Events are summed into `paper_stats` every day and deleted after 90 days.
+| Table | What it holds |
+|---|---|
+| `papers` | Title, authors, abstract, topics, dates, votes, stars, score, embedding |
+| `papers_search` | Full-text index for search |
+| `paper_stats` | One row a day per paper, to spot fast risers |
+| `similar` | The most similar papers for each paper |
+| `videos` | Status, files, captions, sources, storyboard, length, model |
+| `jobs` | Videos waiting to be made |
+| `media` | Every file in R2 and its size, for the 8 GB guard |
+| `reactions` | Likes, saves and requests, one per device |
+| `reports`, `events`, `search_cache` | Problem reports, anonymous watch events, saved search results |
+
+The exact columns are in `worker/migrations/0001_init.sql`, and every request and reply is in `docs/CONTRACTS.md`.
 
 | Route | Use |
 |---|---|
@@ -305,7 +310,7 @@ Embeddings are stored as files in R2, not in D1. Events are summed into `paper_s
 | `GET /api/papers/{id}` | Paper, video, sources and similar papers |
 | `GET /media/{file}` | Videos and thumbnails, with seeking |
 | `POST /api/events` | Batch of watch events |
-| `POST /api/papers/{id}/request` | Ask for a video, once per device |
+| `POST /api/papers/{id}/react` | Like, save or ask for a video, once per device |
 | `/api/admin/*` | Review, redo a scene, queue. Needs a secret token |
 | `/api/worker/*` | The Mac collects jobs and uploads results. Needs a different token |
 
@@ -326,12 +331,12 @@ The Mac always calls the server, never the other way round. So nothing on your h
 ```
 ScrollXiv/
   LICENSE  README.md  plan.md
-  docs/          PRODUCT.md, DESIGN.md, SECURITY.md
+  docs/          product, design, security, contracts, Cloudflare guide, video guide
   web/           React app: feed, search, saved, recommender
   worker/        Cloudflare Worker: API, media, database migrations
-  daily/         Python: fetch papers, embed, score, build feeds
-  generator/     Python: paper to video
-  kit/           Manim scene templates and layout checker
+  daily/         Python: fetch papers, embed, tag, find similar
+  generator/     Python: paper to video, scene templates, layout checker
+  demo/          three finished videos
   render-image/  locked-down Docker image
   evals/         test papers, scoring sheets, results
   .github/       tests, deploy, daily job
@@ -346,55 +351,55 @@ The feed now comes first, because paper cards make it useful before any video ex
 ### Phase 0: Setup
 
 - [x] Public repo and MIT license
-- [ ] Folders, tests, GitHub Actions, short versions of the three docs
+- [x] Folders, tests, GitHub Actions, short versions of the three docs
 - [ ] Free accounts: Cloudflare, Hugging Face, Google AI Studio, Z.ai
 - [ ] Write down the real free limits from each account
-- [ ] Render image with Manim, LaTeX and FFmpeg
+- [x] Render image with Manim, LaTeX and FFmpeg
 
-**Done when:** a blank site is live on `workers.dev`, and a vertical test scene renders inside the locked-down container.
+**Done when** (not checked yet): a blank site is live on `workers.dev`, and a vertical test scene renders inside the locked-down container.
 
 ### Phase 1: Papers, New Today and search
 
-- [ ] Daily job: fetch, embed, score, find similar papers, build feed files
-- [ ] Database and search, with the outside fallback
-- [ ] Swipeable paper cards, New Today tabs, search page, paper page
+- [x] Daily job: fetch, embed, score, find similar papers, build feed files
+- [x] Database and search, with the outside fallback
+- [x] Swipeable paper cards, New Today tabs, search page, paper page
 
-**Done when:** New Today refreshes by itself for 5 days in a row, and 18 of 20 test searches show the right paper in the top 3.
+**Done when** (not checked yet): New Today refreshes by itself for 5 days in a row, and 18 of 20 test searches show the right paper in the top 3.
 
 ### Phase 2: One great video, made by hand
 
-- [ ] Theme, screen zones, timing helper, first 5 templates
-- [ ] Voice, captions and joining
-- [ ] A vertical video for "Attention Is All You Need"
-- [ ] Reels player with loading ahead
+- [x] Theme, screen zones, timing helper, 17 templates
+- [x] Voice, captions and joining
+- [x] A vertical video for "Attention Is All You Need"
+- [x] Reels player with loading ahead
 
-**Done when:** you would happily share the video, and it plays smoothly on a real iPhone and a real Android phone.
+**Done when** (not checked yet): you would happily share the video, and it plays smoothly on a real iPhone and a real Android phone.
 
 ### Phase 3: Automatic videos
 
-- [ ] All nine steps, with step caching and resume
-- [ ] Layout checker, fix loop, fallback scenes
-- [ ] Model switcher that respects daily limits
-- [ ] Review screen
+- [x] All nine steps, with step caching and resume
+- [x] Layout checker, fix loop, fallback scenes
+- [x] Model switcher that respects daily limits
+- [x] Review screen
 
-**Done when:** at least 8 of 10 varied papers become a finished video with no manual edits.
+**Done when** (not checked yet): at least 8 of 10 varied papers become a finished video with no manual edits.
 
 ### Phase 4: Recommendation engine
 
-- [ ] Topic picker, action tracking, scoring in the browser
-- [ ] Variety rules, surprise items, "why am I seeing this?"
-- [ ] Replay test against the "most popular" list
+- [x] Topic picker, action tracking, scoring in the browser
+- [x] Variety rules, surprise items, "why am I seeing this?"
+- [x] Replay test against the "most popular" list
 
-**Done when:** in tests with 5 made-up viewers with different tastes, at least 7 of each viewer's first 10 items fit their interests, and no repeats appear.
+**Done when** (not checked yet): in tests with 5 made-up viewers with different tastes, at least 7 of each viewer's first 10 items fit their interests, and no repeats appear.
 
 ### Phase 5: Quality and launch
 
 - [ ] Score 20 test papers with section 13
-- [ ] Caching checks, offline mode, storage guard, report and removal forms
-- [ ] Alerts by GitHub issue when the daily job fails
-- [ ] README and demo video
+- [x] Caching checks, offline mode, storage guard, report and removal forms
+- [x] Alerts by GitHub issue when the daily job fails
+- [x] README and three demo videos
 
-**Done when:** it runs for 7 days with no manual fixes other than approving videos, publishes at least 1 video a day, and the bill is $0.
+**Done when** (not checked yet): it runs for 7 days with no manual fixes other than approving videos, publishes at least 1 video a day, and the bill is $0.
 
 ### Later
 
