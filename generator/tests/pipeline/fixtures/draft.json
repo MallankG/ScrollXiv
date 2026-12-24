@@ -1,0 +1,292 @@
+{
+ "title": "Skip the layers you do not need",
+ "one_idea": "A small gate lets a language model skip layers for easy words.",
+ "takeaway": "Easy words need less thinking, and a tiny gate can learn which ones.",
+ "scenes": [
+  {
+   "purpose": "hook",
+   "template": "HookQuestion",
+   "params": {
+    "question": "Why think hard about the word “the”?",
+    "emphasis": [
+     "think hard"
+    ]
+   },
+   "beats": [
+    {
+     "say": "Read this sentence, and notice how little effort the small words take you.",
+     "show": "",
+     "sources": [
+      "s1.p1"
+     ]
+    },
+    {
+     "say": "A language model does not get that break, because it works equally hard on every word.",
+     "show": "",
+     "sources": [
+      "s1.p1"
+     ]
+    },
+    {
+     "say": "So what if a model could learn when to stop thinking and simply move on?",
+     "show": "",
+     "sources": [
+      "s1.p2"
+     ]
+    }
+   ]
+  },
+  {
+   "purpose": "problem",
+   "template": "NeuralNet",
+   "params": {
+    "title": "Every word visits every layer",
+    "layers": [
+     3,
+     5,
+     5,
+     3
+    ],
+    "steps": [
+     "build",
+     "forward"
+    ]
+   },
+   "beats": [
+    {
+     "say": "A transformer is a tall stack of layers, and each word is passed through all of them.",
+     "show": "",
+     "sources": [
+      "s1.p1"
+     ]
+    },
+    {
+     "say": "Hard words really need that, since their meaning keeps changing on the way up.",
+     "show": "",
+     "sources": [
+      "s1.p1"
+     ]
+    },
+    {
+     "say": "But easy words rarely change after the early layers, so most of that later work is wasted.",
+     "show": "",
+     "sources": [
+      "s1.p1"
+     ]
+    }
+   ]
+  },
+  {
+   "purpose": "idea",
+   "template": "FlowDiagram",
+   "params": {
+    "title": "A gate before each layer",
+    "nodes": [
+     {
+      "id": "w",
+      "label": "Word"
+     },
+     {
+      "id": "g",
+      "label": "Gate",
+      "detail": "is this layer needed?",
+      "role": "math"
+     },
+     {
+      "id": "l",
+      "label": "Layer",
+      "role": "main"
+     },
+     {
+      "id": "n",
+      "label": "Next gate",
+      "role": "result"
+     }
+    ],
+    "edges": [
+     {
+      "source": "w",
+      "target": "g"
+     },
+     {
+      "source": "g",
+      "target": "l",
+      "label": "needed"
+     },
+     {
+      "source": "g",
+      "target": "n",
+      "label": "skip"
+     },
+     {
+      "source": "l",
+      "target": "n"
+     }
+    ]
+   },
+   "beats": [
+    {
+     "say": "The authors put a small gate in front of every layer, like a guard at a door.",
+     "show": "",
+     "sources": [
+      "s2.p1"
+     ]
+    },
+    {
+     "say": "The gate looks at the word and gives it a score between zero and one.",
+     "show": "",
+     "sources": [
+      "s2.p1"
+     ]
+    },
+    {
+     "say": "If the score is below one half, the word skips the layer and moves on unchanged.",
+     "show": "",
+     "sources": [
+      "s2.p2"
+     ]
+    },
+    {
+     "say": "If the score is higher, the layer does its usual work on that word.",
+     "show": "",
+     "sources": [
+      "s2.p2"
+     ]
+    }
+   ]
+  },
+  {
+   "purpose": "idea",
+   "template": "BeforeAfter",
+   "params": {
+    "title": "Why the gate learns to skip",
+    "before": {
+     "label": "No penalty",
+     "points": [
+      "The gate stays open",
+      "Nothing is saved"
+     ]
+    },
+    "after": {
+     "label": "Small penalty",
+     "points": [
+      "Skips when it can",
+      "Works when it must"
+     ]
+    }
+   },
+   "beats": [
+    {
+     "say": "Left alone, the gate would just stay open all the time, and nothing would be saved.",
+     "show": "",
+     "sources": [
+      "s2.p4"
+     ]
+    },
+    {
+     "say": "So during training, the model pays a small penalty each time it uses a layer.",
+     "show": "",
+     "sources": [
+      "s2.p3"
+     ]
+    },
+    {
+     "say": "That pushes it to skip whenever skipping does not hurt the final answer.",
+     "show": "",
+     "sources": [
+      "s2.p3"
+     ]
+    }
+   ]
+  },
+  {
+   "purpose": "result",
+   "template": "BarCompare",
+   "params": {
+    "title": "Translation quality",
+    "bars": [
+     {
+      "label": "Full model",
+      "value": 28.1
+     },
+     {
+      "label": "With gates",
+      "value": 28.4,
+      "role": "result"
+     }
+    ],
+    "unit": "BLEU",
+    "decimals": 1,
+    "callout": "41.8% less compute"
+   },
+   "beats": [
+    {
+     "say": "They tested it on translating English into German, against the full model.",
+     "show": "",
+     "sources": [
+      "s3.p1"
+     ]
+    },
+    {
+     "say": "The full model scores twenty-eight point one on a standard translation test.",
+     "show": "",
+     "sources": [
+      "s3.p1"
+     ]
+    },
+    {
+     "say": "The gated model scores twenty-eight point four, so quality did not drop.",
+     "show": "",
+     "sources": [
+      "s3.p1"
+     ]
+    },
+    {
+     "say": "And it got there with about forty-two percent less compute than before.",
+     "show": "",
+     "sources": [
+      "s3.p1"
+     ]
+    }
+   ]
+  },
+  {
+   "purpose": "limits",
+   "template": "EndCard",
+   "params": {
+    "takeaway": "Easy words need less thinking",
+    "emphasis": [
+     "less thinking"
+    ],
+    "limits": [
+     "Tested on translation only",
+     "Very small models gained nothing"
+    ]
+   },
+   "beats": [
+    {
+     "say": "There are limits, because the authors tested translation only, on two language pairs.",
+     "show": "",
+     "sources": [
+      "s4.p1"
+     ]
+    },
+    {
+     "say": "Very small models gained nothing, and nobody knows yet whether it helps on long documents.",
+     "show": "",
+     "sources": [
+      "s4.p1"
+     ]
+    },
+    {
+     "say": "Still, the lesson is easy to remember, not every word deserves the same amount of thinking.",
+     "show": "",
+     "sources": [
+      "s1.p1",
+      "s3.p5"
+     ]
+    }
+   ]
+  }
+ ]
+}

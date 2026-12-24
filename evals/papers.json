@@ -1,0 +1,105 @@
+{
+ "note": "Ids and titles were checked against https://huggingface.co/api/papers/<id> on 2026-12-24.",
+ "papers": [
+  {
+   "id": "1706.03762",
+   "title": "Attention Is All You Need",
+   "why": "Method, very well known. Any mistake is easy to spot, and it is our handmade comparison."
+  },
+  {
+   "id": "1512.03385",
+   "title": "Deep Residual Learning for Image Recognition",
+   "why": "Vision method built on one simple picture: the shortcut around a layer."
+  },
+  {
+   "id": "2106.09685",
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "why": "The idea is matrix shapes. Tests whether the right template is chosen."
+  },
+  {
+   "id": "2006.11239",
+   "title": "Denoising Diffusion Probabilistic Models",
+   "why": "Heavy on formulas. Tests turning symbols into spoken words."
+  },
+  {
+   "id": "2003.08934",
+   "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+   "why": "3D and spatial. Our flat templates do not fit well, so custom scenes are likely."
+  },
+  {
+   "id": "2305.18290",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "why": "A mathematical argument more than a picture. Easy to oversimplify until it is wrong."
+  },
+  {
+   "id": "1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "why": "An algorithm with a proof, from 2014. Older source files are harder to read."
+  },
+  {
+   "id": "1803.03635",
+   "title": "The Lottery Ticket Hypothesis: Finding Sparse, Trainable Neural Networks",
+   "why": "A hypothesis with experiments. Tests careful wording: suggested, not proven."
+  },
+  {
+   "id": "2304.15004",
+   "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+   "why": "Argues against an earlier claim. Tests keeping apart who claims what."
+  },
+  {
+   "id": "1911.01547",
+   "title": "On the Measure of Intelligence",
+   "why": "Long essay and definition with few results. Tests papers without a headline number."
+  },
+  {
+   "id": "2009.03300",
+   "title": "Measuring Massive Multitask Language Understanding",
+   "why": "A benchmark. The story is a set of tests and how models did, not a method."
+  },
+  {
+   "id": "2303.18223",
+   "title": "A Survey of Large Language Models",
+   "why": "A very long survey. Tests cutting the text and choosing one idea."
+  },
+  {
+   "id": "2205.14135",
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "why": "Computer systems and hardware. Many speed numbers with different conditions."
+  },
+  {
+   "id": "2212.04356",
+   "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+   "why": "Audio. Large units such as hundreds of thousands of hours."
+  },
+  {
+   "id": "2402.17764",
+   "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits",
+   "why": "Short paper where numbers are the idea, including 1.58 said aloud."
+  },
+  {
+   "id": "2501.12948",
+   "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+   "why": "Long report on several models. Easy to credit a result to the wrong one."
+  },
+  {
+   "id": "1602.03837",
+   "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+   "why": "Physics, not computing. Uncertain values, units, and hundreds of authors."
+  },
+  {
+   "id": "2612.39322",
+   "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+   "why": "New and very specialised. Tests explaining a narrow topic to outsiders."
+  },
+  {
+   "id": "2612.37769",
+   "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+   "why": "New applied paper that is not mainly about language models. Everyday subject."
+  },
+  {
+   "id": "2612.28568",
+   "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+   "why": "New small measurement on one website. The limits matter more than the result."
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "one_idea": "A small gate lets a language model skip layers for easy words.",
+ "why_it_matters": "Models waste work on easy words.",
+ "how_it_works": [
+  "read the word",
+  "score it",
+  "skip or use the layer"
+ ],
+ "analogy": "",
+ "key_results": [
+  {
+   "claim": "28.4 BLEU with 41.8% less compute",
+   "passage": "s3.p1"
+  }
+ ],
+ "limits": [
+  {
+   "claim": "Only two language pairs were tested",
+   "passage": "s4.p1"
+  }
+ ],
+ "formula": {
+  "tex": "g=\\sigma(w h)",
+  "spoken": "a score from the word",
+  "passage": "s2.p2"
+ },
+ "passages": [
+  "s1.p1",
+  "s1.p2",
+  "s2.p1",
+  "s2.p2",
+  "s2.p3",
+  "s2.p4",
+  "s3.p1",
+  "s3.p4",
+  "s3.p5",
+  "s4.p1"
+ ]
+}

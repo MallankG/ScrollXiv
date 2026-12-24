@@ -74,7 +74,7 @@ type Candidate = Paper & { embedding:string|null; quality:number }              
 | `POST /api/worker/papers` | `{papers:[PaperIn]}`, max 50. Insert or update. Never erases a field that is sent as null or left out |
 | `POST /api/worker/refresh` | recompute `stars_gained` and `hot`, total up events, queue the most wanted papers, clean old rows, drop the cached candidates. Also runs hourly from a cron trigger |
 | `POST /api/worker/jobs/claim` | `{worker, lease_seconds}` returns `{job}` or `{job:null}`. Expired leases can be claimed again. Fails for good after 3 attempts |
-| `POST /api/worker/jobs/:id/heartbeat` · `/fail` | `{worker, lease_seconds}` · `{worker, error, retry_at?}`. With `retry_at` (model limits) the attempt is not counted |
+| `POST /api/worker/jobs/:id/heartbeat` · `/fail` | `{worker, lease_seconds}` · `{worker, error, retry_at?, permanent?}`. With `retry_at` (model limits) the attempt is not counted. With `permanent` (a person must look) it is not tried again |
 | `PUT /api/worker/media/:key` | raw body, needs `Content-Length`. Key: `<sha256 first 32>.(mp4\|jpg\|vtt)`. Refuses with 507 when storage would pass `MAX_STORAGE_BYTES` (8 GB) after evicting the least-watched published videos of papers older than 30 days |
 | `POST /api/worker/videos` | `VideoIn`. Stores the video in the database as `needs_review` (or `published` when `AUTO_PUBLISH=true`) and finishes the job |
 

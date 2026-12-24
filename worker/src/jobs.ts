@@ -68,16 +68,16 @@ export async function heartbeat(c: Context<App>) {
 }
 
 export async function failJob(c: Context<App>) {
-  const input = await readJson(c, z.object({ worker, error: z.string(), retry_at: dateField.nullish() }), 200_000)
+  const input = await readJson(c, z.object({ worker, error: z.string(), retry_at: dateField.nullish(), permanent: z.boolean().optional() }), 200_000)
   const id = c.req.param('id') ?? ''
-  const waiting = input.retry_at ?? null
+  const waiting = input.permanent ? null : (input.retry_at ?? null)
   const { results } = await c.env.DB.prepare(
-    `UPDATE jobs SET status = CASE WHEN ?1 IS NULL AND attempts >= ?2 THEN 'failed' ELSE 'queued' END,
+    `UPDATE jobs SET status = CASE WHEN ?1 IS NULL AND (?7 OR attempts >= ?2) THEN 'failed' ELSE 'queued' END,
        attempts = CASE WHEN ?1 IS NULL THEN attempts ELSE attempts - 1 END,
        run_after = ?1, error = ?3, locked_until = NULL, locked_by = NULL, updated_at = ?4
      WHERE id = ?5 AND locked_by = ?6 AND status = 'running' RETURNING status, attempts`,
   )
-    .bind(waiting, MAX_ATTEMPTS, input.error.slice(0, 4000), isoTime(), id, input.worker)
+    .bind(waiting, MAX_ATTEMPTS, input.error.slice(0, 4000), isoTime(), id, input.worker, input.permanent ? 1 : 0)
     .all<{ status: string; attempts: number }>()
   if (!results[0]) throw await whyNot(c, id)
   return c.json(results[0])

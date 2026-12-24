@@ -195,6 +195,16 @@ describe('jobs', () => {
     expect((await claim()).attempts).toBe(1)
   })
 
+  it('fail at once when only a person can help', async () => {
+    await addPapers(paper(A))
+    await queue(A)
+    const job = await claim()
+    const { body } = await post(`/api/worker/jobs/${job.id}/fail`,
+      { worker: 'mac', error: 'Unproven claim', permanent: true, retry_at: hoursAgo(-2) }, WORKER)
+    expect(body).toEqual({ status: 'failed', attempts: 1 })
+    expect(await claim()).toBeNull()
+  })
+
   it('wait until retry_at without counting the attempt', async () => {
     await addPapers(paper(A))
     await queue(A)
