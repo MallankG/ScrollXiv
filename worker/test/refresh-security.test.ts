@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import { address } from '../src/auth.ts'
 import worker, { app } from '../src/index.ts'
 import { refresh } from '../src/refresh.ts'
-import { addPapers, ADMIN, call, countingEnv, dayAgo, DEVICE, hfPaper, hoursAgo, json, mockHuggingFace, paper, post, publishVideo, refreshNow, videoBody, WORKER } from './helpers.ts'
+import { addPapers, ADMIN, call, countingEnv, dayAgo, DEVICE, hfPaper, hoursAgo, json, mockHuggingFace, paper, post, publishVideo, refreshNow, videoBody, WORKER, sameMinute } from './helpers.ts'
 
 const A = '2601.00001'
 const B = '2601.00002'
@@ -185,7 +185,8 @@ describe('tokens', () => {
     }
   })
 
-  it('cannot be guessed without end', async () => {
+  it('cannot be guessed without end', { timeout: 15_000 }, async () => {
+    await sameMinute()
     const headers = { Authorization: 'Bearer guess', 'cf-connecting-ip': '203.0.113.50' }
     const codes = []
     for (let i = 0; i < 25; i++) codes.push((await call('/api/admin/review', { headers })).status)

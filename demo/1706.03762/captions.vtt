@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:01.550
+The robot dropped the cup,
+
+00:00:01.550 --> 00:00:02.960
+because it was slippery.
+
+00:00:03.170 --> 00:00:04.145
+What was slippery?
+
+00:00:04.145 --> 00:00:05.640
+The robot, or the cup?
+
+00:00:05.855 --> 00:00:07.030
+You knew right away.
+
+00:00:07.030 --> 00:00:08.800
+A machine has to work it out.
+
+00:00:09.625 --> 00:00:11.225
+Many leading models used to be
+
+00:00:11.225 --> 00:00:12.188
+recurrent.
+
+00:00:12.188 --> 00:00:13.930
+They read text in order.
+
+00:00:14.155 --> 00:00:15.255
+Word by word,
+
+00:00:15.255 --> 00:00:16.768
+each step has to wait for the one
+
+00:00:16.768 --> 00:00:17.720
+before it.
+
+00:00:17.975 --> 00:00:19.912
+Nine words, nine steps.
+
+00:00:19.912 --> 00:00:21.375
+Longer text means even more
+
+00:00:21.375 --> 00:00:22.170
+waiting.
+
+00:00:22.960 --> 00:00:24.760
+The Transformer drops that.
+
+00:00:24.760 --> 00:00:26.800
+It is built only on attention.
+
+00:00:27.025 --> 00:00:28.525
+Here, the word it looks straight
+
+00:00:28.525 --> 00:00:30.320
+at every word in the sentence.
+
+00:00:30.525 --> 00:00:31.837
+Each one gets a share of its
+
+00:00:31.837 --> 00:00:32.775
+attention.
+
+00:00:32.775 --> 00:00:34.350
+The cup gets the most.
+
+00:00:34.575 --> 00:00:36.200
+Then it soaks up what it found,
+
+00:00:36.200 --> 00:00:37.740
+and now it means the cup.
+
+00:00:37.920 --> 00:00:39.420
+And every word does this at the
+
+00:00:39.420 --> 00:00:40.470
+same time.
+
+00:00:41.250 --> 00:00:42.963
+Where do those shares come from?
+
+00:00:42.963 --> 00:00:44.500
+Each word sends out a query,
+
+00:00:44.500 --> 00:00:45.620
+like a question.
+
+00:00:45.825 --> 00:00:47.750
+Every word also has a key.
+
+00:00:47.750 --> 00:00:48.800
+The better the match,
+
+00:00:48.800 --> 00:00:50.160
+the higher the score.
+
+00:00:50.370 --> 00:00:52.520
+Then softmax turns the scores into
+
+00:00:52.520 --> 00:00:54.345
+shares that add up to one hundred
+
+00:00:54.345 --> 00:00:55.170
+percent.
+
+00:00:55.940 --> 00:00:58.153
+As maths, it is one short line.
+
+00:00:58.153 --> 00:00:59.715
+Queries times keys gives the
+
+00:00:59.715 --> 00:01:00.630
+scores.
+
+00:01:00.875 --> 00:01:01.850
+Scale them down,
+
+00:01:01.850 --> 00:01:03.810
+and softmax makes them shares.
+
+00:01:04.000 --> 00:01:06.088
+The shares then mix the values:
+
+00:01:06.088 --> 00:01:07.760
+what each word has to say.
+
+00:01:08.595 --> 00:01:10.470
+Now no word waits for another,
+
+00:01:10.470 --> 00:01:12.008
+so the work can be done side by
+
+00:01:12.008 --> 00:01:12.800
+side.
+
+00:01:12.980 --> 00:01:14.230
+While the old way takes nine
+
+00:01:14.230 --> 00:01:16.255
+steps, an attention layer takes
+
+00:01:16.255 --> 00:01:16.955
+one.
+
+00:01:17.140 --> 00:01:18.665
+The paper reports much shorter
+
+00:01:18.665 --> 00:01:19.760
+training time.
+
+00:01:20.540 --> 00:01:22.028
+From English to German,
+
+00:01:22.028 --> 00:01:23.765
+it scored twenty-eight point four
+
+00:01:23.765 --> 00:01:26.040
+on BLEU, a common test of
+
+00:01:26.040 --> 00:01:27.210
+translation.
+
+00:01:27.420 --> 00:01:29.345
+That beat the best earlier results
+
+00:01:29.345 --> 00:01:30.940
+by more than two points.
+
+00:01:31.130 --> 00:01:32.467
+The English to French model
+
+00:01:32.467 --> 00:01:33.880
+trained for just three and a half
+
+00:01:33.880 --> 00:01:36.310
+days, on eight GPUs.
+
+00:01:37.155 --> 00:01:38.518
+So remember this:
+
+00:01:38.518 --> 00:01:40.280
+let every word look at every other
+
+00:01:40.280 --> 00:01:41.800
+word, all at once.
+
+00:01:41.990 --> 00:01:44.103
+The paper tested translation and
+
+00:01:44.103 --> 00:01:45.410
+sentence parsing.
+
+00:01:45.600 --> 00:01:47.038
+And there is a cost.
+
+00:01:47.038 --> 00:01:49.150
+Twice the text means four times as
+
+00:01:49.150 --> 00:01:50.710
+many pairs to compare.

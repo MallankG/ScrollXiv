@@ -2,7 +2,7 @@ import { env } from 'cloudflare:workers'
 import { describe, expect, it } from 'vitest'
 import { matchQuery } from '../src/search.ts'
 import { idFromQuery } from '../src/ids.ts'
-import { addPapers, hfPaper, hoursAgo, json, mockHuggingFace, paper, publishVideo } from './helpers.ts'
+import { addPapers, hfPaper, hoursAgo, json, mockHuggingFace, paper, publishVideo, sameMinute } from './helpers.ts'
 
 const ids = (body: { items: { id: string }[] }) => body.items.map((p) => p.id)
 const find = (query: string) => json(`/api/search?${query}`)
@@ -97,7 +97,8 @@ describe('search in our index', () => {
     }
   })
 
-  it('stops one address from searching without end', async () => {
+  it('stops one address from searching without end', { timeout: 15_000 }, async () => {
+    await sameMinute()
     const headers = { 'cf-connecting-ip': '192.0.2.44' }
     const replies = await Promise.all(Array.from({ length: 160 }, () => json('/api/suggest?q=robot', { headers })))
     expect(replies.some((r) => r.status === 429)).toBe(true)
@@ -187,7 +188,8 @@ describe('search on Hugging Face', () => {
     expect(Date.now() - started).toBeLessThan(5000)
   })
 
-  it('is asked at most 20 times a minute for one address, and search goes on without it', async () => {
+  it('is asked at most 20 times a minute for one address, and search goes on without it', { timeout: 15_000 }, async () => {
+    await sameMinute()
     const outside = mockHuggingFace(() => [])
     const headers = { 'cf-connecting-ip': '192.0.2.45' }
     for (let i = 0; i < 25; i++) expect((await json(`/api/search?q=robot${i}`, { headers })).status).toBe(200)

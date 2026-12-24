@@ -120,6 +120,7 @@ def test_phrases_stop_at_sentence_ends():
 
 @pytest.mark.slow
 def test_the_real_voice(tmp_path):
+    pytest.importorskip("kokoro", reason="needs the voice extra")
     say = "The score was 28.4, and that's high."
     spoken = speak(make_board(make_scene(says=(say,))), tmp_path, "kokoro")[0]
     check_words(spoken, say)

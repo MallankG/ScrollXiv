@@ -1,7 +1,7 @@
 name: Tests
 on:
   push:
-    branches: [main]
+    branches: [main, "claude/**"]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -62,8 +62,8 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: >-
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libcairo2-dev libpango1.0-dev
-          pkg-config texlive-latex-extra texlive-fonts-extra dvisvgm
-      - run: docker build -t scrollxiv-render ../render-image -f ../render-image/Dockerfile
-        continue-on-error: false
-      - run: uv sync --locked
-      - run: uv run ruff check && uv run pytest
+          pkg-config texlive-latex-extra texlive-fonts-recommended dvisvgm fonts-inter fonts-noto-core fonts-noto-cjk
+      - run: docker build -t scrollxiv-render ../render-image
+      # The real voice needs a 3 GB download, so its one test is skipped here. Every other test runs.
+      - run: uv sync --locked --extra render
+      - run: uv run --no-sync ruff check && uv run --no-sync pytest -n 4

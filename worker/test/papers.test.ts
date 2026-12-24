@@ -2,7 +2,7 @@ import { env } from 'cloudflare:workers'
 import { describe, expect, it } from 'vitest'
 import { check } from '../src/http.ts'
 import { paperIn, savePapers } from '../src/papers.ts'
-import { addPapers, ADMIN, call, dayAgo, DEVICE, hfPaper, hoursAgo, json, mockHuggingFace, paper, post, publishVideo, WORKER } from './helpers.ts'
+import { addPapers, ADMIN, call, dayAgo, DEVICE, hfPaper, hoursAgo, json, mockHuggingFace, paper, post, publishVideo, WORKER, sameMinute } from './helpers.ts'
 
 const A = '2601.00001'
 const B = '2601.00002'
@@ -277,7 +277,8 @@ describe('papers we do not have', () => {
     expect((await json(`/api/papers/${A}`)).body.code_url).toBeNull()
   })
 
-  it('cannot be used to flood Hugging Face from one address', async () => {
+  it('cannot be used to flood Hugging Face from one address', { timeout: 15_000 }, async () => {
+    await sameMinute()
     const outside = mockHuggingFace(() => new Response('{}', { status: 404 }))
     const headers = { 'cf-connecting-ip': '203.0.113.9' }
     const codes = []
@@ -331,7 +332,8 @@ describe('reactions', () => {
     expect((await react('x'.repeat(5000))).status).toBe(413)
   })
 
-  it('are limited per device and per address', async () => {
+  it('are limited per device and per address', { timeout: 15_000 }, async () => {
+    await sameMinute()
     await addPapers(paper(A))
     let last = 0
     for (let i = 0; i < 45; i++) last = (await react({ device: DEVICE, kind: 'like', on: i % 2 === 0 })).status
@@ -390,7 +392,8 @@ describe('reports', () => {
     expect((await post(`/api/papers/${A}/report`, { reason: 'wrong', details: 'x'.repeat(2001) })).status).toBe(400)
   })
 
-  it('stop at 50 open ones per paper and are limited per address', async () => {
+  it('stop at 50 open ones per paper and are limited per address', { timeout: 15_000 }, async () => {
+    await sameMinute()
     await addPapers(paper(A))
     for (let i = 0; i < 55; i++) await post(`/api/papers/${A}/report`, { reason: 'wrong' })
     expect((await env.DB.prepare('SELECT count(*) AS n FROM reports').first())?.n).toBe(50)

@@ -1,0 +1,780 @@
+{
+ "paper_id": "2211.17192",
+ "source": "unknown",
+ "storyboard": {
+  "paper_id": "2211.17192",
+  "title": "How a small model makes a big one faster",
+  "one_idea": "A small model drafts several words, and the big model checks them all in a single run.",
+  "takeaway": "Let a small model guess ahead, and let the big model check. Two to three times faster, same output.",
+  "scenes": [
+   {
+    "id": "s1",
+    "purpose": "hook",
+    "template": "HookQuestion",
+    "params": {
+     "question": "Can a big model write faster and change nothing?",
+     "emphasis": [
+      "change nothing"
+     ],
+     "visual": "typing",
+     "tokens": [
+      "Once",
+      "upon",
+      "a",
+      "time",
+      "there",
+      "was",
+      "a",
+      "small",
+      "fox"
+     ],
+     "label": "full runs of the model"
+    },
+    "beats": [
+     {
+      "id": "s1.b1",
+      "say": "A language model writes one word at a time.",
+      "show": "The model and its first words",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s1.b2",
+      "say": "And for every new word, the entire huge model has to run again.",
+      "show": "Words appear, the run counter climbs",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s1.b3",
+      "say": "Could it go faster, and still write the same thing?",
+      "show": "The question lights up",
+      "sources": []
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "purpose": "problem",
+    "template": "GridOfItems",
+    "params": {
+     "title": "Not every word is hard to guess",
+     "items": [
+      {
+       "label": "Once upon a …",
+       "detail": "time. Easy.",
+       "role": "result"
+      },
+      {
+       "label": "Salt and …",
+       "detail": "pepper. Easy.",
+       "role": "result"
+      },
+      {
+       "label": "The thief was …",
+       "detail": "Hard. It takes the whole story.",
+       "role": "problem"
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s2.b1",
+      "say": "Try guessing the next word yourself. Once upon a... time.",
+      "show": "First example",
+      "sources": []
+     },
+     {
+      "id": "s2.b2",
+      "say": "Salt and... pepper. Those are easy.",
+      "show": "Second example",
+      "sources": []
+     },
+     {
+      "id": "s2.b3",
+      "say": "The thief was... That one is hard.",
+      "show": "Third example",
+      "sources": []
+     },
+     {
+      "id": "s2.b4",
+      "say": "Easy words do not need a huge model. A small, quick one often gets them right.",
+      "show": "The easy cards stand out",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "purpose": "idea",
+    "template": "ProposeVerify",
+    "params": {
+     "title": "Draft fast, then check once",
+     "prompt": [
+      "Once",
+      "upon"
+     ],
+     "rounds": [
+      {
+       "draft": [
+        "a",
+        "time",
+        "there",
+        "were"
+       ],
+       "accepted": 3,
+       "correction": "was"
+      },
+      {
+       "draft": [
+        "a",
+        "small",
+        "fox"
+       ],
+       "accepted": 3,
+       "correction": "who"
+      }
+     ],
+     "pace": [
+      1,
+      1,
+      1,
+      3,
+      1
+     ]
+    },
+    "beats": [
+     {
+      "id": "s3.b1",
+      "say": "So let the small model race ahead, and draft the next few words.",
+      "show": "Draft words appear",
+      "sources": [
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s3.b2",
+      "say": "Then the big model reads the whole draft in one single run.",
+      "show": "All words are checked together",
+      "sources": [
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s3.b3",
+      "say": "Good guesses stay. The first wrong one is replaced, and anything after it is thrown away.",
+      "show": "Good words move up, the bad one is swapped",
+      "sources": [
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s3.b4",
+      "say": "Then the small model drafts again, and the big one checks again.",
+      "show": "A second round",
+      "sources": [
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s3.b5",
+      "say": "In this example, that is eight new words from only two runs of the big model.",
+      "show": "The totals stand out",
+      "sources": []
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "purpose": "idea",
+    "template": "StepRace",
+    "params": {
+     "title": "Checking beats writing",
+     "step_name": "run",
+     "lanes": [
+      {
+       "label": "Big model alone",
+       "tokens": [
+        "a",
+        "time",
+        "there",
+        "was",
+        "a",
+        "small",
+        "fox",
+        "who"
+       ],
+       "chunks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "compare"
+      },
+      {
+       "label": "With a helper",
+       "tokens": [
+        "a",
+        "time",
+        "there",
+        "was",
+        "a",
+        "small",
+        "fox",
+        "who"
+       ],
+       "chunks": [
+        4,
+        4
+       ],
+       "role": "result"
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s4.b1",
+      "say": "Why does this help? Writing is slow because each word needs the one before it.",
+      "show": "Two empty lanes",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s4.b2",
+      "say": "But once a draft exists, the big model can test every word in it side by side.",
+      "show": "Both lanes run",
+      "sources": [
+       "abs.p1",
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s4.b3",
+      "say": "So here, two runs do the work of eight.",
+      "show": "The counts are compared",
+      "sources": []
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "purpose": "idea",
+    "template": "FormulaBuild",
+    "params": {
+     "title": "Why the output stays the same",
+     "steps": [
+      {
+       "tex": "p(x) \\quad q(x)",
+       "note": "How likely the word is: big model p, small model q"
+      },
+      {
+       "tex": "\\frac{p(x)}{q(x)}",
+       "note": "Does the big model like it as much?"
+      },
+      {
+       "tex": "\\min\\left(1,\\ \\frac{p(x)}{q(x)}\\right)",
+       "note": "The chance that the word is kept"
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s5.b1",
+      "say": "But is it still the big model's writing? Yes, thanks to a careful rule. Both models give each word a probability.",
+      "show": "The two probabilities",
+      "sources": [
+       "abs.p1",
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s5.b2",
+      "say": "If the big model likes the word at least as much, it stays.",
+      "show": "They become a ratio",
+      "sources": [
+       "s2.p4"
+      ]
+     },
+     {
+      "id": "s5.b3",
+      "say": "If not, it stays only some of the time. That keeps the big model's odds exactly as they were.",
+      "show": "The final rule",
+      "sources": [
+       "s2.p4"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "purpose": "result",
+    "template": "BarCompare",
+    "params": {
+     "title": "Speed on T5-XXL",
+     "bars": [
+      {
+       "label": "Standard version",
+       "value": 1,
+       "role": "compare"
+      },
+      {
+       "label": "With drafting, at least",
+       "value": 2,
+       "role": "result"
+      },
+      {
+       "label": "With drafting, up to",
+       "value": 3,
+       "role": "result"
+      }
+     ],
+     "unit": "×",
+     "callout": "Same output, no retraining",
+     "pace": [
+      1,
+      2,
+      1
+     ]
+    },
+    "beats": [
+     {
+      "id": "s6.b1",
+      "say": "The authors tried it on a model called T5-XXL.",
+      "show": "The baseline bar",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s6.b2",
+      "say": "It ran two to three times faster than the standard version.",
+      "show": "Two longer bars grow",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s6.b3",
+      "say": "The outputs were identical, and nothing had to be retrained.",
+      "show": "The conclusion",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "purpose": "limits",
+    "template": "EndCard",
+    "params": {
+     "takeaway": "Let a small model guess, and let the big one check",
+     "emphasis": [
+      "guess",
+      "check"
+     ],
+     "limits": [
+      "Poor guesses mean little speed-up",
+      "Two models have to fit in memory"
+     ],
+     "paper": "Fast Inference from Transformers via Speculative Decoding"
+    },
+    "beats": [
+     {
+      "id": "s7.b1",
+      "say": "So here is the idea to keep. Let a small model guess, and let the big one check.",
+      "show": "The takeaway",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s7.b2",
+      "say": "The catch: if the guesses are poor, you gain very little.",
+      "show": "First limit",
+      "sources": [
+       "s2.p1"
+      ]
+     },
+     {
+      "id": "s7.b3",
+      "say": "And you have to keep two models in memory.",
+      "show": "Second limit",
+      "sources": []
+     }
+    ]
+   }
+  ]
+ },
+ "result": {
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "captions": "captions.vtt",
+  "duration": 105.867,
+  "width": 1080,
+  "height": 1920,
+  "timeline": [
+   {
+    "beat": "s1.b1",
+    "scene": "s1",
+    "start": 0.0,
+    "end": 3.07,
+    "say": "A language model writes one word at a time.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. …"
+     }
+    ]
+   },
+   {
+    "beat": "s1.b2",
+    "scene": "s1",
+    "start": 3.07,
+    "end": 7.47,
+    "say": "And for every new word, the entire huge model has to run again.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. …"
+     }
+    ]
+   },
+   {
+    "beat": "s1.b3",
+    "scene": "s1",
+    "start": 7.47,
+    "end": 11.03,
+    "say": "Could it go faster, and still write the same thing?",
+    "sources": []
+   },
+   {
+    "beat": "s2.b1",
+    "scene": "s2",
+    "start": 11.03,
+    "end": 15.11,
+    "say": "Try guessing the next word yourself. Once upon a... time.",
+    "sources": []
+   },
+   {
+    "beat": "s2.b2",
+    "scene": "s2",
+    "start": 15.11,
+    "end": 17.72,
+    "say": "Salt and... pepper. Those are easy.",
+    "sources": []
+   },
+   {
+    "beat": "s2.b3",
+    "scene": "s2",
+    "start": 17.72,
+    "end": 20.15,
+    "say": "The thief was... That one is hard.",
+    "sources": []
+   },
+   {
+    "beat": "s2.b4",
+    "scene": "s2",
+    "start": 20.15,
+    "end": 26.27,
+    "say": "Easy words do not need a huge model. A small, quick one often gets them right.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b1",
+    "scene": "s3",
+    "start": 26.27,
+    "end": 30.66,
+    "say": "So let the small model race ahead, and draft the next few words.",
+    "sources": [
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "The core idea is to (1) use the more efficient model M_q to generate γ completions …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b2",
+    "scene": "s3",
+    "start": 30.66,
+    "end": 34.81,
+    "say": "Then the big model reads the whole draft in one single run.",
+    "sources": [
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "The core idea is to (1) use the more efficient model M_q to generate γ completions …, then (2) use the target model M_p to evaluate all of the guesses and their respective probabilities from M_q in parallel, accepting all those that can lead to an identical distribution …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b3",
+    "scene": "s3",
+    "start": 34.81,
+    "end": 40.6,
+    "say": "Good guesses stay. The first wrong one is replaced, and anything after it is thrown away.",
+    "sources": [
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "… (3) sampling an additional token from an adjusted distribution to fix the first one that was rejected, or to add an additional one if they are all accepted. …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b4",
+    "scene": "s3",
+    "start": 40.6,
+    "end": 44.6,
+    "say": "Then the small model drafts again, and the big one checks again.",
+    "sources": [
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "The core idea is to (1) use the more efficient model M_q to generate γ completions …, then (2) use the target model M_p to evaluate all of the guesses and their respective probabilities from M_q in parallel, accepting all those that can lead to an identical distribution …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b5",
+    "scene": "s3",
+    "start": 44.6,
+    "end": 50.07,
+    "say": "In this example, that is eight new words from only two runs of the big model.",
+    "sources": []
+   },
+   {
+    "beat": "s4.b1",
+    "scene": "s4",
+    "start": 50.07,
+    "end": 54.99,
+    "say": "Why does this help? Writing is slow because each word needs the one before it.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. …"
+     }
+    ]
+   },
+   {
+    "beat": "s4.b2",
+    "scene": "s4",
+    "start": 54.99,
+    "end": 60.24,
+    "say": "But once a draft exists, the big model can test every word in it side by side.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. …"
+     },
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "The core idea is to (1) use the more efficient model M_q to generate γ completions …, then (2) use the target model M_p to evaluate all of the guesses and their respective probabilities from M_q in parallel, accepting all those that can lead to an identical distribution …"
+     }
+    ]
+   },
+   {
+    "beat": "s4.b3",
+    "scene": "s4",
+    "start": 60.24,
+    "end": 63.48,
+    "say": "So here, two runs do the work of eight.",
+    "sources": []
+   },
+   {
+    "beat": "s5.b1",
+    "scene": "s5",
+    "start": 63.48,
+    "end": 71.2,
+    "say": "But is it still the big model's writing? Yes, thanks to a careful rule. Both models give each word a probability.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. …"
+     },
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "… (2) use the target model M_p to evaluate all of the guesses and their respective probabilities from M_q in parallel, accepting all those that can lead to an identical distribution, and (3) sampling an additional token from an adjusted distribution to fix the first one that was rejected …"
+     }
+    ]
+   },
+   {
+    "beat": "s5.b2",
+    "scene": "s5",
+    "start": 71.2,
+    "end": 74.94,
+    "say": "If the big model likes the word at least as much, it stays.",
+    "sources": [
+     {
+      "id": "s2.p4",
+      "section": "2.3. Speculative Sampling",
+      "text": "To sample x ~ p(x), we instead sample x ~ q(x), keeping it if q(x) ≤ p(x), and in case q(x) > p(x) we reject the sample with probability 1 − p(x)/q(x) and sample x again from an adjusted distribution … instead. …"
+     }
+    ]
+   },
+   {
+    "beat": "s5.b3",
+    "scene": "s5",
+    "start": 74.94,
+    "end": 81.97,
+    "say": "If not, it stays only some of the time. That keeps the big model's odds exactly as they were.",
+    "sources": [
+     {
+      "id": "s2.p4",
+      "section": "2.3. Speculative Sampling",
+      "text": "To sample x ~ p(x), we instead sample x ~ q(x), keeping it if q(x) ≤ p(x), and in case q(x) > p(x) we reject the sample with probability 1 − p(x)/q(x) and sample x again from an adjusted distribution … instead. …"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b1",
+    "scene": "s6",
+    "start": 81.97,
+    "end": 85.67,
+    "say": "The authors tried it on a model called T5-XXL.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs."
+     }
+    ]
+   },
+   {
+    "beat": "s6.b2",
+    "scene": "s6",
+    "start": 85.67,
+    "end": 89.26,
+    "say": "It ran two to three times faster than the standard version.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs."
+     }
+    ]
+   },
+   {
+    "beat": "s6.b3",
+    "scene": "s6",
+    "start": 89.26,
+    "end": 93.7,
+    "say": "The outputs were identical, and nothing had to be retrained.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs."
+     }
+    ]
+   },
+   {
+    "beat": "s7.b1",
+    "scene": "s7",
+    "start": 93.7,
+    "end": 99.16,
+    "say": "So here is the idea to keep. Let a small model guess, and let the big one check.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster …"
+     }
+    ]
+   },
+   {
+    "beat": "s7.b2",
+    "scene": "s7",
+    "start": 99.16,
+    "end": 102.7,
+    "say": "The catch: if the guesses are poor, you gain very little.",
+    "sources": [
+     {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "… That way, each parallel run of the target model M_p will produce at least one new token …, but it can potentially generate many new tokens, up to γ + 1, depending on how well M_q approximates M_p."
+     }
+    ]
+   },
+   {
+    "beat": "s7.b3",
+    "scene": "s7",
+    "start": 102.7,
+    "end": 105.86,
+    "say": "And you have to keep two models in memory.",
+    "sources": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "template": "HookQuestion",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s2",
+    "template": "GridOfItems",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s3",
+    "template": "ProposeVerify",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s4",
+    "template": "StepRace",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s5",
+    "template": "FormulaBuild",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s6",
+    "template": "BarCompare",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s7",
+    "template": "EndCard",
+    "attempts": 1,
+    "used_fallback": false
+   }
+  ]
+ },
+ "model": "none (storyboard written by hand)",
+ "prompt_version": "none",
+ "model_calls": 0
+}

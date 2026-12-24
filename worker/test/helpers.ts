@@ -136,3 +136,9 @@ export function countingEnv(): { env: Env; count: () => number } {
   })
   return { env: { ...env, DB }, count: () => count }
 }
+
+/** Limits are counted per clock minute. A test that must hit one waits when a new minute is about to begin. */
+export async function sameMinute() {
+  const left = 60_000 - (Date.now() % 60_000)
+  if (left < 3_500) await new Promise((done) => setTimeout(done, left + 50))
+}
