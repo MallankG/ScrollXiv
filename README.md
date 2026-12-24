@@ -61,7 +61,7 @@ cd worker && npm run seed:local
 WORKER_TOKEN=dev-worker-token ADMIN_TOKEN=dev-admin-token node scripts/load-demo.ts
 ```
 
-Open http://localhost:8787.
+Open http://localhost:8787. If you build `web/` again, restart `npm run dev` too, or the page stays blank.
 
 ## Put it online
 

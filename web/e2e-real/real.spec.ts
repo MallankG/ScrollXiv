@@ -117,3 +117,23 @@ test('a published video plays and seeks', async ({ page, request }) => {
   await current(page).getByRole('slider', { name: 'Seek' }).fill(String(middle))
   await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.currentTime)).toBeGreaterThanOrEqual(middle)
 })
+
+test('the words never cover the picture, on any screen', async ({ page, request }) => {
+  const { items } = (await (await request.get('/api/feed/videos')).json()) as List<Paper>
+  test.skip(!items.length, 'no video is published yet')
+  await page.goto('/new')
+  await page.getByRole('tab', { name: 'Videos' }).click()
+  const caption = current(page).locator('.caption')
+  for (const [width, height] of [[360, 640], [375, 667], [390, 844], [430, 932], [820, 1180], [1100, 700], [1440, 900]] as const) {
+    await page.setViewportSize({ width, height })
+    await expect(caption).toBeVisible({ timeout: 15_000 })
+    const gap = await current(page).evaluate((reel) => {
+      reel.querySelector('.caption span')!.textContent = 'Then softmax turns the scores into' // as long as a line can be
+      const video = reel.querySelector('video')!
+      const box = video.getBoundingClientRect()
+      const shown = Math.min(box.height, (box.width * video.videoHeight) / video.videoWidth)
+      return reel.querySelector('.caption')!.getBoundingClientRect().top - (box.top + shown * 0.761) // videos leave the rest empty
+    })
+    expect(gap, `${width} by ${height}`).toBeGreaterThanOrEqual(0)
+  }
+})

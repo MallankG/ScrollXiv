@@ -158,20 +158,22 @@ main { order: -1; flex: 1; min-height: 0; min-width: 0; display: flex; flex-dire
 .rail-button.bookmark.on .icon { color: var(--yellow); }
 
 /* Videos */
-.video-stage { background: var(--bg); }
+/* Videos keep their bottom 24% empty. The picture shrinks a little when the words below it need more room than that. */
+.video-stage { background: var(--bg); container-type: size; --words: 206px; }
 .video-touch { position: absolute; inset: 0; touch-action: pan-y; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
-.video-stage video { width: 100%; height: 100%; object-fit: contain; object-position: top; display: block; background: var(--bg); }
+.video-stage video { width: 100%; height: min(100%, calc((100cqh - var(--words)) / 0.761)); object-fit: contain; object-position: top; display: block; background: var(--bg); }
 .top-controls { position: absolute; top: 6px; right: 8px; display: flex; gap: 4px; }
 .top-controls .icon-button, .back { background: rgb(11 14 19 / 0.6); }
 .top-controls .icon-button[aria-pressed='false'] { color: var(--quiet); }
 .overlay {
-  position: absolute; inset: auto 0 0; padding: 56px var(--side) 6px; pointer-events: none;
-  background: linear-gradient(transparent, rgb(11 14 19 / 0.82) 56px, var(--bg) 60%);
+  position: absolute; inset: auto 0 0; padding: 24px var(--side) 6px; pointer-events: none;
+  background: linear-gradient(transparent, rgb(11 14 19 / 0.82) 24px, var(--bg) 60%);
 }
 .overlay button, .overlay a, .overlay input { pointer-events: auto; }
 .overlay-text { padding-right: calc(var(--rail) - 4px); display: flex; flex-direction: column; gap: 6px; }
-.overlay h2 { font-size: 18px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
-.takeaway { font-size: 15px; line-height: 1.4; color: var(--soft); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.overlay h2 { font-size: 16px; line-height: 1.25; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+/* Shown only where it cannot cover the picture. It is always in the details. */
+.takeaway { font-size: 15px; line-height: 1.4; color: var(--soft); display: none; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
 .overlay .byline, .ai-label, .overlay .reason { font-size: 13px; }
 .overlay .reason span { -webkit-line-clamp: 1; }
 .overlay .byline { flex-wrap: nowrap; justify-content: space-between; }
@@ -373,8 +375,21 @@ tr.done { color: var(--quiet); }
   .card-text { gap: 9px; }
   .card-text h2, .summary { -webkit-line-clamp: 4; }
   .card-text .button { padding: 0 11px; font-size: 14px; }
+  .video-stage { --words: 186px; }
+  .overlay h2 { -webkit-line-clamp: 1; }
   .rail { gap: 0; }
   .rail-button { min-height: 48px; }
+}
+
+/* The longest caption line is 34 letters. At this size it fits on one line. */
+@media (max-width: 480px), (max-height: 760px) {
+  .caption span { font-size: 16px; padding: 3px 6px; }
+}
+
+/* Narrow phones: captions may take two lines, the rest must not wrap */
+@media (max-width: 389px) {
+  .video-stage { --words: 208px; }
+  .ai-label { font-size: 12px; white-space: nowrap; letter-spacing: -0.01em; }
 }
 
 /* Between phone and desktop: keep the phone layout, but not stretched */
@@ -416,8 +431,9 @@ tr.done { color: var(--quiet); }
   .app { flex-direction: row-reverse; }
   .nav { flex-direction: column; width: 72px; height: auto; padding: 0; border: 0; border-right: 1px solid var(--hair); }
   .feed .reel { width: 100%; }
-  .video-stage { container-type: size; }
-  .video-stage video { width: calc(100cqh * 9 / 16); }
+  .video-stage video { width: calc(100cqh * 9 / 16); height: 100%; }
+  .takeaway { display: -webkit-box; }
+  .overlay h2 { -webkit-line-clamp: 2; }
   .overlay { left: calc(100cqh * 9 / 16); padding-top: 0; background: none; }
   .card-stage { flex-direction: row; align-items: center; gap: 20px; padding-bottom: 8px; }
   .card-stage .figure { height: 80%; }
