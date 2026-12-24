@@ -128,7 +128,10 @@ def test_full_run(server, tmp_path, caplog):
         "We propose π₁-Tiny, a 4-bit quantization scheme that keeps the busiest experts in fast memory "
         "(Lee et al. 2025). It runs 2.5× faster than the baseline & loses only 0.4% accuracy."
     )
-    assert "votes" not in paper and len(paper["similar"]) == 20
+    assert "votes" not in paper and "featured_at" not in paper
+    everything = [p for b in batches for p in b]
+    assert sum("featured_at" in p for p in everything) == 73  # two trending ones were never featured
+    assert all(score >= 0.8 for p in everything for _, score in p.get("similar", []))
 
     # The next run on the same day asks the sources nothing and embeds nothing again
     asked = len(server.gets)

@@ -83,7 +83,7 @@ def test_size_is_bounded_and_old_entries_go_first(tmp_path):
 def test_similar_matches_a_plain_calculation():
     store = Store(None)
     fill(store, 300)
-    near = store.similar([f"p{n}" for n in range(300)])
+    near = store.similar([f"p{n}" for n in range(300)], least=-1)
     exact = vectors(300).astype(float)
     exact /= np.linalg.norm(exact, axis=1, keepdims=True)
     for n in (0, 255, 256, 299):
@@ -94,11 +94,22 @@ def test_similar_matches_a_plain_calculation():
         assert near[f"p{n}"][0][1] == pytest.approx(scores[want[0]], abs=1e-3)
 
 
+def test_similar_leaves_out_weak_matches():
+    store = Store(None)
+    angles = {"me": 1.0, "near": 0.85, "edge": 0.81, "weak": 0.79, "far": 0.1}
+    for name, cosine in angles.items():
+        row = np.zeros((1, 384), dtype=np.float32)
+        row[0, :2] = cosine, np.sqrt(1 - cosine**2)
+        store.put(name, name, quantise(row)[0], TODAY)
+    store.mark_sent(list(angles))
+    assert [i for i, _ in store.similar(["me"])["me"]] == ["near", "edge"]
+
+
 def test_similar_only_uses_papers_the_worker_can_know():
     store = Store(None)
     fill(store, 4)
     store.mark_sent(["p2"])
-    assert {i for i, _ in store.similar(["p0", "p1"])["p0"]} == {"p1", "p2"}
+    assert {i for i, _ in store.similar(["p0", "p1"], least=-1)["p0"]} == {"p1", "p2"}
     alone = Store(None)
     fill(alone, 1)
     assert alone.similar(["p0"]) == {"p0": []}

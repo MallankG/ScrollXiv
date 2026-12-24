@@ -1,3 +1,4 @@
+from dataclasses import replace
 from datetime import date
 
 import numpy as np
@@ -33,6 +34,7 @@ def test_merge_recorded_sources():
     both = next(p for p in merged if p.id == "2612.37874")
     assert both.categories == ["cs.LG", "cs.NE"] and both.version == 1  # from arXiv
     assert both.published_at == "2026-12-22T11:03:10Z"
+    assert both.featured_at == "2026-12-24T00:00:00Z"
     assert both.votes == 1 and both.stars == 1  # from Hugging Face
     assert both.code_url == "https://github.com/Idriss-Malek/NCACO"
 
@@ -40,6 +42,16 @@ def test_merge_recorded_sources():
 def test_merge_keeps_the_larger_count():
     merged = pipeline.merge([paper("1", votes=5, stars=None), paper("1", votes=9, stars=3, comments=0)], [])
     assert [(p.votes, p.stars, p.comments) for p in merged] == [(9, 3, 0)]
+
+
+def test_merge_keeps_the_latest_featured_date():
+    early, late = "2026-12-22T00:00:00Z", "2026-12-24T00:00:00Z"
+    for dates in ((early, late), (late, early), (None, late), (late, None)):
+        merged = pipeline.merge(
+            [paper("1", featured_at=d) for d in dates], [paper("1", categories=["cs.CL"])]
+        )
+        assert [(p.featured_at, p.categories) for p in merged] == [(late, ["cs.CL"])]
+    assert "featured_at" not in paper("1").wire()
 
 
 def test_pick_prefers_noticed_papers_then_new_ones():
@@ -53,22 +65,25 @@ def test_pick_prefers_noticed_papers_then_new_ones():
 
 def test_enrich_and_wire_format(rules):
     papers = pipeline.merge(*recorded())
+    twin = replace(papers[0], id="2612.99999", title=papers[0].title + " Again")
+    papers.append(twin)
     store = Store(None)
     assert pipeline.enrich(papers, rules, store, lambda: fake_embed, TODAY)
     known, topic_ids = {p.id for p in papers}, {t.id for t in rules}
     allowed = {
         "id", "version", "title", "authors", "abstract", "summary", "topics", "license", "code_url",
-        "published_at", "embedding", "votes", "comments", "stars", "similar",
+        "published_at", "featured_at", "embedding", "votes", "comments", "stars", "similar",
     }  # fmt: skip
     for item in papers:
         wire = item.wire()
         assert wire.keys() <= allowed and None not in wire.values()
         assert len(wire["embedding"]) == 512 and wire["summary"]
         assert set(wire.get("topics", [])) <= topic_ids
-        assert len(wire["similar"]) == 20
-        ids, scores = zip(*wire["similar"], strict=True)
-        assert item.id not in ids and set(ids) <= known and len(set(ids)) == 20
-        assert list(scores) == sorted(scores, reverse=True) and scores[0] <= 1
+        ids, scores = [i for i, _ in item.similar], [s for _, s in item.similar]
+        assert wire.get("similar", []) == [[i, s] for i, s in item.similar]
+        assert item.id not in ids and set(ids) <= known and len(set(ids)) == len(ids) <= 20
+        assert scores == sorted(scores, reverse=True) and all(0.8 <= s <= 1 for s in scores)
+    assert twin.wire()["similar"][0][0] == papers[0].id
 
 
 def test_second_run_embeds_only_new_or_changed_text(rules):

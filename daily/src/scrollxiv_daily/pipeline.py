@@ -25,8 +25,8 @@ def merge(hugging_face: Iterable[Paper], arxiv: Iterable[Paper]) -> list[Paper]:
         if old is None:
             out[paper.id] = paper
             continue
-        # The same paper from two lists: counts only grow, so the larger one is the newer one
-        for name in ("votes", "comments", "stars"):
+        # The same paper from two lists: counts and dates only grow, so the larger one is newer
+        for name in ("votes", "comments", "stars", "featured_at"):
             values = [v for v in (getattr(old, name), getattr(paper, name)) if v is not None]
             setattr(old, name, max(values, default=None))
         old.code_url = old.code_url or paper.code_url
@@ -38,6 +38,7 @@ def merge(hugging_face: Iterable[Paper], arxiv: Iterable[Paper]) -> list[Paper]:
         if old is paper or old.categories:
             continue
         paper.votes, paper.comments, paper.stars = old.votes, old.comments, old.stars
+        paper.featured_at = old.featured_at
         paper.code_url = old.code_url or paper.code_url
         paper.authors = paper.authors or old.authors
         out[paper.id] = paper
@@ -46,7 +47,7 @@ def merge(hugging_face: Iterable[Paper], arxiv: Iterable[Paper]) -> list[Paper]:
 
 def pick(papers: list[Paper], limit: int) -> list[Paper]:
     """Papers people already noticed first, then the newest. Keeps a run inside the free write limit."""
-    ranked = sorted(papers, key=lambda p: (p.votes is not None, p.published_at, p.id), reverse=True)
+    ranked = sorted(papers, key=lambda p: (p.votes is not None, p.fresh_date, p.id), reverse=True)
     if len(ranked) > limit:
         log.info("Keeping %d of %d papers", limit, len(ranked))
     return ranked[:limit]

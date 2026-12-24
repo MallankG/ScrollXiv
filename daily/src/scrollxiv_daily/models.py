@@ -16,6 +16,7 @@ class Paper:
     abstract: str
     published_at: str
     authors: list[str] = field(default_factory=list)
+    featured_at: str | None = None  # when Hugging Face featured it, often days after published_at
     version: int | None = None
     code_url: str | None = None
     votes: int | None = None
@@ -27,6 +28,10 @@ class Paper:
     topics: list[str] = field(default_factory=list)
     embedding: str | None = None
     similar: list[tuple[str, float]] = field(default_factory=list)
+
+    @property
+    def fresh_date(self) -> str:
+        return max(self.published_at, self.featured_at or "")
 
     def wire(self) -> dict:
         """PaperIn. Unknown values are left out, so the worker keeps what it already has."""
@@ -46,6 +51,7 @@ class Paper:
             "code_url": self.code_url,
             "embedding": self.embedding,
             "votes": self.votes,
+            "featured_at": self.featured_at,
             "comments": self.comments,
             "stars": self.stars,
             "similar": [[i, s] for i, s in self.similar] or None,

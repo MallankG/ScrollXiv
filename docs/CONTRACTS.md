@@ -87,6 +87,22 @@ type VideoIn = { job_id?:string; worker?:string; paper_id:string; title:string; 
                  storyboard:object; timeline:TimelineEntry[]; scenes:object[]; model:string; prompt_version:string }
 ```
 
+## Details worth knowing
+
+- `/api/topics` returns `{items:[{id,label}],next_cursor}`.
+- Review items are `Video` plus `paper_id, paper_title, status, storyboard, timeline, scenes, model, prompt_version, review_note, created_at`, at most 20.
+- A claimed job is `{id, kind, paper_id, payload, priority, attempts, locked_until, created_at}`.
+- Lists carry the first 10 authors, the paper page up to 100.
+- Rejecting a published video takes it down. Its files are deleted by a refresh a day later. Its database row stays.
+- One open redo per paper, otherwise 409 `already_queued`.
+- Posting a video before its files gives 409 `missing_media`. Posting the same video twice returns the first one.
+- An unknown paper while Hugging Face is down gives 503 `lookup_failed`. Search still returns our own results.
+- Upload limits: mp4 95 MB, jpg 5 MB, vtt 1 MB.
+- New Today, Rising and health counts are cached for 10 minutes. Refresh, approve and take-down clear them.
+- Early picks and topic mixing apply to Today and This week when no topic filter is set.
+- Rate limits per minute: 40 per device, 150 per address, 20 per address for lookups, reports and wrong tokens.
+- Pages allow scripts and fonts from our own site only.
+
 ## Fresh date
 
 HF features papers days after they reach arXiv. A paper's **fresh date** is the later of `published_at` and `featured_at`. Today, This week, `age_hours` and the recommender's freshness all use it. `Paper` includes `featured_at: string|null`.

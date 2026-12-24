@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local development. In production set each one with
+#   npx wrangler secret put ADMIN_TOKEN
+# and use long random values, for example from: openssl rand -hex 32
+ADMIN_TOKEN=dev-admin-token
+WORKER_TOKEN=dev-worker-token
+DEVICE_SALT=dev-device-salt

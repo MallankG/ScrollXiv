@@ -72,6 +72,7 @@ def test_hf_parse_recorded_reply():
     assert paper.title == "Neural Cellular Automata for Combinatorial Optimization"
     assert paper.authors == ["Idriss Malek", "Abdessalam Ed-dib"]
     assert paper.published_at == "2026-12-22T00:00:00Z"
+    assert paper.wire()["featured_at"] == "2026-12-24T00:00:00Z"
     assert paper.code_url == "https://github.com/Idriss-Malek/NCACO"
     assert (paper.votes, paper.stars, paper.comments) == (1, 1, raw["numComments"])
 
@@ -81,6 +82,13 @@ def test_hf_parse_skips_malformed_papers():
     bad = [{}, {"paper": None}, {"paper": {**good["paper"], "id": "not-an-id"}}, "x"]
     bad.append({"paper": {**good["paper"], "publishedAt": "soon"}})
     assert [p.id for p in huggingface.parse(json.dumps([*bad, good]).encode())] == [good["paper"]["id"]]
+
+
+@pytest.mark.parametrize("value", [None, "soon", 5])
+def test_hf_bad_featured_date_does_not_lose_the_paper(value):
+    item = load("hf_day.json")[0]
+    item["paper"]["submittedOnDailyAt"] = value
+    assert huggingface.parse(json.dumps([item]).encode())[0].featured_at is None
 
 
 def test_hf_missing_counts_stay_unknown():

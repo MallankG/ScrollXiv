@@ -30,7 +30,9 @@ def test_real_papers_and_real_model(tmp_path, rules, monkeypatch):
     assert len(papers) >= 20
     papers = papers[:24]
     assert pipeline.enrich(papers, rules, Store(None), lambda: embed, today)
-    assert all(p.summary and p.embedding and len(p.similar) == 20 for p in papers)
+    assert all(p.summary and p.embedding for p in papers)
+    assert any(p.featured_at for p in papers)
+    assert any(p.similar for p in papers)
     assert sum(bool(p.topics) for p in papers) >= 20
     assert any(p.votes for p in papers)
 

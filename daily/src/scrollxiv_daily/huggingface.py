@@ -18,6 +18,13 @@ def _count(value) -> int | None:
     return max(0, value) if isinstance(value, int) and not isinstance(value, bool) else None
 
 
+def _date(value) -> str | None:
+    try:
+        return iso_utc(value)
+    except (TypeError, ValueError):
+        return None
+
+
 def parse(body: bytes) -> list[Paper]:
     items = json.loads(body)
     if not isinstance(items, list):
@@ -42,6 +49,7 @@ def parse(body: bytes) -> list[Paper]:
                 title=title,
                 abstract=abstract,
                 published_at=published,
+                featured_at=_date(raw.get("submittedOnDailyAt")),
                 authors=authors,
                 code_url=code,
                 votes=_count(raw.get("upvotes")),

@@ -23,10 +23,11 @@ CREATE TABLE papers (
   starts INTEGER NOT NULL DEFAULT 0,
   finishes INTEGER NOT NULL DEFAULT 0,
   hot REAL NOT NULL DEFAULT 0,
-  video_id TEXT                       -- the published video, if any
+  video_id TEXT,                      -- the published video, if any
+  fresh_at TEXT GENERATED ALWAYS AS (max(published_at, coalesce(featured_at, ''))) VIRTUAL
 );
 CREATE INDEX papers_hot ON papers(hot DESC);
-CREATE INDEX papers_published ON papers(published_at DESC);
+CREATE INDEX papers_fresh ON papers(fresh_at DESC);
 CREATE INDEX papers_video ON papers(video_id) WHERE video_id IS NOT NULL;
 
 CREATE VIRTUAL TABLE papers_search USING fts5(

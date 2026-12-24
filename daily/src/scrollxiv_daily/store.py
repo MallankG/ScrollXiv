@@ -17,6 +17,7 @@ log = logging.getLogger(__name__)
 FORMAT = f"1:{MODEL}@{REVISION}"
 MAX_ENTRIES = 20_000  # about 9 MB
 MAX_AGE_DAYS = 365
+MIN_SIMILAR = 0.80  # unrelated papers still score about 0.75
 
 
 def text_key(text: str) -> str:
@@ -91,8 +92,10 @@ class Store:
             if paper_id in self.entries:
                 self.entries[paper_id].sent = True
 
-    def similar(self, wanted: list[str], count: int = 20) -> dict[str, list[tuple[str, float]]]:
-        """Closest papers among those in this run and those the worker already has."""
+    def similar(
+        self, wanted: list[str], count: int = 20, least: float = MIN_SIMILAR
+    ) -> dict[str, list[tuple[str, float]]]:
+        """Closest papers scoring `least` or more, from this run or already known to the worker."""
         now = set(wanted)
         known = [i for i, e in self.entries.items() if e.sent or i in now]
         if len(known) < 2:
@@ -110,5 +113,7 @@ class Store:
             top = np.argpartition(-scores, count - 1, axis=1)[:, :count]
             for n, paper_id in enumerate(part):
                 best = sorted(top[n].tolist(), key=lambda j: (-scores[n, j], known[j]))
-                out[paper_id] = [(known[j], round(float(scores[n, j]), 4)) for j in best]
+                out[paper_id] = [
+                    (known[j], round(float(scores[n, j]), 4)) for j in best if scores[n, j] >= least
+                ]
         return out
