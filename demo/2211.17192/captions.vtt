@@ -1,0 +1,199 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.995
+A language model writes one word
+
+00:00:01.995 --> 00:00:02.900
+at a time.
+
+00:00:03.080 --> 00:00:04.605
+And for every new word,
+
+00:00:04.605 --> 00:00:06.580
+the entire huge model has to run
+
+00:00:06.580 --> 00:00:07.300
+again.
+
+00:00:07.510 --> 00:00:08.635
+Could it go faster,
+
+00:00:08.635 --> 00:00:10.280
+and still write the same thing?
+
+00:00:11.070 --> 00:00:12.208
+Try guessing the next word
+
+00:00:12.208 --> 00:00:13.058
+yourself.
+
+00:00:13.058 --> 00:00:14.082
+Once upon a...
+
+00:00:14.082 --> 00:00:14.940
+time.
+
+00:00:15.220 --> 00:00:15.970
+Salt and...
+
+00:00:15.970 --> 00:00:16.370
+pepper.
+
+00:00:16.370 --> 00:00:17.550
+Those are easy.
+
+00:00:17.760 --> 00:00:18.785
+The thief was...
+
+00:00:18.785 --> 00:00:19.980
+That one is hard.
+
+00:00:20.195 --> 00:00:21.770
+Easy words do not need a huge
+
+00:00:21.770 --> 00:00:22.658
+model.
+
+00:00:22.658 --> 00:00:24.795
+A small, quick one often gets them
+
+00:00:24.795 --> 00:00:25.520
+right.
+
+00:00:26.335 --> 00:00:28.560
+So let the small model race ahead,
+
+00:00:28.560 --> 00:00:30.490
+and draft the next few words.
+
+00:00:30.715 --> 00:00:32.540
+Then the big model reads the whole
+
+00:00:32.540 --> 00:00:34.640
+draft in one single run.
+
+00:00:34.830 --> 00:00:36.255
+Good guesses stay.
+
+00:00:36.255 --> 00:00:38.130
+The first wrong one is replaced,
+
+00:00:38.130 --> 00:00:39.655
+and anything after it is thrown
+
+00:00:39.655 --> 00:00:40.430
+away.
+
+00:00:40.655 --> 00:00:42.805
+Then the small model drafts again,
+
+00:00:42.805 --> 00:00:44.430
+and the big one checks again.
+
+00:00:44.645 --> 00:00:45.870
+In this example,
+
+00:00:45.870 --> 00:00:47.595
+that is eight new words from only
+
+00:00:47.595 --> 00:00:49.320
+two runs of the big model.
+
+00:00:50.100 --> 00:00:51.338
+Why does this help?
+
+00:00:51.338 --> 00:00:53.325
+Writing is slow because each word
+
+00:00:53.325 --> 00:00:54.820
+needs the one before it.
+
+00:00:54.995 --> 00:00:56.670
+But once a draft exists,
+
+00:00:56.670 --> 00:00:58.532
+the big model can test every word
+
+00:00:58.532 --> 00:01:00.070
+in it side by side.
+
+00:01:00.315 --> 00:01:02.040
+So here, two runs do the work of
+
+00:01:02.040 --> 00:01:02.740
+eight.
+
+00:01:03.480 --> 00:01:05.050
+But is it still the big model's
+
+00:01:05.050 --> 00:01:05.925
+writing?
+
+00:01:05.925 --> 00:01:08.450
+Yes, thanks to a careful rule.
+
+00:01:08.450 --> 00:01:09.950
+Both models give each word a
+
+00:01:09.950 --> 00:01:11.030
+probability.
+
+00:01:11.220 --> 00:01:12.795
+If the big model likes the word at
+
+00:01:12.795 --> 00:01:13.770
+least as much,
+
+00:01:13.770 --> 00:01:14.770
+it stays.
+
+00:01:14.960 --> 00:01:16.935
+If not, it stays only some of the
+
+00:01:16.935 --> 00:01:17.923
+time.
+
+00:01:17.923 --> 00:01:19.585
+That keeps the big model's odds
+
+00:01:19.585 --> 00:01:21.220
+exactly as they were.
+
+00:01:21.970 --> 00:01:23.420
+The authors tried it on a model
+
+00:01:23.420 --> 00:01:25.500
+called T5-XXL.
+
+00:01:25.680 --> 00:01:27.680
+It ran two to three times faster
+
+00:01:27.680 --> 00:01:29.090
+than the standard version.
+
+00:01:29.280 --> 00:01:30.980
+The outputs were identical,
+
+00:01:30.980 --> 00:01:32.950
+and nothing had to be retrained.
+
+00:01:33.800 --> 00:01:35.937
+So here is the idea to keep.
+
+00:01:35.937 --> 00:01:37.550
+Let a small model guess,
+
+00:01:37.550 --> 00:01:38.990
+and let the big one check.
+
+00:01:39.180 --> 00:01:40.580
+The catch: if the guesses are
+
+00:01:40.580 --> 00:01:42.530
+poor, you gain very little.
+
+00:01:42.700 --> 00:01:44.300
+And you have to keep two models in
+
+00:01:44.300 --> 00:01:45.110
+memory.

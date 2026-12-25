@@ -1,0 +1,891 @@
+{
+ "paper_id": "1706.03762",
+ "source": "unknown",
+ "storyboard": {
+  "paper_id": "1706.03762",
+  "title": "How attention lets every word see every other word",
+  "one_idea": "Instead of reading words one after another, let every word look directly at every other word at the same time.",
+  "takeaway": "Let every word look at every other word, all at once. No waiting, and better translations.",
+  "scenes": [
+   {
+    "id": "s1",
+    "purpose": "hook",
+    "template": "HookQuestion",
+    "params": {
+     "question": "How does a machine know what “it” means?",
+     "emphasis": [
+      "“it”"
+     ],
+     "visual": "sentence",
+     "tokens": [
+      "The",
+      "robot",
+      "dropped",
+      "the",
+      "cup",
+      "because",
+      "it",
+      "was",
+      "slippery"
+     ],
+     "focus": 6,
+     "candidates": [
+      1,
+      4
+     ]
+    },
+    "beats": [
+     {
+      "id": "s1.b1",
+      "say": "The robot dropped the cup, because it was slippery.",
+      "show": "The sentence appears word by word",
+      "sources": []
+     },
+     {
+      "id": "s1.b2",
+      "say": "What was slippery? The robot, or the cup?",
+      "show": "The word it points at both",
+      "sources": []
+     },
+     {
+      "id": "s1.b3",
+      "say": "You knew right away. A machine has to work it out.",
+      "show": "The question lights up",
+      "sources": []
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "purpose": "problem",
+    "template": "StepRace",
+    "params": {
+     "title": "The old way: one word at a time",
+     "lanes": [
+      {
+       "label": "Recurrent model",
+       "tokens": [
+        "The",
+        "robot",
+        "dropped",
+        "the",
+        "cup",
+        "because",
+        "it",
+        "was",
+        "slippery"
+       ],
+       "chunks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "compare"
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s2.b1",
+      "say": "Many leading models used to be recurrent. They read text in order.",
+      "show": "An empty row of words waits",
+      "sources": [
+       "abs.p1",
+       "s1.p2"
+      ]
+     },
+     {
+      "id": "s2.b2",
+      "say": "Word by word, each step has to wait for the one before it.",
+      "show": "Words light up one after another while steps count up",
+      "sources": [
+       "s1.p2"
+      ]
+     },
+     {
+      "id": "s2.b3",
+      "say": "Nine words, nine steps. Longer text means even more waiting.",
+      "show": "The step count stands out",
+      "sources": [
+       "s1.p2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "purpose": "idea",
+    "template": "TokenAttention",
+    "params": {
+     "title": "Attention: look everywhere at once",
+     "tokens": [
+      "robot",
+      "dropped",
+      "cup",
+      "because",
+      "it",
+      "was",
+      "slippery"
+     ],
+     "focus": 4,
+     "weights": [
+      13.8,
+      5.1,
+      56.1,
+      2.8,
+      8.4,
+      2.5,
+      11.3
+     ],
+     "meaning": "the cup",
+     "all_pairs": true
+    },
+    "beats": [
+     {
+      "id": "s3.b1",
+      "say": "The Transformer drops that. It is built only on attention.",
+      "show": "The words line up",
+      "sources": [
+       "abs.p1",
+       "s1.p4"
+      ]
+     },
+     {
+      "id": "s3.b2",
+      "say": "Here, the word it looks straight at every word in the sentence.",
+      "show": "Lines reach from it to every word",
+      "sources": [
+       "s2.p2"
+      ]
+     },
+     {
+      "id": "s3.b3",
+      "say": "Each one gets a share of its attention. The cup gets the most.",
+      "show": "Lines grow thick or thin",
+      "sources": []
+     },
+     {
+      "id": "s3.b4",
+      "say": "Then it soaks up what it found, and now it means the cup.",
+      "show": "Light flows into the word",
+      "sources": []
+     },
+     {
+      "id": "s3.b5",
+      "say": "And every word does this at the same time.",
+      "show": "Lines join all pairs",
+      "sources": [
+       "s3.p8"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "purpose": "idea",
+    "template": "ScoresToWeights",
+    "params": {
+     "title": "Where the shares come from",
+     "query": "it",
+     "items": [
+      {
+       "label": "robot",
+       "score": 1.2
+      },
+      {
+       "label": "dropped",
+       "score": 0.2
+      },
+      {
+       "label": "cup",
+       "score": 2.6
+      },
+      {
+       "label": "because",
+       "score": -0.4
+      },
+      {
+       "label": "it",
+       "score": 0.7
+      },
+      {
+       "label": "was",
+       "score": -0.5
+      },
+      {
+       "label": "slippery",
+       "score": 1.0
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s4.b1",
+      "say": "Where do those shares come from? Each word sends out a query, like a question.",
+      "show": "The query visits every word",
+      "sources": [
+       "s3.p6"
+      ]
+     },
+     {
+      "id": "s4.b2",
+      "say": "Every word also has a key. The better the match, the higher the score.",
+      "show": "Score bars grow",
+      "sources": [
+       "s3.p6"
+      ]
+     },
+     {
+      "id": "s4.b3",
+      "say": "Then softmax turns the scores into shares that add up to one hundred percent.",
+      "show": "Bars turn into percentages",
+      "sources": [
+       "s3.p7"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "purpose": "idea",
+    "template": "FormulaBuild",
+    "params": {
+     "title": "The same thing in one line",
+     "steps": [
+      {
+       "tex": "QK^\\top",
+       "note": "Compare queries with keys"
+      },
+      {
+       "tex": "\\mathrm{softmax}\\left(\\frac{QK^\\top}{\\sqrt{d_k}}\\right)",
+       "note": "Scale down, then turn into shares"
+      },
+      {
+       "tex": "\\mathrm{softmax}\\left(\\frac{QK^\\top}{\\sqrt{d_k}}\\right)V",
+       "note": "Use the shares to mix the values"
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s5.b1",
+      "say": "As maths, it is one short line. Queries times keys gives the scores.",
+      "show": "The first part of the formula",
+      "sources": [
+       "s3.p7",
+       "s3.p8"
+      ]
+     },
+     {
+      "id": "s5.b2",
+      "say": "Scale them down, and softmax makes them shares.",
+      "show": "The formula grows",
+      "sources": [
+       "s3.p7"
+      ]
+     },
+     {
+      "id": "s5.b3",
+      "say": "The shares then mix the values: what each word has to say.",
+      "show": "The last letter joins",
+      "sources": [
+       "s3.p6",
+       "s3.p8"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "purpose": "result",
+    "template": "StepRace",
+    "params": {
+     "title": "No waiting means faster training",
+     "lanes": [
+      {
+       "label": "One by one",
+       "tokens": [
+        "The",
+        "robot",
+        "dropped",
+        "the",
+        "cup",
+        "because",
+        "it",
+        "was",
+        "slippery"
+       ],
+       "chunks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "role": "compare"
+      },
+      {
+       "label": "Attention layer",
+       "tokens": [
+        "The",
+        "robot",
+        "dropped",
+        "the",
+        "cup",
+        "because",
+        "it",
+        "was",
+        "slippery"
+       ],
+       "chunks": [
+        9
+       ],
+       "role": "result"
+      }
+     ]
+    },
+    "beats": [
+     {
+      "id": "s6.b1",
+      "say": "Now no word waits for another, so the work can be done side by side.",
+      "show": "Two empty lanes",
+      "sources": [
+       "abs.p1",
+       "s1.p4"
+      ]
+     },
+     {
+      "id": "s6.b2",
+      "say": "While the old way takes nine steps, an attention layer takes one.",
+      "show": "Both lanes run",
+      "sources": [
+       "s4.p5"
+      ]
+     },
+     {
+      "id": "s6.b3",
+      "say": "The paper reports much shorter training time.",
+      "show": "The step counts are compared",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "purpose": "result",
+    "template": "KeyNumber",
+    "params": {
+     "title": "It translated better",
+     "value": 28.4,
+     "decimals": 1,
+     "suffix": " BLEU",
+     "label": "English to German translation",
+     "points": [
+      "Over 2 BLEU above the best before",
+      "3.5 days on eight GPUs for the English to French model"
+     ]
+    },
+    "beats": [
+     {
+      "id": "s7.b1",
+      "say": "From English to German, it scored twenty-eight point four on BLEU, a common test of translation.",
+      "show": "The score counts up",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s7.b2",
+      "say": "That beat the best earlier results by more than two points.",
+      "show": "The gain appears",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s7.b3",
+      "say": "The English to French model trained for just three and a half days, on eight GPUs.",
+      "show": "The training time appears",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s8",
+    "purpose": "limits",
+    "template": "EndCard",
+    "params": {
+     "takeaway": "Let every word look at every other word, all at once",
+     "emphasis": [
+      "all at once"
+     ],
+     "limits": [
+      "Tested on translation and sentence parsing",
+      "Twice the text means four times the pairs"
+     ],
+     "paper": "Attention Is All You Need"
+    },
+    "beats": [
+     {
+      "id": "s8.b1",
+      "say": "So remember this: let every word look at every other word, all at once.",
+      "show": "The takeaway",
+      "sources": [
+       "abs.p1",
+       "s1.p4"
+      ]
+     },
+     {
+      "id": "s8.b2",
+      "say": "The paper tested translation and sentence parsing.",
+      "show": "First limit",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s8.b3",
+      "say": "And there is a cost. Twice the text means four times as many pairs to compare.",
+      "show": "Second limit",
+      "sources": []
+     }
+    ]
+   }
+  ]
+ },
+ "result": {
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "captions": "captions.vtt",
+  "duration": 111.467,
+  "width": 1080,
+  "height": 1920,
+  "timeline": [
+   {
+    "beat": "s1.b1",
+    "scene": "s1",
+    "start": 0.0,
+    "end": 3.13,
+    "say": "The robot dropped the cup, because it was slippery.",
+    "sources": []
+   },
+   {
+    "beat": "s1.b2",
+    "scene": "s1",
+    "start": 3.13,
+    "end": 5.81,
+    "say": "What was slippery? The robot, or the cup?",
+    "sources": []
+   },
+   {
+    "beat": "s1.b3",
+    "scene": "s1",
+    "start": 5.81,
+    "end": 9.55,
+    "say": "You knew right away. A machine has to work it out.",
+    "sources": []
+   },
+   {
+    "beat": "s2.b1",
+    "scene": "s2",
+    "start": 9.55,
+    "end": 14.1,
+    "say": "Many leading models used to be recurrent. They read text in order.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. …"
+     },
+     {
+      "id": "s1.p2",
+      "section": "1 Introduction",
+      "text": "Recurrent models typically factor computation along the symbol positions of the input and output sequences. Aligning the positions to steps in computation time, they generate a sequence of hidden states h_t, as a function of the previous hidden state h_{t-1} and the input for position t. …"
+     }
+    ]
+   },
+   {
+    "beat": "s2.b2",
+    "scene": "s2",
+    "start": 14.1,
+    "end": 17.89,
+    "say": "Word by word, each step has to wait for the one before it.",
+    "sources": [
+     {
+      "id": "s1.p2",
+      "section": "1 Introduction",
+      "text": "… Aligning the positions to steps in computation time, they generate a sequence of hidden states h_t, as a function of the previous hidden state h_{t-1} and the input for position t. …"
+     }
+    ]
+   },
+   {
+    "beat": "s2.b3",
+    "scene": "s2",
+    "start": 17.89,
+    "end": 22.92,
+    "say": "Nine words, nine steps. Longer text means even more waiting.",
+    "sources": [
+     {
+      "id": "s1.p2",
+      "section": "1 Introduction",
+      "text": "… This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as memory constraints limit batching across examples."
+     }
+    ]
+   },
+   {
+    "beat": "s3.b1",
+    "scene": "s3",
+    "start": 22.92,
+    "end": 26.97,
+    "say": "The Transformer drops that. It is built only on attention.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. …"
+     },
+     {
+      "id": "s1.p4",
+      "section": "1 Introduction",
+      "text": "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b2",
+    "scene": "s3",
+    "start": 26.97,
+    "end": 30.49,
+    "say": "Here, the word it looks straight at every word in the sentence.",
+    "sources": [
+     {
+      "id": "s2.p2",
+      "section": "2 Background",
+      "text": "Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a single sequence in order to compute a representation of the sequence. …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b3",
+    "scene": "s3",
+    "start": 30.49,
+    "end": 34.52,
+    "say": "Each one gets a share of its attention. The cup gets the most.",
+    "sources": []
+   },
+   {
+    "beat": "s3.b4",
+    "scene": "s3",
+    "start": 34.52,
+    "end": 37.91,
+    "say": "Then it soaks up what it found, and now it means the cup.",
+    "sources": []
+   },
+   {
+    "beat": "s3.b5",
+    "scene": "s3",
+    "start": 37.91,
+    "end": 41.22,
+    "say": "And every word does this at the same time.",
+    "sources": [
+     {
+      "id": "s3.p8",
+      "section": "3.2.1 Scaled Dot-Product Attention",
+      "text": "In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q. The keys and values are also packed together into matrices K and V. We compute the matrix of outputs as: Attention(Q, K, V) = softmax(QK^T / √d_k) V"
+     }
+    ]
+   },
+   {
+    "beat": "s4.b1",
+    "scene": "s4",
+    "start": 41.22,
+    "end": 45.79,
+    "say": "Where do those shares come from? Each word sends out a query, like a question.",
+    "sources": [
+     {
+      "id": "s3.p6",
+      "section": "3.2 Attention",
+      "text": "An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. …"
+     }
+    ]
+   },
+   {
+    "beat": "s4.b2",
+    "scene": "s4",
+    "start": 45.79,
+    "end": 50.33,
+    "say": "Every word also has a key. The better the match, the higher the score.",
+    "sources": [
+     {
+      "id": "s3.p6",
+      "section": "3.2 Attention",
+      "text": "… The output is computed as a weighted sum of the values, where the weight assigned to each value is computed by a compatibility function of the query with the corresponding key."
+     }
+    ]
+   },
+   {
+    "beat": "s4.b3",
+    "scene": "s4",
+    "start": 50.33,
+    "end": 55.92,
+    "say": "Then softmax turns the scores into shares that add up to one hundred percent.",
+    "sources": [
+     {
+      "id": "s3.p7",
+      "section": "3.2.1 Scaled Dot-Product Attention",
+      "text": "The input consists of queries and keys of dimension d_k, and values of dimension d_v. We compute the dot products of the query with all keys, divide each by √d_k, and apply a softmax function to obtain the weights on the values."
+     }
+    ]
+   },
+   {
+    "beat": "s5.b1",
+    "scene": "s5",
+    "start": 55.92,
+    "end": 60.8,
+    "say": "As maths, it is one short line. Queries times keys gives the scores.",
+    "sources": [
+     {
+      "id": "s3.p7",
+      "section": "3.2.1 Scaled Dot-Product Attention",
+      "text": "The input consists of queries and keys of dimension d_k, and values of dimension d_v. We compute the dot products of the query with all keys, divide each by √d_k, and apply a softmax function to obtain the weights on the values."
+     },
+     {
+      "id": "s3.p8",
+      "section": "3.2.1 Scaled Dot-Product Attention",
+      "text": "In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q. The keys and values are also packed together into matrices K and V. We compute the matrix of outputs as: Attention(Q, K, V) = softmax(QK^T / √d_k) V"
+     }
+    ]
+   },
+   {
+    "beat": "s5.b2",
+    "scene": "s5",
+    "start": 60.8,
+    "end": 63.98,
+    "say": "Scale them down, and softmax makes them shares.",
+    "sources": [
+     {
+      "id": "s3.p7",
+      "section": "3.2.1 Scaled Dot-Product Attention",
+      "text": "The input consists of queries and keys of dimension d_k, and values of dimension d_v. We compute the dot products of the query with all keys, divide each by √d_k, and apply a softmax function to obtain the weights on the values."
+     }
+    ]
+   },
+   {
+    "beat": "s5.b3",
+    "scene": "s5",
+    "start": 63.98,
+    "end": 68.51,
+    "say": "The shares then mix the values: what each word has to say.",
+    "sources": [
+     {
+      "id": "s3.p6",
+      "section": "3.2 Attention",
+      "text": "An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum of the values …"
+     },
+     {
+      "id": "s3.p8",
+      "section": "3.2.1 Scaled Dot-Product Attention",
+      "text": "In practice, we compute the attention function on a set of queries simultaneously, packed together into a matrix Q. The keys and values are also packed together into matrices K and V. We compute the matrix of outputs as: Attention(Q, K, V) = softmax(QK^T / √d_k) V"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b1",
+    "scene": "s6",
+    "start": 68.51,
+    "end": 72.97,
+    "say": "Now no word waits for another, so the work can be done side by side.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. …"
+     },
+     {
+      "id": "s1.p4",
+      "section": "1 Introduction",
+      "text": "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization …"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b2",
+    "scene": "s6",
+    "start": 72.97,
+    "end": 77.12,
+    "say": "While the old way takes nine steps, an attention layer takes one.",
+    "sources": [
+     {
+      "id": "s4.p5",
+      "section": "4 Why Self-Attention",
+      "text": "… a self-attention layer connects all positions with a constant number of sequentially executed operations, whereas a recurrent layer requires O(n) sequential operations."
+     }
+    ]
+   },
+   {
+    "beat": "s6.b3",
+    "scene": "s6",
+    "start": 77.12,
+    "end": 80.51,
+    "say": "The paper reports much shorter training time.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. …"
+     }
+    ]
+   },
+   {
+    "beat": "s7.b1",
+    "scene": "s7",
+    "start": 80.51,
+    "end": 87.38,
+    "say": "From English to German, it scored twenty-eight point four on BLEU, a common test of translation.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task …"
+     }
+    ]
+   },
+   {
+    "beat": "s7.b2",
+    "scene": "s7",
+    "start": 87.38,
+    "end": 91.11,
+    "say": "That beat the best earlier results by more than two points.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. …"
+     }
+    ]
+   },
+   {
+    "beat": "s7.b3",
+    "scene": "s7",
+    "start": 91.11,
+    "end": 97.06,
+    "say": "The English to French model trained for just three and a half days, on eight GPUs.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. …"
+     }
+    ]
+   },
+   {
+    "beat": "s8.b1",
+    "scene": "s8",
+    "start": 97.06,
+    "end": 101.97,
+    "say": "So remember this: let every word look at every other word, all at once.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. …"
+     },
+     {
+      "id": "s1.p4",
+      "section": "1 Introduction",
+      "text": "… The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs."
+     }
+    ]
+   },
+   {
+    "beat": "s8.b2",
+    "scene": "s8",
+    "start": 101.97,
+    "end": 105.58,
+    "say": "The paper tested translation and sentence parsing.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Experiments on two machine translation tasks show these models to be superior in quality … We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing …"
+     }
+    ]
+   },
+   {
+    "beat": "s8.b3",
+    "scene": "s8",
+    "start": 105.58,
+    "end": 111.46,
+    "say": "And there is a cost. Twice the text means four times as many pairs to compare.",
+    "sources": []
+   }
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "template": "HookQuestion",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s2",
+    "template": "StepRace",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s3",
+    "template": "TokenAttention",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s4",
+    "template": "ScoresToWeights",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s5",
+    "template": "FormulaBuild",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s6",
+    "template": "StepRace",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s7",
+    "template": "KeyNumber",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s8",
+    "template": "EndCard",
+    "attempts": 1,
+    "used_fallback": false
+   }
+  ]
+ },
+ "model": "none (storyboard written by hand)",
+ "prompt_version": "none",
+ "model_calls": 0
+}

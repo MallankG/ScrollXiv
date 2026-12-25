@@ -1,0 +1,37 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "scrollxiv",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-01",
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "../web/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Pages go through the worker for security headers. Files with a hash in their name are served
+    // straight from Cloudflare, which is free and does not count as a request.
+    "run_worker_first": ["/*", "!/assets/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "scrollxiv",
+      // REPLACE BEFORE DEPLOYING with the id printed by `npx wrangler d1 create scrollxiv`.
+      // Local development works with this placeholder.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "scrollxiv-media" }],
+  "ratelimits": [
+    { "name": "RATE_DEVICE", "namespace_id": "4101", "simple": { "limit": 40, "period": 60 } },
+    { "name": "RATE_IP", "namespace_id": "4102", "simple": { "limit": 150, "period": 60 } },
+    { "name": "RATE_STRICT", "namespace_id": "4103", "simple": { "limit": 20, "period": 60 } }
+  ],
+  "vars": {
+    "AUTO_PUBLISH": "false",
+    "MAX_STORAGE_BYTES": "8000000000",
+    "HF_BASE": "https://huggingface.co"
+  },
+  "triggers": { "crons": ["7 * * * *"] }
+}

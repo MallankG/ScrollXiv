@@ -1,0 +1,22 @@
+{
+ "id": "2211.17192",
+ "title": "Fast Inference from Transformers via Speculative Decoding",
+ "authors": [
+  "Yaniv Leviathan",
+  "Matan Kalman",
+  "Yossi Matias"
+ ],
+ "abstract": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs, by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs.",
+ "summary": "Let a small model guess ahead, and let the big model check. Two to three times faster, same output.",
+ "code_url": null,
+ "published_at": "2022-11-30T17:33:28Z",
+ "featured_at": null,
+ "votes": 11,
+ "comments": 0,
+ "stars": 0,
+ "topics": [
+  "language-models",
+  "efficiency"
+ ],
+ "embedding": "+QX8AwMC+gEC/gH2AwMEAfsBB/wK+fwA/wEG/P/jAv8IAgX/+AD8AvwA//8F/v//+AD+BQEIAf4ECwb//gr0BAAB/QH/AQEGAAUH/wP/AQAB/PoB+f7//wUB/QICAvkCAAUDNAIB/gEE+vr8/f78/gb/B/wIAP8G+wUD/gD5AhIFBgAK+f4D//38/AT6AAD++ggCAPr9AwoA9QQBBAD9/fr++wr9/Pv/AgAFAAAC/gP2+gAJ/P0BCv71/AL//f7/+gf8/AEI+vr8BPsB/f3/AgIDAP0DA/0BAgIEBP38Adn8BfoI9AH5CwX8AvwBAAf8AvgA//4D8wUEFvkHAPwBBQAJCAwEBAH4/fn29v78AQIJA/4L/P/9/vr9AgcA9f0B/fz6/QL7CvsHBQcA9fj/Dv8MAQP+CQEACvr/+wQA/+IAAAYA/Qb4+QL6CAgBBPwM+QL7/v4VBAMBAPoH/v3+A/z+Cf8HB/0GAwP6Agf++v0D/gL//AYA+gD++QL5Av74"
+}

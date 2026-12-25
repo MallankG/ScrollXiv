@@ -1,0 +1,694 @@
+{
+ "paper_id": "2106.09685",
+ "source": "unknown",
+ "storyboard": {
+  "paper_id": "2106.09685",
+  "title": "How to teach a huge model with a tiny add-on",
+  "one_idea": "Freeze the big model and train two thin matrices beside each layer instead.",
+  "takeaway": "Keep the big model frozen and train a tiny add-on: up to 10,000 times fewer numbers to learn.",
+  "scenes": [
+   {
+    "id": "s1",
+    "purpose": "hook",
+    "template": "HookQuestion",
+    "params": {
+     "question": "Do you need to change all 175 billion numbers?",
+     "emphasis": [
+      "all 175 billion"
+     ],
+     "visual": "dots",
+     "count": 175,
+     "share": 0,
+     "label": "Each dot is one billion numbers"
+    },
+    "beats": [
+     {
+      "id": "s1.b1",
+      "say": "GPT-3 is made of one hundred and seventy-five billion numbers.",
+      "show": "A field of dots, one per billion",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s1.b2",
+      "say": "To teach it a new task, the usual way is to adjust every single one.",
+      "show": "Every dot changes colour",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s1.b3",
+      "say": "What if you left them all alone, and trained one tiny extra piece?",
+      "show": "The dots go quiet and one tiny new dot appears",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s2",
+    "purpose": "problem",
+    "template": "NeuralNet",
+    "params": {
+     "title": "Full fine-tuning touches everything",
+     "layers": [
+      4,
+      6,
+      6,
+      6,
+      3
+     ],
+     "steps": [
+      "build",
+      "forward",
+      "backward"
+     ],
+     "notes": [
+      "Every line is a weight",
+      "Try an example",
+      "Correct every weight"
+     ]
+    },
+    "beats": [
+     {
+      "id": "s2.b1",
+      "say": "A network is layers of connections. Each connection has a number, called a weight.",
+      "show": "The network builds",
+      "sources": []
+     },
+     {
+      "id": "s2.b2",
+      "say": "Fine-tuning sends new examples through, and measures the mistakes.",
+      "show": "Signals run through",
+      "sources": []
+     },
+     {
+      "id": "s2.b3",
+      "say": "Then it corrects every weight. So every new task leaves you with another full-size copy.",
+      "show": "Corrections run back",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3",
+    "purpose": "idea",
+    "template": "NeuralNet",
+    "params": {
+     "title": "LoRA leaves the model alone",
+     "layers": [
+      4,
+      6,
+      6,
+      6,
+      3
+     ],
+     "steps": [
+      "build",
+      "freeze",
+      "adapters"
+     ],
+     "notes": [
+      "The same network",
+      "Frozen: nothing here changes",
+      "Only the green parts learn"
+     ]
+    },
+    "beats": [
+     {
+      "id": "s3.b1",
+      "say": "LoRA starts with the same network, already trained on lots of general text.",
+      "show": "The network builds",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s3.b2",
+      "say": "But it freezes all of the original weights.",
+      "show": "The network turns grey",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s3.b3",
+      "say": "Then it adds small trainable parts to every layer, and only those learn.",
+      "show": "Green parts appear beside the layers",
+      "sources": [
+       "abs.p1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s4",
+    "purpose": "idea",
+    "template": "LowRank",
+    "params": {
+     "title": "Inside one layer: two thin strips",
+     "rows": 1000,
+     "cols": 1000,
+     "rank": 4
+    },
+    "beats": [
+     {
+      "id": "s4.b1",
+      "say": "Zoom in on one layer. Its frozen weights form a grid, say a thousand by a thousand.",
+      "show": "The big grid",
+      "sources": [
+       "s4.p2"
+      ]
+     },
+     {
+      "id": "s4.b2",
+      "say": "Next to it, LoRA puts two thin strips, called B and A. Only these get trained.",
+      "show": "Two thin strips",
+      "sources": [
+       "s4.p2"
+      ]
+     },
+     {
+      "id": "s4.b3",
+      "say": "Multiplied together, they fill a full-size grid, which is added to the frozen one.",
+      "show": "The product fills a grid and is added",
+      "sources": [
+       "s4.p2"
+      ]
+     },
+     {
+      "id": "s4.b4",
+      "say": "The big grid has a million numbers. The strips have only eight thousand.",
+      "show": "The counts are compared",
+      "sources": []
+     }
+    ]
+   },
+   {
+    "id": "s5",
+    "purpose": "idea",
+    "template": "MatrixMultiply",
+    "params": {
+     "title": "Two thin strips fill a whole grid",
+     "left": [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       0
+      ],
+      [
+       3
+      ]
+     ],
+     "right": [
+      [
+       2,
+       1,
+       0,
+       3
+      ]
+     ],
+     "left_label": "column",
+     "right_label": "row",
+     "result_label": "16 numbers from 8"
+    },
+    "beats": [
+     {
+      "id": "s5.b1",
+      "say": "How can strips fill a whole grid? Take one column and one row.",
+      "show": "A column and a row",
+      "sources": []
+     },
+     {
+      "id": "s5.b2",
+      "say": "Each square is just one number times another.",
+      "show": "One square is worked out",
+      "sources": []
+     },
+     {
+      "id": "s5.b3",
+      "say": "So eight numbers make sixteen. The grid can only hold simple patterns, and LoRA bets that a new task needs no more than that.",
+      "show": "The rest fills in",
+      "sources": [
+       "s1.p3",
+       "s4.p2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "purpose": "result",
+    "template": "KeyNumber",
+    "params": {
+     "title": "The result on GPT-3",
+     "value": 10000,
+     "suffix": "×",
+     "label": "fewer numbers to train",
+     "points": [
+      "3× less GPU memory",
+      "Quality on par or better",
+      "No extra delay when it runs"
+     ]
+    },
+    "beats": [
+     {
+      "id": "s6.b1",
+      "say": "Compared with full fine-tuning of GPT-3, LoRA can train ten thousand times fewer numbers.",
+      "show": "The number counts up",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s6.b2",
+      "say": "It can cut GPU memory by three times.",
+      "show": "Memory",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s6.b3",
+      "say": "Across the models they tested, quality was as good, or better.",
+      "show": "Quality",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s6.b4",
+      "say": "And once the strips are merged in, running it adds no extra delay.",
+      "show": "Speed",
+      "sources": [
+       "abs.p1",
+       "s1.p6"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s7",
+    "purpose": "limits",
+    "template": "EndCard",
+    "params": {
+     "takeaway": "Keep the big model. Train a tiny add-on.",
+     "emphasis": [
+      "tiny add-on"
+     ],
+     "limits": [
+      "You still need the big model to run it",
+      "How thin to make the strips is your choice"
+     ],
+     "paper": "LoRA: Low-Rank Adaptation of Large Language Models"
+    },
+    "beats": [
+     {
+      "id": "s7.b1",
+      "say": "So keep the big model as it is, and train a tiny add-on instead.",
+      "show": "The takeaway",
+      "sources": [
+       "abs.p1"
+      ]
+     },
+     {
+      "id": "s7.b2",
+      "say": "You still need the big model to run it.",
+      "show": "First limit",
+      "sources": []
+     },
+     {
+      "id": "s7.b3",
+      "say": "And you have to choose how thin the strips are. Too thin, and they may not learn enough.",
+      "show": "Second limit",
+      "sources": [
+       "s7.p10"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "result": {
+  "video": "video.mp4",
+  "thumbnail": "thumbnail.jpg",
+  "captions": "captions.vtt",
+  "duration": 113.533,
+  "width": 1080,
+  "height": 1920,
+  "timeline": [
+   {
+    "beat": "s1.b1",
+    "scene": "s1",
+    "start": 0.0,
+    "end": 5.2,
+    "say": "GPT-3 is made of one hundred and seventy-five billion numbers.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. …"
+     }
+    ]
+   },
+   {
+    "beat": "s1.b2",
+    "scene": "s1",
+    "start": 5.2,
+    "end": 10.06,
+    "say": "To teach it a new task, the usual way is to adjust every single one.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. …"
+     }
+    ]
+   },
+   {
+    "beat": "s1.b3",
+    "scene": "s1",
+    "start": 10.06,
+    "end": 14.86,
+    "say": "What if you left them all alone, and trained one tiny extra piece?",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. …"
+     }
+    ]
+   },
+   {
+    "beat": "s2.b1",
+    "scene": "s2",
+    "start": 14.86,
+    "end": 20.17,
+    "say": "A network is layers of connections. Each connection has a number, called a weight.",
+    "sources": []
+   },
+   {
+    "beat": "s2.b2",
+    "scene": "s2",
+    "start": 20.17,
+    "end": 24.4,
+    "say": "Fine-tuning sends new examples through, and measures the mistakes.",
+    "sources": []
+   },
+   {
+    "beat": "s2.b3",
+    "scene": "s2",
+    "start": 24.4,
+    "end": 30.74,
+    "say": "Then it corrects every weight. So every new task leaves you with another full-size copy.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b1",
+    "scene": "s3",
+    "start": 30.74,
+    "end": 35.79,
+    "say": "LoRA starts with the same network, already trained on lots of general text.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b2",
+    "scene": "s3",
+    "start": 35.79,
+    "end": 38.61,
+    "say": "But it freezes all of the original weights.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. …"
+     }
+    ]
+   },
+   {
+    "beat": "s3.b3",
+    "scene": "s3",
+    "start": 38.61,
+    "end": 43.86,
+    "say": "Then it adds small trainable parts to every layer, and only those learn.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. …"
+     }
+    ]
+   },
+   {
+    "beat": "s4.b1",
+    "scene": "s4",
+    "start": 43.86,
+    "end": 49.96,
+    "say": "Zoom in on one layer. Its frozen weights form a grid, say a thousand by a thousand.",
+    "sources": [
+     {
+      "id": "s4.p2",
+      "section": "4.1 Low-Rank-Parametrized Update Matrices",
+      "text": "For a pre-trained weight matrix W_0 ∈ ℝ^{d×k}, we constrain its update by representing the latter with a low-rank decomposition W_0 + ΔW = W_0 + BA, where B ∈ ℝ^{d×r}, A ∈ ℝ^{r×k}, and the rank r ≪ min(d, k). During training, W_0 is frozen and does not receive gradient updates …"
+     }
+    ]
+   },
+   {
+    "beat": "s4.b2",
+    "scene": "s4",
+    "start": 49.96,
+    "end": 55.39,
+    "say": "Next to it, LoRA puts two thin strips, called B and A. Only these get trained.",
+    "sources": [
+     {
+      "id": "s4.p2",
+      "section": "4.1 Low-Rank-Parametrized Update Matrices",
+      "text": "… we constrain its update by representing the latter with a low-rank decomposition W_0 + ΔW = W_0 + BA, where B ∈ ℝ^{d×r}, A ∈ ℝ^{r×k}, and the rank r ≪ min(d, k). During training, W_0 is frozen and does not receive gradient updates, while A and B contain trainable parameters."
+     }
+    ]
+   },
+   {
+    "beat": "s4.b3",
+    "scene": "s4",
+    "start": 55.39,
+    "end": 60.85,
+    "say": "Multiplied together, they fill a full-size grid, which is added to the frozen one.",
+    "sources": [
+     {
+      "id": "s4.p2",
+      "section": "4.1 Low-Rank-Parametrized Update Matrices",
+      "text": "… we constrain its update by representing the latter with a low-rank decomposition W_0 + ΔW = W_0 + BA, where B ∈ ℝ^{d×r}, A ∈ ℝ^{r×k}, and the rank r ≪ min(d, k). During training, W_0 is frozen and does not receive gradient updates, while A and B contain trainable parameters."
+     }
+    ]
+   },
+   {
+    "beat": "s4.b4",
+    "scene": "s4",
+    "start": 60.85,
+    "end": 66.11,
+    "say": "The big grid has a million numbers. The strips have only eight thousand.",
+    "sources": []
+   },
+   {
+    "beat": "s5.b1",
+    "scene": "s5",
+    "start": 66.11,
+    "end": 70.16,
+    "say": "How can strips fill a whole grid? Take one column and one row.",
+    "sources": []
+   },
+   {
+    "beat": "s5.b2",
+    "scene": "s5",
+    "start": 70.16,
+    "end": 73.08,
+    "say": "Each square is just one number times another.",
+    "sources": []
+   },
+   {
+    "beat": "s5.b3",
+    "scene": "s5",
+    "start": 73.08,
+    "end": 82.13,
+    "say": "So eight numbers make sixteen. The grid can only hold simple patterns, and LoRA bets that a new task needs no more than that.",
+    "sources": [
+     {
+      "id": "s1.p3",
+      "section": "1 Introduction",
+      "text": "We hypothesize that the change in weights during model adaptation also has a low “intrinsic rank”, leading to our proposed Low-Rank Adaptation (LoRA) approach. …"
+     },
+     {
+      "id": "s4.p2",
+      "section": "4.1 Low-Rank-Parametrized Update Matrices",
+      "text": "For a pre-trained weight matrix W_0 ∈ ℝ^{d×k}, we constrain its update by representing the latter with a low-rank decomposition W_0 + ΔW = W_0 + BA, where B ∈ ℝ^{d×r}, A ∈ ℝ^{r×k}, and the rank r ≪ min(d, k). …"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b1",
+    "scene": "s6",
+    "start": 82.13,
+    "end": 88.58,
+    "say": "Compared with full fine-tuning of GPT-3, LoRA can train ten thousand times fewer numbers.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. …"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b2",
+    "scene": "s6",
+    "start": 88.58,
+    "end": 91.75,
+    "say": "It can cut GPU memory by three times.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. …"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b3",
+    "scene": "s6",
+    "start": 91.75,
+    "end": 95.95,
+    "say": "Across the models they tested, quality was as good, or better.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. …"
+     }
+    ]
+   },
+   {
+    "beat": "s6.b4",
+    "scene": "s6",
+    "start": 95.95,
+    "end": 100.92,
+    "say": "And once the strips are merged in, running it adds no extra delay.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. …"
+     },
+     {
+      "id": "s1.p6",
+      "section": "1 Introduction",
+      "text": "Our simple linear design allows us to merge the trainable matrices with the frozen weights when deployed, introducing no inference latency compared to a fully fine-tuned model, by construction."
+     }
+    ]
+   },
+   {
+    "beat": "s7.b1",
+    "scene": "s7",
+    "start": 100.92,
+    "end": 105.33,
+    "say": "So keep the big model as it is, and train a tiny add-on instead.",
+    "sources": [
+     {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "… We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. …"
+     }
+    ]
+   },
+   {
+    "beat": "s7.b2",
+    "scene": "s7",
+    "start": 105.33,
+    "end": 107.86,
+    "say": "You still need the big model to run it.",
+    "sources": []
+   },
+   {
+    "beat": "s7.b3",
+    "scene": "s7",
+    "start": 107.86,
+    "end": 113.54,
+    "say": "And you have to choose how thin the strips are. Too thin, and they may not learn enough.",
+    "sources": [
+     {
+      "id": "s7.p10",
+      "section": "7.2 What is the Optimal Rank r for LoRA?",
+      "text": "However, we do not expect a small r to work for every task or dataset. Consider the following thought experiment: if the downstream task were in a different language than the one used for pre-training, retraining the entire model … could certainly outperform LoRA with a small r."
+     }
+    ]
+   }
+  ],
+  "scenes": [
+   {
+    "id": "s1",
+    "template": "HookQuestion",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s2",
+    "template": "NeuralNet",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s3",
+    "template": "NeuralNet",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s4",
+    "template": "LowRank",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s5",
+    "template": "MatrixMultiply",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s6",
+    "template": "KeyNumber",
+    "attempts": 1,
+    "used_fallback": false
+   },
+   {
+    "id": "s7",
+    "template": "EndCard",
+    "attempts": 1,
+    "used_fallback": false
+   }
+  ]
+ },
+ "model": "none (storyboard written by hand)",
+ "prompt_version": "none",
+ "model_calls": 0
+}

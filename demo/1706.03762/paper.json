@@ -1,0 +1,26 @@
+{
+ "id": "1706.03762",
+ "title": "Attention Is All You Need",
+ "authors": [
+  "Ashish Vaswani",
+  "Noam Shazeer",
+  "Niki Parmar",
+  "Jakob Uszkoreit",
+  "Llion Jones",
+  "Aidan N. Gomez",
+  "Lukasz Kaiser",
+  "Illia Polosukhin"
+ ],
+ "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+ "summary": "Let every word look at every other word, all at once. No waiting, and better translations.",
+ "code_url": null,
+ "published_at": "2017-06-12T17:57:34Z",
+ "featured_at": null,
+ "votes": 154,
+ "comments": 0,
+ "stars": 0,
+ "topics": [
+  "language-models"
+ ],
+ "embedding": "+f37/QH//AMH//72BAkFAf//A/gG/QED/f4AAfriAf0FBP0A+Pj5AQEF//kD+//8+gH++wEJAwIHCAf8/wjyBv0F/QH8BgH+AwEAAwECBfwL/gD5Afv8AfsA+/8BBPkAAwL+MP/7AvsD/gAE9wf3+gAAAgALAf8A/wL7+gD7BQsKBQQH9wMBBAP39wAC/v8C9wv++/3/AQgF9ggFBvT5+/v++ggC+/36APwFAP4H/QX5+fwBBPoFBQAAA/z/A/oL/gUB//0G+/8CB/37+fz+AwMF//0GAfwAAQECBP7+/df9CfsJ9wQEDggD/Pv8AgMABPz9BP4G9gECEgAIBQIH//wE/gf/AwP++gD3+AL/AQIHBPsFAfr9+Pz5///9Af/8AQUBAAL6BwIGBggB9fb/CQEH/goBDf4BD/0A+v3+/d4CAwgCAgH2/v35AgkB+wYOAAH//AAT/AP8//YC//wBAwD9Cf8FAgMGCAH4BAH+/fgCBAQD/wED/Pr7AwT2AAX7"
+}

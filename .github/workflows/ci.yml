@@ -1,0 +1,71 @@
+name: Tests
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  WRANGLER_SEND_METRICS: "false"
+jobs:
+  app:
+    name: App and API
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: "*/package-lock.json"
+      - run: npm ci && npm run typecheck && npm test && npm run build
+        working-directory: web
+      - run: npm ci && npm run typecheck && npm test
+        working-directory: worker
+      - run: npx playwright install --with-deps chromium
+        working-directory: web
+      - run: npm run e2e
+        working-directory: web
+      - name: Whole app against the real API
+        run: ./scripts/e2e.sh
+      - name: Whole app on the Render server
+        run: ./scripts/e2e-render.sh
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright
+          path: web/test-results
+  daily:
+    name: Daily paper job
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: daily
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check && uv run pytest -m "not network"
+  generator:
+    name: Video maker
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: generator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: >-
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg libcairo2-dev libpango1.0-dev
+          pkg-config texlive-latex-extra texlive-fonts-recommended dvisvgm fonts-inter fonts-noto-core fonts-noto-cjk
+      - run: docker build -t scrollxiv-render ../render-image
+      # The real voice needs a 3 GB download, so its one test is skipped here. Every other test runs.
+      - run: uv sync --locked --extra render
+      - run: uv run --no-sync ruff check && uv run --no-sync pytest -n 4

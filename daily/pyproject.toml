@@ -1,0 +1,43 @@
+[project]
+name = "scrollxiv-daily"
+version = "0.1.0"
+description = "Daily job: collects new papers, embeds them, finds similar ones and sends them to the ScrollXiv worker"
+requires-python = "==3.12.*"
+license = "MIT"
+dependencies = [
+  "httpx>=0.28,<1",
+  "huggingface-hub>=0.34",
+  "numpy>=2.1,<3",
+  "onnxruntime>=1.20,<2",
+  "tokenizers>=0.21,<1",
+]
+
+[project.scripts]
+scrollxiv-daily = "scrollxiv_daily.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scrollxiv_daily"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = ["network: calls the real Hugging Face API and loads the real model"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "S", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "E501"]
+"src/scrollxiv_daily/text.py" = ["E501"]  # word lists and patterns

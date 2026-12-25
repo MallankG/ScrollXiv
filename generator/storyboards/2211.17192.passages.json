@@ -1,0 +1,29 @@
+{
+  "id": "2211.17192",
+  "version": null,
+  "title": "Fast Inference from Transformers via Speculative Decoding",
+  "authors": [
+    "Yaniv Leviathan",
+    "Matan Kalman",
+    "Yossi Matias"
+  ],
+  "abstract": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs, by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs.",
+  "license": null,
+  "passages": [
+    {
+      "id": "abs.p1",
+      "section": "Abstract",
+      "text": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs, by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and show a 2X-3X acceleration compared to the standard T5X implementation, with identical outputs."
+    },
+    {
+      "id": "s2.p1",
+      "section": "2.1. Overview",
+      "text": "The core idea is to (1) use the more efficient model M_q to generate γ completions …, then (2) use the target model M_p to evaluate all of the guesses and their respective probabilities from M_q in parallel, accepting all those that can lead to an identical distribution, and (3) sampling an additional token from an adjusted distribution to fix the first one that was rejected, or to add an additional one if they are all accepted. That way, each parallel run of the target model M_p will produce at least one new token …, but it can potentially generate many new tokens, up to γ + 1, depending on how well M_q approximates M_p."
+    },
+    {
+      "id": "s2.p4",
+      "section": "2.3. Speculative Sampling",
+      "text": "To sample x ~ p(x), we instead sample x ~ q(x), keeping it if q(x) ≤ p(x), and in case q(x) > p(x) we reject the sample with probability 1 − p(x)/q(x) and sample x again from an adjusted distribution … instead. It's easy to show … that for any distributions p(x) and q(x), and x sampled in this way, indeed x ~ p(x)."
+    }
+  ]
+}

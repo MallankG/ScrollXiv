@@ -1,0 +1,61 @@
+[project]
+name = "scrollxiv-gen"
+version = "0.1.0"
+description = "Turns a research paper into a short vertical explainer video"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pydantic>=2.8",
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5",
+    "pypdf>=5",
+    "numpy>=1.26",
+    "imageio-ffmpeg>=0.5", # used when ffmpeg is not installed
+]
+
+[project.scripts]
+scrollxiv-gen = "scrollxiv_gen.cli:main"
+
+[project.optional-dependencies]
+# Only needed to render without Docker. Also needs LaTeX, cairo and pango on the computer.
+render = ["manim==0.22.1"]
+# The voice. Newer torch versions crash Kokoro.
+voice = [
+    "kokoro==0.9.4",
+    "torch==2.8.0",
+    "soundfile>=0.12",
+    "en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-xdist>=3", "ruff>=0.8", "respx>=0.21"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["scrollxiv_gen"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: renders video or starts Docker; takes seconds to minutes"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"] # we use real typography in text
+
+[tool.ruff.lint.per-file-ignores]
+# Tables of names, text for the model, and small programs inside strings.
+"scrollxiv_gen/render/custom.py" = ["E501"]
+"scrollxiv_gen/render/registry.py" = ["E501"]
+"tests/render/*" = ["E501"]

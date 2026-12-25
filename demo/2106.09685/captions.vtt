@@ -1,0 +1,193 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:02.963
+GPT-3 is made of one hundred and
+
+00:00:02.963 --> 00:00:05.030
+seventy-five billion numbers.
+
+00:00:05.240 --> 00:00:06.815
+To teach it a new task,
+
+00:00:06.815 --> 00:00:08.878
+the usual way is to adjust every
+
+00:00:08.878 --> 00:00:09.890
+single one.
+
+00:00:10.090 --> 00:00:11.790
+What if you left them all alone,
+
+00:00:11.790 --> 00:00:14.110
+and trained one tiny extra piece?
+
+00:00:14.905 --> 00:00:16.130
+A network is layers of
+
+00:00:16.130 --> 00:00:17.368
+connections.
+
+00:00:17.368 --> 00:00:18.905
+Each connection has a number,
+
+00:00:18.905 --> 00:00:20.000
+called a weight.
+
+00:00:20.170 --> 00:00:21.952
+Fine-tuning sends new examples
+
+00:00:21.952 --> 00:00:23.253
+through, and measures the
+
+00:00:23.253 --> 00:00:24.230
+mistakes.
+
+00:00:24.440 --> 00:00:26.428
+Then it corrects every weight.
+
+00:00:26.428 --> 00:00:28.202
+So every new task leaves you with
+
+00:00:28.202 --> 00:00:29.990
+another full-size copy.
+
+00:00:30.825 --> 00:00:32.975
+LoRA starts with the same network,
+
+00:00:32.975 --> 00:00:34.800
+already trained on lots of general
+
+00:00:34.800 --> 00:00:35.620
+text.
+
+00:00:35.790 --> 00:00:37.615
+But it freezes all of the original
+
+00:00:37.615 --> 00:00:38.440
+weights.
+
+00:00:38.665 --> 00:00:40.515
+Then it adds small trainable parts
+
+00:00:40.515 --> 00:00:41.715
+to every layer,
+
+00:00:41.715 --> 00:00:43.110
+and only those learn.
+
+00:00:43.970 --> 00:00:45.670
+Zoom in on one layer.
+
+00:00:45.670 --> 00:00:47.708
+Its frozen weights form a grid,
+
+00:00:47.708 --> 00:00:49.790
+say a thousand by a thousand.
+
+00:00:50.030 --> 00:00:51.705
+Next to it, LoRA puts two thin
+
+00:00:51.705 --> 00:00:53.693
+strips, called B and A.
+
+00:00:53.693 --> 00:00:55.220
+Only these get trained.
+
+00:00:55.455 --> 00:00:56.830
+Multiplied together,
+
+00:00:56.830 --> 00:00:58.655
+they fill a full-size grid,
+
+00:00:58.655 --> 00:01:00.680
+which is added to the frozen one.
+
+00:01:00.870 --> 00:01:02.170
+The big grid has a million
+
+00:01:02.170 --> 00:01:03.095
+numbers.
+
+00:01:03.095 --> 00:01:04.420
+The strips have only eight
+
+00:01:04.420 --> 00:01:05.360
+thousand.
+
+00:01:06.160 --> 00:01:08.010
+How can strips fill a whole grid?
+
+00:01:08.010 --> 00:01:09.990
+Take one column and one row.
+
+00:01:10.195 --> 00:01:11.845
+Each square is just one number
+
+00:01:11.845 --> 00:01:12.910
+times another.
+
+00:01:13.155 --> 00:01:15.542
+So eight numbers make sixteen.
+
+00:01:15.542 --> 00:01:17.055
+The grid can only hold simple
+
+00:01:17.055 --> 00:01:19.242
+patterns, and LoRA bets that a new
+
+00:01:19.242 --> 00:01:21.380
+task needs no more than that.
+
+00:01:22.150 --> 00:01:23.737
+Compared with full fine-tuning of
+
+00:01:23.737 --> 00:01:26.775
+GPT-3, LoRA can train ten thousand
+
+00:01:26.775 --> 00:01:28.410
+times fewer numbers.
+
+00:01:28.590 --> 00:01:30.715
+It can cut GPU memory by three
+
+00:01:30.715 --> 00:01:31.580
+times.
+
+00:01:31.790 --> 00:01:33.653
+Across the models they tested,
+
+00:01:33.653 --> 00:01:34.915
+quality was as good,
+
+00:01:34.915 --> 00:01:35.780
+or better.
+
+00:01:35.950 --> 00:01:37.862
+And once the strips are merged in,
+
+00:01:37.862 --> 00:01:40.170
+running it adds no extra delay.
+
+00:01:40.985 --> 00:01:42.960
+So keep the big model as it is,
+
+00:01:42.960 --> 00:01:45.160
+and train a tiny add-on instead.
+
+00:01:45.365 --> 00:01:46.890
+You still need the big model to
+
+00:01:46.890 --> 00:01:47.690
+run it.
+
+00:01:47.880 --> 00:01:49.167
+And you have to choose how thin
+
+00:01:49.167 --> 00:01:50.292
+the strips are.
+
+00:01:50.292 --> 00:01:52.018
+Too thin, and they may not learn
+
+00:01:52.018 --> 00:01:52.790
+enough.
