@@ -25,10 +25,7 @@ async function post(path: string, body: unknown) {
 }
 
 try {
-  const { papers } = JSON.parse(readFileSync(new URL('../seed/papers.json', import.meta.url), 'utf8')) as { papers: { embedding?: string }[] }
-  // The embeddings in the file are stand-ins for trying things out, so a real site does not get them.
-  const local = ['localhost', '127.0.0.1', '[::1]'].includes(new URL(api).hostname)
-  if (!local) for (const paper of papers) delete paper.embedding
+  const { papers } = JSON.parse(readFileSync(new URL('../seed/papers.json', import.meta.url), 'utf8')) as { papers: object[] }
   for (let at = 0; at < papers.length; at += BATCH) await post('/api/worker/papers', { papers: papers.slice(at, at + BATCH) })
   await post('/api/worker/refresh', {})
   console.log(`Sent ${papers.length} papers to ${api}`)

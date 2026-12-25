@@ -123,7 +123,7 @@ In a second terminal, add some real papers:
 cd worker && npm run seed:local
 ```
 
-Add the three demo videos. Run this in the main folder:
+Add the demo videos. Run this in the main folder:
 
 ```bash
 WORKER_TOKEN=dev-worker-token ADMIN_TOKEN=dev-admin-token node scripts/load-demo.ts

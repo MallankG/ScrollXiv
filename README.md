@@ -45,7 +45,7 @@ Every video made is stored as a row in the database, and the feeds are built fro
 | `generator/` | The video maker: Python, Manim, Kokoro voice |
 | `render-image/` | The locked-down Docker image that runs animation code |
 | `deploy/` | The demo server for Render |
-| `demo/` | Three finished videos to start with |
+| `demo/` | 99 finished videos to start with |
 | `evals/` | 20 test papers and the scoring sheet |
 
 ## Run it on your computer
@@ -83,7 +83,7 @@ There are two free ways. Both run the same code.
 | API, database, videos | Worker, D1, R2 | One Render server with local copies of D1 and R2 |
 | Likes and new videos | Kept | **Lost at every restart**, because Render's free plan keeps no files |
 | Quiet periods | Always ready | Sleeps, then needs up to a minute to wake |
-| Papers | Fresh every day | 60 sample papers and 3 videos, with made-up topic numbers, so For You is only a taste |
+| Papers | Fresh every day | 400 papers from December 2026 and 99 videos. They do not change, so New Today runs empty after a few days |
 | Guide | [docs/CLOUDFLARE.md](docs/CLOUDFLARE.md), written for beginners | [docs/DEMO-SITE.md](docs/DEMO-SITE.md) |
 
 ## Make videos
