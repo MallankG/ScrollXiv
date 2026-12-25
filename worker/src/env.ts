@@ -11,6 +11,8 @@ export interface Env {
   AUTO_PUBLISH: string
   MAX_STORAGE_BYTES: string
   HF_BASE: string
+  /** Set when another site, such as the Vercel copy, shows our pages. */
+  PUBLIC_URL?: string
 }
 
 export type App = { Bindings: Env }

@@ -57,8 +57,9 @@ const findPreview = (env: Env, id: string) =>
 
 /** The app page with a title and preview for the paper, so shared links look right in chats. */
 export async function sharePage(c: Context<App>) {
-  const origin = new URL(c.req.url).origin
-  const page = withPolicy(await c.env.ASSETS.fetch(new Request(`${origin}/`)))
+  const own = new URL(c.req.url).origin
+  const origin = c.env.PUBLIC_URL || own // another site may show our pages under its own address
+  const page = withPolicy(await c.env.ASSETS.fetch(new Request(`${own}/`)))
   const id = paperId(c.req.param('id') ?? '')
   const paper = page.ok && id ? await findPreview(c.env, id).catch(() => null) : null
   if (!paper) return page

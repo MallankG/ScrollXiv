@@ -1,0 +1,20 @@
+# Render Blueprint for the demo API. Every setting here is on the free plan.
+services:
+  - type: web
+    name: scrollxiv-api
+    runtime: node
+    plan: free
+    buildCommand: ./deploy/render-build.sh
+    startCommand: node deploy/server.mjs
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.24.0
+      - key: PUBLIC_URL
+        value: https://scrollxiv.vercel.app
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: WORKER_TOKEN
+        generateValue: true
+      - key: DEVICE_SALT
+        generateValue: true

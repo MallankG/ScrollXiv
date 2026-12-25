@@ -18,3 +18,5 @@ playwright-report/
 coverage/
 *.egg-info/
 .DS_Store
+deploy/state/
+deploy/build/

@@ -3,7 +3,9 @@ import { env } from 'cloudflare:workers'
 import { describe, expect, it } from 'vitest'
 import { address } from '../src/auth.ts'
 import worker, { app } from '../src/index.ts'
+import { SECURITY_HEADERS } from '../src/pages.ts'
 import { refresh } from '../src/refresh.ts'
+import vercel from '../../web/vercel.json'
 import { addPapers, ADMIN, call, countingEnv, dayAgo, DEVICE, hfPaper, hoursAgo, json, mockHuggingFace, paper, post, publishVideo, refreshNow, videoBody, WORKER, sameMinute } from './helpers.ts'
 
 const A = '2601.00001'
@@ -212,6 +214,22 @@ describe('pages', () => {
     expect(html).toContain('<div id="root">')
     expect(html).not.toContain('Default')
     expect(html.match(/og:title/g)).toHaveLength(1)
+  })
+
+  it('share pages use the public address when another site shows them', async () => {
+    await addPapers(paper(A))
+    const request = new Request(`https://api.example/abs/${A}`)
+    const html = await (await app.fetch(request, { ...env, PUBLIC_URL: 'https://app.example' })).text()
+    expect(html).toContain(`<link rel="canonical" href="https://app.example/abs/${A}">`)
+    expect(html).not.toContain('api.example')
+  })
+
+  it('the Vercel copy sends the same security headers', async () => {
+    const [everyPage] = vercel.headers
+    const sent = Object.fromEntries(everyPage!.headers.map(({ key, value }) => [key, value]))
+    const { headers } = await call('/')
+    for (const [key, value] of Object.entries(sent)) expect(headers.get(key), key).toBe(value)
+    for (const key of [...Object.keys(SECURITY_HEADERS), 'Content-Security-Policy']) expect(sent).toHaveProperty(key)
   })
 
   it('escape everything that comes from a paper', async () => {
