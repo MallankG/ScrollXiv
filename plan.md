@@ -69,7 +69,7 @@ Your Mac: video maker              Viewer's browser
 
 An **embedding** is a list of numbers that describes what a text is about. Papers on similar topics get similar numbers.
 
-**Why not Supabase and Vercel?** Supabase pauses free projects after about a week of low activity and has a 5 GB download limit, which video would use up quickly. Keeping it all on Cloudflare is simpler.
+**Why not Supabase and Vercel?** Supabase pauses free projects after about a week of low activity and has a 5 GB download limit, which video would use up quickly. Keeping it all on Cloudflare is simpler. Vercel and Render's free plan are used only for a demo copy that starts fresh at every restart, see `docs/DEMO-SITE.md`.
 
 **Why not render on GitHub Actions?** It would work, but the terms rule out jobs that are a heavy burden on their servers or part of a serverless app, and breaking them can get an account suspended. We use Actions only for tests, deploys and one short daily job. Rendering stays on the Mac. If the Mac is off, the feeds still update and only new videos wait.
 

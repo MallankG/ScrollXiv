@@ -1,6 +1,14 @@
 # ScrollXiv
 
+[![Tests](https://github.com/MallankG/ScrollXiv/actions/workflows/ci.yml/badge.svg)](https://github.com/MallankG/ScrollXiv/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Reels for research. Swipe through short, vertical, animated videos that explain arXiv papers.
+
+**Try the demo: https://scrollxiv.vercel.app**
+
+The free demo server sleeps after 15 quiet minutes, so the first visit can take a minute.
+
+![Four phone screens: a video about attention, its sources, New Today and search](docs/images/app.jpg)
 
 - **For You:** a feed that learns what you like. The learning happens on your device, so nobody else sees your history.
 - **New Today:** papers worth watching now, ranked by votes, GitHub stars and age, each with the reason it is there.
@@ -36,6 +44,7 @@ Every video made is stored as a row in the database, and the feeds are built fro
 | `daily/` | The daily paper job: Python |
 | `generator/` | The video maker: Python, Manim, Kokoro voice |
 | `render-image/` | The locked-down Docker image that runs animation code |
+| `deploy/` | The demo server for Render |
 | `demo/` | Three finished videos to start with |
 | `evals/` | 20 test papers and the scoring sheet |
 
@@ -65,7 +74,17 @@ Open http://localhost:8787. If you build `web/` again, restart `npm run dev` too
 
 ## Put it online
 
-New to Cloudflare? [docs/CLOUDFLARE.md](docs/CLOUDFLARE.md) explains the ideas and every step.
+There are two free ways. Both run the same code.
+
+| | Cloudflare | Vercel and Render |
+|---|---|---|
+| Use it for | The real site | A demo to show people |
+| App | Worker | Vercel |
+| API, database, videos | Worker, D1, R2 | One Render server with local copies of D1 and R2 |
+| Likes and new videos | Kept | **Lost at every restart**, because Render's free plan keeps no files |
+| Quiet periods | Always ready | Sleeps, then needs up to a minute to wake |
+| Papers | Fresh every day | 60 sample papers and 3 videos, with made-up topic numbers, so For You is only a taste |
+| Guide | [docs/CLOUDFLARE.md](docs/CLOUDFLARE.md), written for beginners | [docs/DEMO-SITE.md](docs/DEMO-SITE.md) |
 
 ## Make videos
 
@@ -78,6 +97,8 @@ See [docs/VIDEOS.md](docs/VIDEOS.md).
 | API | `cd worker && npm test` |
 | App | `cd web && npm test && npm run e2e` |
 | App and API together | `./scripts/e2e.sh` |
+| The demo server | `./scripts/e2e-render.sh` |
+| A site that is already online | `cd web && BASE_URL=https://scrollxiv.vercel.app npm run e2e:real` |
 | Daily job | `cd daily && uv run pytest` |
 | Video maker | `cd generator && uv run pytest` |
 
@@ -87,6 +108,7 @@ See [docs/VIDEOS.md](docs/VIDEOS.md).
 - **Tight limits can improve a design.** With 10 ms of server time per request, ranking moved into the browser. That made it private and instant too.
 - **Make the voice first, then the animation.** It is far easier to fit a picture to a sentence than the other way round.
 - **Check layouts with maths before drawing.** Comparing boxes finds overlapping text in seconds, without rendering a frame.
+- **Measure before you pick a server.** Cloudflare's local tool needed about 700 MB. Calling the engine under it directly needs about 330 MB, which fits a free 512 MB server.
 - **Never trust code a model wrote.** It runs with no network, no keys and no way to write files outside its folder.
 
 ## More
