@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.010 --> 00:00:02.210
+If an AI names the right gene,
+
+00:00:02.210 --> 00:00:03.210
+did it work it out,
+
+00:00:03.210 --> 00:00:04.710
+or did it read it somewhere?
+
+00:00:04.955 --> 00:00:06.370
+This test makes sure.
+
+00:00:07.150 --> 00:00:09.187
+The agent gets only data from
+
+00:00:09.187 --> 00:00:10.870
+before twenty twenty two.
+
+00:00:11.050 --> 00:00:12.987
+Its task is to find something that
+
+00:00:12.987 --> 00:00:14.640
+scientists found later.
+
+00:00:14.885 --> 00:00:16.135
+So it cannot just look up the
+
+00:00:16.135 --> 00:00:16.950
+answer.
+
+00:00:17.730 --> 00:00:19.580
+The best agent passed about fifty
+
+00:00:19.580 --> 00:00:21.450
+four percent of all tasks.
+
+00:00:21.695 --> 00:00:22.820
+Given a short list,
+
+00:00:22.820 --> 00:00:24.095
+it did well.
+
+00:00:24.095 --> 00:00:26.008
+Asked to search the whole genome,
+
+00:00:26.008 --> 00:00:28.020
+it passed about thirty percent.
+
+00:00:28.800 --> 00:00:30.725
+The test also checks if the agent
+
+00:00:30.725 --> 00:00:31.980
+can explain why.
+
+00:00:32.225 --> 00:00:34.150
+Sometimes the answer was right,
+
+00:00:34.150 --> 00:00:36.090
+but the reason was not proven.
+
+00:00:36.905 --> 00:00:39.405
+So AI can help find disease genes,
+
+00:00:39.405 --> 00:00:41.390
+but it is not a scientist yet.
+
+00:00:41.560 --> 00:00:43.360
+Its ideas still have to be checked
+
+00:00:43.360 --> 00:00:44.540
+in a real lab.

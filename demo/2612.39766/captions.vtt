@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:02.145
+Imagine rebuilding a website just
+
+00:00:02.145 --> 00:00:03.720
+by clicking around in it.
+
+00:00:03.935 --> 00:00:05.435
+You never see its code.
+
+00:00:05.435 --> 00:00:07.080
+Could an AI do that?
+
+00:00:07.885 --> 00:00:09.635
+WebsiteBench tries it with seventy
+
+00:00:09.635 --> 00:00:11.610
+websites, built and checked by
+
+00:00:11.610 --> 00:00:12.620
+experts.
+
+00:00:12.820 --> 00:00:14.770
+An agent gets sixteen hours to
+
+00:00:14.770 --> 00:00:16.870
+explore each one in a browser and
+
+00:00:16.870 --> 00:00:17.950
+build a copy.
+
+00:00:18.160 --> 00:00:20.285
+Then thousands of hidden tests
+
+00:00:20.285 --> 00:00:21.847
+check whether the copy behaves the
+
+00:00:21.847 --> 00:00:22.610
+same.
+
+00:00:23.400 --> 00:00:25.325
+Across eight leading models,
+
+00:00:25.325 --> 00:00:27.038
+the best one passed about twenty
+
+00:00:27.038 --> 00:00:28.920
+six percent of all tests.
+
+00:00:29.100 --> 00:00:31.188
+It did well on single pages,
+
+00:00:31.188 --> 00:00:33.370
+passing about seventy one percent.
+
+00:00:33.540 --> 00:00:35.722
+But on tasks with several steps,
+
+00:00:35.722 --> 00:00:37.360
+it passed only about twenty two
+
+00:00:37.360 --> 00:00:38.200
+percent.
+
+00:00:38.960 --> 00:00:40.560
+The authors found three habits
+
+00:00:40.560 --> 00:00:41.580
+behind this.
+
+00:00:41.785 --> 00:00:43.580
+Agents explore too little.
+
+00:00:43.790 --> 00:00:45.665
+They fail to build what they saw,
+
+00:00:45.665 --> 00:00:47.165
+and they quit with plenty of time
+
+00:00:47.165 --> 00:00:47.930
+left.
+
+00:00:48.745 --> 00:00:51.120
+So today, AI is better at copying
+
+00:00:51.120 --> 00:00:52.370
+how a site looks than how it
+
+00:00:52.370 --> 00:00:53.140
+works.
+
+00:00:53.390 --> 00:00:55.377
+Seeing something happen is not the
+
+00:00:55.377 --> 00:00:56.980
+same as understanding it.

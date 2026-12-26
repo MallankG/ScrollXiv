@@ -1,0 +1,132 @@
+{
+ "id": "2612.04362",
+ "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+ "authors": [
+  "Chengyang Li",
+  "Bai Xu",
+  "Chi Su",
+  "Anqi Li",
+  "Haowen Sun",
+  "Kui Wu",
+  "Li Lin",
+  "Yiming Shi",
+  "Jinshan Ren",
+  "Fengrui Tian",
+  "Chenhao Li",
+  "Maximilian Schmitz",
+  "Zhiyang Dou",
+  "Zhen Wu",
+  "Zihan Wang",
+  "Shuangyu Xie",
+  "Kaiyuan Chen",
+  "Yuxin Chen",
+  "Thomas Tian",
+  "Boris Ivanovic",
+  "Yi Ru Wang",
+  "Kolento Hou",
+  "Yuxuan Kuang",
+  "Xiangtong Yao",
+  "Yi Xie",
+  "Jiahui Lei",
+  "Wentao Zhu",
+  "Yizhou Wang",
+  "Yueqi Duan",
+  "Mingsheng Long",
+  "Mingyu Ding",
+  "Alois Knoll",
+  "Jan Peters",
+  "Danica Kragic",
+  "Aude Billard",
+  "Robert Katzschmann",
+  "Dhruv Shah",
+  "Wojciech Matusik",
+  "Marco Pavone",
+  "Abhishek Gupta",
+  "Dieter Fox",
+  "Masayoshi Tomizuka",
+  "Ken Goldberg",
+  "Jitendra Malik",
+  "Zhaoshuo Li",
+  "C. Karen Liu",
+  "Jiajun Wu",
+  "Jianfei Yang",
+  "Shuran Song",
+  "Linxi \"Jim\" Fan",
+  "Ming-Yu Liu",
+  "Pieter Abbeel",
+  "Jialong Wu",
+  "Fangfu Liu",
+  "Jiangran Lyu"
+ ],
+ "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+ "published_at": "2026-12-02T00:00:00Z",
+ "summary": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
+ "topics": [
+  "robotics",
+  "evaluation"
+ ],
+ "code_url": "https://github.com/MirroS-Lab/EmbodiVerse",
+ "embedding": "9/0K//oDAgQDBAH8/gcFAPkGAgMJ+gD79wf8AP/kAPsHAv4E/P8B//4EAv0H/wEE+Pz+9gEGCgMCAgICBAn8CAoF/vwG/QEACwUBBQL6//4AAPsA9wQE/wAF9wYDAfr/BAAANQH8AwQI+AD4/QUB/AUFBQUDAQP4/QQD/wD2/hAC/QT//AMBAwMI/wQCBgf49wcD//4D/gX+/gADAAP7/vsA+gr/9fv/AP0AAf8BAwH0//wKBPr//gL+Av0EAQL8/QQA/AT9/AH+AwH7B/78AgUJ+Pr//wH+Af/7Av4AAdz//f4D/AL5DPoC//0AAQMB/vMCAAP//AD7Ff4EAfsE/PgHAwr4Bf32/gD2+/z6/PwBAf8A/e/7/AT6BQAA/vwF+wD8CPz+CgYCBvgKBP4ACgX/AAH4B/oD/gAA9gQEBt4EBAz6AAf7AgH9AwIIAgEI+wb4+gkX/QIA/fgC9/wA/f4ACAH9A/8EAA3/BQH5//z/+/cB+wQBBvv5+gb+AP79",
+ "votes": 80,
+ "featured_at": "2026-12-03T00:00:00Z",
+ "comments": 3,
+ "stars": 517,
+ "similar": [
+  [
+   "2612.34004",
+   0.9078
+  ],
+  [
+   "2612.28983",
+   0.8715
+  ],
+  [
+   "2612.37522",
+   0.8707
+  ],
+  [
+   "2612.21936",
+   0.8661
+  ],
+  [
+   "2612.02290",
+   0.8639
+  ],
+  [
+   "2612.11007",
+   0.8593
+  ],
+  [
+   "2612.28817",
+   0.8592
+  ],
+  [
+   "2612.05701",
+   0.857
+  ],
+  [
+   "2612.33998",
+   0.855
+  ],
+  [
+   "2612.13532",
+   0.8535
+  ],
+  [
+   "2611.39809",
+   0.8496
+  ],
+  [
+   "2612.35514",
+   0.8479
+  ],
+  [
+   "2612.00978",
+   0.8462
+  ],
+  [
+   "2612.24998",
+   0.8455
+  ]
+ ]
+}

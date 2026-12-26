@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.065 --> 00:00:02.140
+Big AI models can read text in
+
+00:00:02.140 --> 00:00:03.140
+photos.
+
+00:00:03.140 --> 00:00:05.330
+But sometimes they make words up.
+
+00:00:05.510 --> 00:00:06.672
+And they are too heavy for a
+
+00:00:06.672 --> 00:00:07.480
+phone.
+
+00:00:08.230 --> 00:00:10.193
+They also struggle to say exactly
+
+00:00:10.193 --> 00:00:11.390
+where the text is.
+
+00:00:11.600 --> 00:00:13.950
+A small expert does just one job,
+
+00:00:13.950 --> 00:00:15.130
+and does it quickly.
+
+00:00:15.920 --> 00:00:17.158
+A good reader needs a lot of
+
+00:00:17.158 --> 00:00:18.170
+examples.
+
+00:00:18.170 --> 00:00:19.920
+But who writes the answers?
+
+00:00:20.145 --> 00:00:21.907
+Here, three different models read
+
+00:00:21.907 --> 00:00:23.070
+every image.
+
+00:00:23.260 --> 00:00:24.785
+What they agree on becomes the
+
+00:00:24.785 --> 00:00:26.098
+training answer.
+
+00:00:26.098 --> 00:00:27.660
+That made over sixty million
+
+00:00:27.660 --> 00:00:28.730
+examples.
+
+00:00:29.520 --> 00:00:31.332
+The fast version reads a piece of
+
+00:00:31.332 --> 00:00:33.395
+text in about ten thousandths of a
+
+00:00:33.395 --> 00:00:34.200
+second.
+
+00:00:34.410 --> 00:00:35.885
+The careful version takes about
+
+00:00:35.885 --> 00:00:36.885
+twenty three,
+
+00:00:36.885 --> 00:00:38.610
+but makes fewer mistakes.
+
+00:00:39.445 --> 00:00:40.795
+So you do not always need the
+
+00:00:40.795 --> 00:00:41.957
+biggest model.
+
+00:00:41.957 --> 00:00:43.260
+You need the right one.
+
+00:00:43.490 --> 00:00:45.240
+You choose: a little faster,
+
+00:00:45.240 --> 00:00:46.680
+or a little more exact.

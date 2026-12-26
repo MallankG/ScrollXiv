@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.495
+To learn long jobs,
+
+00:00:01.495 --> 00:00:03.650
+an agent needs long examples.
+
+00:00:03.885 --> 00:00:06.110
+Building them by hand costs a lot.
+
+00:00:06.110 --> 00:00:07.870
+But the web is full of them.
+
+00:00:08.640 --> 00:00:10.190
+The team searched three hundred
+
+00:00:10.190 --> 00:00:12.380
+seventeen million web records.
+
+00:00:12.590 --> 00:00:13.965
+They looked for people solving a
+
+00:00:13.965 --> 00:00:15.053
+real problem,
+
+00:00:15.053 --> 00:00:16.330
+step by step.
+
+00:00:16.555 --> 00:00:18.080
+Then they turned each one into a
+
+00:00:18.080 --> 00:00:19.855
+lesson, and checked it against the
+
+00:00:19.855 --> 00:00:20.680
+page.
+
+00:00:21.485 --> 00:00:22.785
+Then they made short lessons
+
+00:00:22.785 --> 00:00:23.580
+longer.
+
+00:00:23.820 --> 00:00:25.682
+One way is to put other tasks in
+
+00:00:25.682 --> 00:00:27.720
+between, so the agent must
+
+00:00:27.720 --> 00:00:29.070
+remember the start.
+
+00:00:29.285 --> 00:00:31.035
+Another is to join tasks that
+
+00:00:31.035 --> 00:00:32.500
+share the same files.
+
+00:00:33.260 --> 00:00:34.672
+That made the training text more
+
+00:00:34.672 --> 00:00:36.280
+than five times bigger.
+
+00:00:36.510 --> 00:00:38.085
+Models trained on it got better at
+
+00:00:38.085 --> 00:00:39.310
+using tools,
+
+00:00:39.310 --> 00:00:40.060
+remembering,
+
+00:00:40.060 --> 00:00:40.970
+and coding.
+
+00:00:41.775 --> 00:00:43.525
+So sometimes the best teacher is
+
+00:00:43.525 --> 00:00:44.730
+already out there.
+
+00:00:44.955 --> 00:00:46.430
+These lessons are rebuilt from
+
+00:00:46.430 --> 00:00:47.305
+text.
+
+00:00:47.305 --> 00:00:48.730
+The agent did not live through
+
+00:00:48.730 --> 00:00:49.430
+them.

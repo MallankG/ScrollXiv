@@ -1,0 +1,135 @@
+{
+ "id": "2612.35112",
+ "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+ "authors": [
+  "Huihui Xu",
+  "Lei Chen",
+  "Pengcheng Chen",
+  "Yirong Chen",
+  "Zhongxing Chen",
+  "Ziyang Chen",
+  "Ye Du",
+  "Qi Duan",
+  "Huachen Gao",
+  "Shujian Gao",
+  "Yun Gu",
+  "Xiaolong Hu",
+  "Jinhai Huang",
+  "Changkai Ji",
+  "Yuanfeng Ji",
+  "Mingyang Jiang",
+  "Jialu Li",
+  "Kexin Li",
+  "Tianbin Li",
+  "Wei Li",
+  "Xiaomeng Li",
+  "Buwen Liang",
+  "Cheng Liang",
+  "Wenjian Lin",
+  "Xinyao Liu",
+  "Sisuo Lyv",
+  "Chenglong Ma",
+  "Yuanpeng Nie",
+  "Rui Ning",
+  "Yifan Qi",
+  "Xiaoxiao Qin",
+  "Zhiwei Shang",
+  "Jie Shi",
+  "Shanshan Song",
+  "Bowen Tan",
+  "Cheng Tang",
+  "Wenhao Tang",
+  "Hongqiu Wang",
+  "Shujun Wang",
+  "Siqi Wang",
+  "Zheng Wang",
+  "Jinxuan Xiahou",
+  "Xiaobin Xu",
+  "Jiangtao Yan",
+  "Qiujuan Yan",
+  "Mei Yang",
+  "Guoli Zhao",
+  "Ziyan Huang",
+  "Junjun He",
+  "Yizhou Yu"
+ ],
+ "abstract": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement.",
+ "topics": [
+  "science",
+  "agents"
+ ],
+ "code_url": "https://github.com/uni-medical/med-e1",
+ "embedding": "9QD+/P7/AAcDAQL/AgAF/foFAfz/AQgB+wD++vnoB/8EBv4C+gH7AQUGAQAA/AAB///8/gMKBf8GB/8BBQf0BwIG/PoDAwP/AQEECAIBDgAA/AH9AP4E+AID+wL+/QH/+//1M/78/gEE+gD6AwP/AgX9AAX+BAL8AgIGAgH6/g8BAwgH/f8D//j+/AgABv/37wwG//r5/gf+Av4DCfv5AP/8+g8A9P/6BAYDAQAE+/78/wQBCP7/A/n+BP8GBvsGBgYB+f0C+wMACAP+APv8AAQI9gQDAfsCA/8CBPwJAdz7/P77/Af++wUJAPwE/v0G/vUBBgUJ8QUBFf/9Bf8F/fEC/wf9AAD6Af309ff6/PcE/v4C+/X8+wD5Av8EAPsF9wX9Bv37DPcDAQH9+/gC/wACAv/7AP8HAAAB9vwEAt8E/wT5AwD7A/wABQMF/PwO/Ab+BAIX+wYFAPcFAAD/CP8HAwEB/wECAQcEBf7++foH/P8BAgX/A//79wH+DAr+",
+ "votes": 62,
+ "featured_at": "2026-12-23T00:00:00Z",
+ "comments": 2,
+ "stars": 59,
+ "similar": [
+  [
+   "2610.14224",
+   0.8628
+  ],
+  [
+   "2612.01540",
+   0.8586
+  ],
+  [
+   "2612.16318",
+   0.8476
+  ],
+  [
+   "2612.34550",
+   0.8364
+  ],
+  [
+   "2605.23904",
+   0.8347
+  ],
+  [
+   "2612.41450",
+   0.8311
+  ],
+  [
+   "2612.12838",
+   0.8311
+  ],
+  [
+   "2612.37516",
+   0.8229
+  ],
+  [
+   "2612.18769",
+   0.8193
+  ],
+  [
+   "2612.15230",
+   0.8186
+  ],
+  [
+   "2612.41368",
+   0.8183
+  ],
+  [
+   "2612.21970",
+   0.8159
+  ],
+  [
+   "2612.25282",
+   0.8132
+  ],
+  [
+   "2612.22634",
+   0.8117
+  ],
+  [
+   "2612.39353",
+   0.8117
+  ],
+  [
+   "2612.34691",
+   0.8114
+  ]
+ ]
+}

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.085 --> 00:00:01.810
+Some robots start with a noisy
+
+00:00:01.810 --> 00:00:03.385
+guess of their next move,
+
+00:00:03.385 --> 00:00:05.090
+and clean it up bit by bit.
+
+00:00:05.315 --> 00:00:06.790
+That gives good moves,
+
+00:00:06.790 --> 00:00:08.315
+but the waiting makes them slow to
+
+00:00:08.315 --> 00:00:09.210
+react.
+
+00:00:10.020 --> 00:00:12.420
+OneFlow works like a factory line.
+
+00:00:12.680 --> 00:00:14.155
+Several future moves sit on the
+
+00:00:14.155 --> 00:00:16.570
+line, each at a different stage.
+
+00:00:16.785 --> 00:00:18.510
+Every step, all of them get a bit
+
+00:00:18.510 --> 00:00:20.285
+cleaner, and the first one comes
+
+00:00:20.285 --> 00:00:21.410
+out finished.
+
+00:00:22.170 --> 00:00:24.045
+The old way runs the model many
+
+00:00:24.045 --> 00:00:25.550
+times for each move.
+
+00:00:25.775 --> 00:00:27.860
+OneFlow needs a single run.
+
+00:00:28.040 --> 00:00:29.903
+And it works with robot models
+
+00:00:29.903 --> 00:00:31.380
+that are already trained.
+
+00:00:32.150 --> 00:00:34.120
+The motion is smoother as well.
+
+00:00:34.380 --> 00:00:35.855
+Jumps between one plan and the
+
+00:00:35.855 --> 00:00:37.855
+next fell by about a third,
+
+00:00:37.855 --> 00:00:39.660
+in five test tasks.
+
+00:00:40.485 --> 00:00:41.972
+So do not think less.
+
+00:00:41.972 --> 00:00:43.360
+Think about several moves at the
+
+00:00:43.360 --> 00:00:44.420
+same time.
+
+00:00:44.595 --> 00:00:46.395
+It only works for robot models
+
+00:00:46.395 --> 00:00:48.083
+that start from noise and clean it
+
+00:00:48.083 --> 00:00:48.882
+up.
+
+00:00:48.882 --> 00:00:50.258
+On a real robot,
+
+00:00:50.258 --> 00:00:51.920
+a faster version even played
+
+00:00:51.920 --> 00:00:52.700
+hockey.

@@ -1,0 +1,46 @@
+{
+ "id": "2612.36998",
+ "title": "Looping Can Improve LLM Self-Assessment",
+ "authors": [
+  "Shiyu Ni",
+  "Minghao Tang",
+  "Sunhao Dai",
+  "Jiafeng Guo",
+  "Keping Bi"
+ ],
+ "abstract": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to increase reasoning computation without generating more intermediate tokens. However, how such computation affects self-assessment remains largely unexplored. We systematically investigate self-assessment in looped LLMs and compare the effects of increasing recurrent depth and explicit reasoning effort. Our experiments across six knowledge-intensive and reasoning-intensive benchmarks reveal four main findings. (1) The looped LLM still remains overconfident, typically more so after answering. (2) More recurrent computation improves accuracy and reduces confidence primarily in incorrect responses. This generally improves confidence calibration and discrimination. (3) In contrast, extending explicit reasoning can raise confidence in both correct and incorrect responses, limiting its benefits for self-assessment. (4) Allocating extra compute to recurrence is generally more cost-effective than extending explicit reasoning.",
+ "published_at": "2026-12-22T00:00:00Z",
+ "summary": "We systematically investigate self-assessment in looped LLMs and compare the effects of increasing recurrent depth and explicit reasoning effort.",
+ "topics": [
+  "language-models",
+  "reasoning"
+ ],
+ "code_url": "https://github.com/ShiyuNee/LoopConf",
+ "embedding": "9P8A/P4B/QIG9AH8CAQGA/oAAv0F+wEE/P3++/zgA/8CAPsB+AL8AwMGAv4C+v0A+gD5+f0G/QcGC/wBBAfwCv4H+/0ACQUEBQcECQQDBwH/APz6//35/gP/A/37BAD9AP76M/8B/QED/AH4/v78Agf//gYR/f8E/wf//f74Agj/AP/+/wQD/QP9BwX8AgUA9Q78AgD+AgUA9AECAf77/v4B/gr8+v/+AvgD/vz//QDy/gMKA/oCCgD6/PcE//4EAAL6/AMB/gD9BgD8AwACAgsK+QD+AP/+BAT6/vwBAtz5CP4C9wQBBAb6APsAAgD7APoG+wkH8/z+FfoCAwIB/fgM/gEAA/3/+/329QP9AP8E/v8EAvkA9/38/wUC/QEF/f//AQH5CgMCAAT8/fkACv8EBQEABgkAB/0E+/4EAt3++wn+BwP9/f38DAP+//wK/QcABQgW/gIHBP8F//3+CgL+AfsABvwMAQH+BwUE+Pz9+/3/AAX/AAH8/P7+CAEB",
+ "votes": 39,
+ "featured_at": "2026-12-23T00:00:00Z",
+ "comments": 2,
+ "stars": 11,
+ "similar": [
+  [
+   "2612.12838",
+   0.8503
+  ],
+  [
+   "2612.35519",
+   0.8438
+  ],
+  [
+   "2612.38888",
+   0.8425
+  ],
+  [
+   "2612.39608",
+   0.8351
+  ],
+  [
+   "2612.10041",
+   0.8313
+  ]
+ ]
+}

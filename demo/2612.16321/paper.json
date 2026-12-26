@@ -1,0 +1,59 @@
+{
+ "id": "2612.16321",
+ "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+ "authors": [
+  "Sule Bai",
+  "Ximan Liu",
+  "Shi-Yu Tian",
+  "Guoqing Yang",
+  "Yong Liu",
+  "Tianrui Zhu",
+  "Yeda Wang",
+  "Chengzhi Gao",
+  "Weishan Bi",
+  "Yipeng Sun",
+  "Simiu Gu",
+  "Zheng Li",
+  "Zhida Jiang",
+  "Junhua Shu",
+  "Yang Pei",
+  "Chengzhi Huang",
+  "Xiyu Liu",
+  "Liangxu Zhang",
+  "Long Zhang",
+  "Xuhui Xia",
+  "Zhaolong Xing",
+  "Zhen Chen",
+  "Jinbao Xue",
+  "Ke Zhang"
+ ],
+ "abstract": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both strong general capabilities for noisy open-world scenes and deep domain expertise for shoppers, merchants, and platforms, yet strict latency and cost constraints make hundred-billion-parameter models impractical at scale. We introduce JoyAI-Retail-VL, a retail multimodal model family balancing domain mastery, general capability, and efficiency: a flagship 27B Dense, an efficient 35B-A3B MoE, and a compact 4B Dense model for low-latency, high-concurrency serving. We build JoyAI-Retail-VL across data, training, and infrastructure. For data, we cover heterogeneous scenarios via a three-level capability-to-task hierarchy, curated and validated proprietary e-commerce data, and realistic noise augmentation. For training, to tackle imbalanced task difficulty and cross-business consolidation conflicts, we design a progressive recipe of domain-adaptive mid-training, iterative supervised fine-tuning, reinforcement learning, and multi-business on-policy distillation to incorporate new capabilities while preserving existing ones. For infrastructure, we boost multimodal training throughput via asynchronous workload decoupling and dynamic sequence packing while adapting to domestic AI accelerators. On our in-house e-commerce benchmark, JoyAI-Retail-VLBench (11 categories, 59 test sets, 13,109 questions), JoyAI-Retail-VL-27B ranks first overall in both thinking and non-thinking modes. All three sizes outperform size-matched open-weight baselines on general benchmarks and downstream e-commerce fine-tuning tasks. JoyAI-Retail-VL is deployed across tens of business units and hundreds of teams, handling billions of requests on its shared serving platform.",
+ "published_at": "2026-12-10T00:00:00Z",
+ "summary": "We introduce JoyAI-Retail-VL, a retail multimodal model family balancing domain mastery, general capability, and efficiency: a flagship 27B Dense, an efficient 35B-A3B MoE, and a compact 4B Dense model for low-latency, high-concurrency serving.",
+ "topics": [
+  "efficiency",
+  "language-models"
+ ],
+ "embedding": "+fz9AAEA+/8B/wP7AAsJ/QL///8K+gH4+v3/+vzmAQMKBAAAAQD//P0EA/0B+vwA8/4A9/4J/QcEBwMHBAfyCQH/+wH8AgUDAQUHBgUABf0D/foC+gH7AAb9AQP++/b//AH+MwX9A/n/+/4D/gL1+gb+/QAD/QX6/AQD/v72Ag3/AgIC+P8DA/79/wf4BQT8+QkNAPb+AgkG/AADB/36+v4A+wz48wAB/QEE//oGAQD0//4E/vr7BAD3Av4C//4A/AMG/v4FAQIHAf75/wEABgIB+gUCAwL/Bgn+CP4FANkDAf0C/AX9CwgHAQAGCAIFBPgA/QAB8AcBFPv++gED9/wJ/wj+/gP8/f7z/P/7BPkJAfwHAfL8//7+/wT+/QAFAAT+AAD4CfsBBP4AAPcBBwMDBQAADPcHBQAB9/0GAdwCAAsCCAD7Avv/Bgn8AQAI+wX9/wYT/f8B//f/AvoBCwABAPoFAgIEAv8BAQIDAvoBBP7+AAD+Bfz5/AT//wD+",
+ "votes": 35,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 3,
+ "similar": [
+  [
+   "2612.11416",
+   0.8165
+  ],
+  [
+   "2612.21257",
+   0.8149
+  ],
+  [
+   "2612.29446",
+   0.8054
+  ],
+  [
+   "2612.13699",
+   0.8025
+  ]
+ ]
+}

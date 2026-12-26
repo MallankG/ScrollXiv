@@ -1,0 +1,32 @@
+{
+ "id": "2612.35410",
+ "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+ "authors": [
+  "Xintian Li",
+  "Zhishuai Zhang",
+  "Lu Jie"
+ ],
+ "abstract": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts. BeyondDRC scores verified layouts with Stress-Win%, a strict Pareto win rate built on five representative, deterministic first-order physical stress tests: via redundancy, electromigration, resistive substrate coupling, process gradient, and well proximity effect. Across 270 runs of nine LLM agents, frontier models pass basic verification on 86.7%--100% of circuits, whereas all six non-frontier models fail every large circuit (>60 devices). Under held-out stress evaluation, however, 94.5% of passing agent layouts fall behind human experts on at least one stress test. Omission of via redundancy is near-universal, and even beyond vias, 45.9% still trail on at least one of the other four physical stress tests. Overall, human experts lead the strongest agent by a significant 15.0 percentage points on Stress-Win%. Finally, we evaluate test-time interventions to close this gap. Visual feedback alone fails to reduce stress-test losses, while in-loop stress diagnostics face high solver runtimes and tend toward reactive local patches. By contrast, concise layout guidelines sharply cut these losses at zero stress-solver cost.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We introduce BeyondDRC, an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts.",
+ "topics": [
+  "language-models",
+  "agents"
+ ],
+ "code_url": "https://github.com/LiixTT/BeyondDRC",
+ "embedding": "+AUIAfwIAwED8wP/BwEG/v79CwAG/AL9/QcF//3b/wQE/fr6+f0CBPv8/v7/9wH8/v38+gcD/QMJCAX/AgfzBggDAPgBCf/9BQUKAgX6BP0A/fgA/wP+BAD+/wL8/vr7/vv5O/8F/wT+AAf++P7+/wQBAQAF/wT8+QD7/QPz+Qr+AAECAwcAAvsA/wH8DQn5+Qf/Av3+BAABAAED/f/4AwAB/w8A9v3+A/0C+gD9+gH9/f4EAv/9/QEAAvv7A/gB9w/9APoF//8HAvwD//8A+wYI+fsKAAD8BgkAAQIEANv9AAP//Qf+Bf4EBP0C/gQC/vj+/Ab++QACE/oGAP0B/QADCAX9Bf/5/fzw/f//A/kBAvcA/wH6+/z+AAMA/QIAAP8ACfsFCgIAB/cD//oEAwYC/wEEBPwFAPsD/vsFAuX/AQT0AQX//AL7CQMHB/4G/AMEAgUS/f4LBQIF+PwABPwACfYAAgEEAAQBB/z8Af/6//sC/v8G/gEB/QD/BgIA",
+ "votes": 37,
+ "featured_at": "2026-12-23T00:00:00Z",
+ "comments": 3,
+ "stars": 52,
+ "similar": [
+  [
+   "2612.31262",
+   0.8404
+  ],
+  [
+   "2612.09384",
+   0.8027
+  ]
+ ]
+}

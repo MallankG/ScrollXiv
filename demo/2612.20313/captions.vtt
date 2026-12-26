@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:02.352
+Training a huge AI model is like
+
+00:00:02.352 --> 00:00:04.110
+cooking in a tiny kitchen.
+
+00:00:04.320 --> 00:00:05.095
+The fast chip,
+
+00:00:05.095 --> 00:00:06.245
+called a GPU,
+
+00:00:06.245 --> 00:00:07.520
+has little space,
+
+00:00:07.520 --> 00:00:09.250
+and the model is enormous.
+
+00:00:10.065 --> 00:00:11.953
+Usually the whole model has to
+
+00:00:11.953 --> 00:00:14.200
+live in the GPU’s own memory.
+
+00:00:14.430 --> 00:00:16.493
+NexTron keeps it in the computer’s
+
+00:00:16.493 --> 00:00:18.550
+ordinary memory instead.
+
+00:00:18.740 --> 00:00:21.065
+The GPU only holds the piece it is
+
+00:00:21.065 --> 00:00:22.060
+working on.
+
+00:00:22.830 --> 00:00:24.380
+Pieces move in and out like a
+
+00:00:24.380 --> 00:00:25.680
+conveyor belt.
+
+00:00:25.860 --> 00:00:27.485
+And they move while the GPU is
+
+00:00:27.485 --> 00:00:29.960
+still busy, so it rarely waits.
+
+00:00:30.730 --> 00:00:32.492
+With this, they trained a model
+
+00:00:32.492 --> 00:00:34.255
+with nearly three trillion learned
+
+00:00:34.255 --> 00:00:35.140
+numbers.
+
+00:00:35.315 --> 00:00:37.078
+It used two hundred twenty four
+
+00:00:37.078 --> 00:00:38.428
+GPUs.
+
+00:00:38.428 --> 00:00:40.090
+Speed was at least a bit better
+
+00:00:40.090 --> 00:00:42.515
+than NVIDIA’s best published runs,
+
+00:00:42.515 --> 00:00:44.560
+and often several times better.
+
+00:00:45.375 --> 00:00:47.175
+So the memory problem is really
+
+00:00:47.175 --> 00:00:48.770
+about where you put things.
+
+00:00:48.970 --> 00:00:50.470
+Keep in mind that the company
+
+00:00:50.470 --> 00:00:52.390
+behind it ran these tests.

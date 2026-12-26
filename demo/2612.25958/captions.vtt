@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:02.135
+Most AI video clips last only a
+
+00:00:02.135 --> 00:00:03.200
+few seconds.
+
+00:00:03.430 --> 00:00:05.155
+Longer ones often get stitched
+
+00:00:05.155 --> 00:00:06.670
+together from pieces.
+
+00:00:07.455 --> 00:00:09.518
+A long video is cut into over a
+
+00:00:09.518 --> 00:00:11.100
+million little pieces.
+
+00:00:11.300 --> 00:00:13.300
+Comparing every piece with every
+
+00:00:13.300 --> 00:00:14.870
+other one would take forever.
+
+00:00:15.685 --> 00:00:17.835
+So this model learns which pieces
+
+00:00:17.835 --> 00:00:19.330
+need to talk to each other.
+
+00:00:19.520 --> 00:00:20.995
+It can skip up to ninety nine
+
+00:00:20.995 --> 00:00:22.970
+percent, while one part keeps
+
+00:00:22.970 --> 00:00:24.970
+detail and another keeps the big
+
+00:00:24.970 --> 00:00:25.810
+picture.
+
+00:00:26.560 --> 00:00:28.235
+It can make a ninety second video
+
+00:00:28.235 --> 00:00:29.280
+in one go.
+
+00:00:29.490 --> 00:00:31.290
+That can hold up to forty shots,
+
+00:00:31.290 --> 00:00:32.960
+with speech and sound.
+
+00:00:33.175 --> 00:00:34.700
+You can guide it with up to thirty
+
+00:00:34.700 --> 00:00:35.680
+pictures.
+
+00:00:36.515 --> 00:00:37.715
+So to go longer,
+
+00:00:37.715 --> 00:00:39.115
+the model learned what to leave
+
+00:00:39.115 --> 00:00:39.815
+out.
+
+00:00:39.975 --> 00:00:41.525
+It is not perfect.
+
+00:00:41.525 --> 00:00:43.700
+Faces can drift in long videos,
+
+00:00:43.700 --> 00:00:45.570
+and small text is still hard.

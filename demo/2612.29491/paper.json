@@ -1,0 +1,78 @@
+{
+ "id": "2612.29491",
+ "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+ "authors": [
+  "Weize Liu",
+  "Yunhao Wang",
+  "Zongxia Li",
+  "Chen Qian",
+  "Chengcheng Xu",
+  "Jiangtao Guan",
+  "Feng Zhang"
+ ],
+ "abstract": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
+ "published_at": "2026-12-17T00:00:00Z",
+ "summary": "We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form.",
+ "topics": [
+  "agents",
+  "language-models"
+ ],
+ "embedding": "/P78/QED/AAG+Qb/BwoGBfsJBfsC+Qf9+gj9+v/kBgAGBwEC/f8A/wIDAv3++gEA9gD28wAGBAkCCwP/AwDwBQMI+AAABQIDAwIHCwMBBfoB/gD9/f4A/gMDAP4F//v7AgQCM//+Af8B/wD5AwD3AwD7B/4JAf//AQIEAAD5/Q4B/wQG+QgDAwL8+wIABAD/9BEG//r8AAcF+/8CCP71/Pr+/QoC8gL8AwEF/gED+//zAv8ABPj/C/7+//wCAv0D/wMA/QUE+/0EA/76Afn//gMF9P/+////AAMDBPgEA938Af7+/gT8CAcA/fz8AAIGB/kDBPoE7wABFgIC+gAD/fYH/Az4APj9+wDx+f78+AEAAwIA+/b9/wT8Af/+AAEE/gT9A/74CvwBAv7+Af4DCwMJ/gX8BPkJBAP/9v0DAd4ABAj/Awf6///8CgEEAAAIAAP9AgQV/AgAAfYI+f7/B/4ABP0DAv4CAQj8BAIF+fwAAPv+AgUBBvz4+/n+BwH9",
+ "votes": 36,
+ "featured_at": "2026-12-21T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.38896",
+   0.8644
+  ],
+  [
+   "2612.28290",
+   0.8596
+  ],
+  [
+   "2612.26190",
+   0.8592
+  ],
+  [
+   "2610.14224",
+   0.8581
+  ],
+  [
+   "2612.18226",
+   0.8562
+  ],
+  [
+   "2612.10884",
+   0.8545
+  ],
+  [
+   "2612.00978",
+   0.85
+  ],
+  [
+   "2612.15230",
+   0.8484
+  ],
+  [
+   "2605.23904",
+   0.8469
+  ],
+  [
+   "2612.39766",
+   0.8448
+  ],
+  [
+   "2612.21970",
+   0.8433
+  ],
+  [
+   "2612.03355",
+   0.8431
+  ],
+  [
+   "2612.24625",
+   0.842
+  ]
+ ]
+}

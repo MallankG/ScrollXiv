@@ -1,0 +1,123 @@
+{
+ "id": "2612.39766",
+ "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+ "authors": [
+  "Yuxuan Zhang",
+  "Yiwen Xie",
+  "Haoxiang Cao",
+  "Shaoyong Li",
+  "Hao Zhang",
+  "Dingjie Song",
+  "Junwen Miao",
+  "Tianlin Qu",
+  "Xinyang Bai",
+  "Yuxuan Wu",
+  "Jiarong Liang",
+  "Songcheng Cai",
+  "Qiulin Shang",
+  "Qiqi Lin",
+  "Rui-Jie Zhu",
+  "Cong Wei",
+  "Ruoxi Ning",
+  "Ziyang Wu",
+  "Yubo Wang",
+  "Cheng Luo",
+  "Haowen Xue",
+  "Yanfu Chen",
+  "Yulin Qiu",
+  "Liya Zhu",
+  "Zonglin Wu",
+  "Yipeng Zhu",
+  "Xinrui Qin",
+  "Xiangchao Chen",
+  "Zelin Zhao",
+  "Zining Huang",
+  "Yueyang Wang",
+  "Zehao Jin",
+  "Wenlong Deng",
+  "Jingyuan Zhang",
+  "Mingyang Gao",
+  "Jingzhe Ding",
+  "Xingwei Qu",
+  "Jiajun Shi",
+  "Keming Wu",
+  "Ziyan Jiang",
+  "Weicheng Gu",
+  "Xian Wu",
+  "Xueguang Ma",
+  "Wentao Ma",
+  "Yi Lu",
+  "Yuyu Zhang",
+  "Jimmy Lin",
+  "Haodong Duan",
+  "Rui Meng",
+  "Ge Zhang",
+  "Dongfu Jiang",
+  "Wenhu Chen",
+  "Ping Nie",
+  "Shen Yan",
+  "Kelsey R. Allen"
+ ],
+ "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
+ "published_at": "2026-12-23T00:00:00Z",
+ "summary": "We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining.",
+ "topics": [
+  "agents"
+ ],
+ "code_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+ "embedding": "+fz+Af8C/gQA+wYABQcDAvkEA/oA/gT+9gX9+gDqAvsFAwQD/gADAf4FAQQC/gb++AEC+AIHAgcDDwD/BQL1BwcH+PsCBv0C/QMICAQACP76+PwB+vwGAwcBAQED/fsD/gIEMv4ABQD/+gP+AQT5AAT9BAD+AQL5/wII/gEBAQv+AgMD/wT//wD/+f//BwT/8gsKBfr5AQMC+fgEBAD2AP3/9wsC8fwE/wD9Af0B/v30/wcEBPj8CPr6/f8DAfwB/wcEA/8A+/4IAfr5/wMA/wcG9/z/+wD9BAMCB/wEBNv6/AMC+AP8BwID//4C/v4EAfX8AP4B6QL/E/8A+wAE+vEDAgr7APv//QD4/f78+vwC/wACAvL//wX/BQX8AAAMAQb5Bvv6DfwGAv37AQEBA/0G/gME/fQFAgUE8/cA/94CAwf9AwT8AP8DBAD+AwIHAP/+/gMc/QYDBPQG/vv6DP3+A/cAAf4BAwYFAwf//fsD/fYA/QYCAQH7AgEECgb8",
+ "votes": 224,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 11,
+ "stars": 1241,
+ "similar": [
+  [
+   "2612.33947",
+   0.8756
+  ],
+  [
+   "2612.16984",
+   0.8581
+  ],
+  [
+   "2612.15230",
+   0.8531
+  ],
+  [
+   "2612.29491",
+   0.8448
+  ],
+  [
+   "2612.10395",
+   0.8443
+  ],
+  [
+   "2612.41291",
+   0.8405
+  ],
+  [
+   "2612.32326",
+   0.8346
+  ],
+  [
+   "2612.10884",
+   0.8299
+  ],
+  [
+   "2610.22732",
+   0.8248
+  ],
+  [
+   "2508.16279",
+   0.824
+  ],
+  [
+   "2610.14224",
+   0.8237
+  ],
+  [
+   "2612.26709",
+   0.8212
+  ]
+ ]
+}

@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.075 --> 00:00:02.587
+Some AI models zoom in on part of
+
+00:00:02.587 --> 00:00:04.420
+a photo before they answer.
+
+00:00:04.620 --> 00:00:06.370
+It looks like careful thinking.
+
+00:00:06.370 --> 00:00:07.360
+But is it?
+
+00:00:08.130 --> 00:00:09.655
+The recipe has steps:
+
+00:00:09.655 --> 00:00:10.667
+point at a spot,
+
+00:00:10.667 --> 00:00:12.170
+zoom in, then answer.
+
+00:00:12.370 --> 00:00:13.495
+It scores well,
+
+00:00:13.495 --> 00:00:14.895
+but nobody knew which step did the
+
+00:00:14.895 --> 00:00:15.595
+work.
+
+00:00:15.825 --> 00:00:17.125
+So the authors switched the steps
+
+00:00:17.125 --> 00:00:18.920
+off, one at a time.
+
+00:00:19.680 --> 00:00:21.393
+On ordinary tests,
+
+00:00:21.393 --> 00:00:23.255
+a trained model did just as well
+
+00:00:23.255 --> 00:00:24.370
+without zooming.
+
+00:00:24.560 --> 00:00:26.773
+On large, detailed photos,
+
+00:00:26.773 --> 00:00:28.435
+pointing at the right spot already
+
+00:00:28.435 --> 00:00:29.930
+gave most of the gain.
+
+00:00:30.165 --> 00:00:32.265
+So zooming brings in detail.
+
+00:00:32.265 --> 00:00:33.665
+It is not an extra step of
+
+00:00:33.665 --> 00:00:34.560
+reasoning.
+
+00:00:35.320 --> 00:00:37.370
+And models often do this when they
+
+00:00:37.370 --> 00:00:38.550
+do not need to.
+
+00:00:38.785 --> 00:00:40.085
+Most of the time,
+
+00:00:40.085 --> 00:00:41.185
+they could already answer the
+
+00:00:41.185 --> 00:00:42.590
+question correctly.
+
+00:00:43.405 --> 00:00:45.030
+So the skill worth teaching is
+
+00:00:45.030 --> 00:00:46.370
+finding where to look.
+
+00:00:46.595 --> 00:00:48.120
+These results come from three
+
+00:00:48.120 --> 00:00:49.408
+training methods,
+
+00:00:49.408 --> 00:00:51.530
+so others may behave differently.

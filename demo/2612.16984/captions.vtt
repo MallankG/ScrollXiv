@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.345
+You type a few words,
+
+00:00:01.345 --> 00:00:03.090
+and the right page appears.
+
+00:00:03.270 --> 00:00:04.945
+Behind that is a lot of careful
+
+00:00:04.945 --> 00:00:06.508
+work by many people.
+
+00:00:06.508 --> 00:00:08.900
+Could an AI agent do it alone?
+
+00:00:09.705 --> 00:00:11.580
+This test has forty seven real
+
+00:00:11.580 --> 00:00:13.630
+tasks, from building search to
+
+00:00:13.630 --> 00:00:15.060
+training its models.
+
+00:00:15.240 --> 00:00:16.915
+The agent practises on public
+
+00:00:16.915 --> 00:00:17.930
+questions.
+
+00:00:18.155 --> 00:00:19.805
+Then it is scored on hidden ones,
+
+00:00:19.805 --> 00:00:21.360
+and speed counts too.
+
+00:00:22.165 --> 00:00:23.390
+Most of the time,
+
+00:00:23.390 --> 00:00:24.740
+the agents built something that
+
+00:00:24.740 --> 00:00:25.510
+ran.
+
+00:00:25.685 --> 00:00:27.460
+But the best of fourteen setups
+
+00:00:27.460 --> 00:00:29.450
+scored about fifty three percent.
+
+00:00:30.275 --> 00:00:31.625
+Some systems were good,
+
+00:00:31.625 --> 00:00:33.500
+but too slow or too heavy.
+
+00:00:33.705 --> 00:00:35.305
+Others missed what made the task
+
+00:00:35.305 --> 00:00:37.068
+special, or did not use the
+
+00:00:37.068 --> 00:00:38.490
+feedback they got.
+
+00:00:39.315 --> 00:00:40.965
+So running is not the same as
+
+00:00:40.965 --> 00:00:41.960
+working well.
+
+00:00:42.140 --> 00:00:43.665
+Good search is a balance,
+
+00:00:43.665 --> 00:00:45.540
+and balance is hard to teach.

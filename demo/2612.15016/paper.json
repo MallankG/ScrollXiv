@@ -1,0 +1,35 @@
+{
+ "id": "2612.15016",
+ "title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+ "authors": [
+  "Nemo Lv",
+  "Rio Yang",
+  "Nolan Ho",
+  "Steven Chiang",
+  "Kieran Liu",
+  "Atlas Zeng",
+  "Bosong Yang",
+  "Andrew Chen",
+  "Pony Ma"
+ ],
+ "abstract": "Concurrent LoRA fine-tuning multiplexes independent tenant sessions over a shared model, yet existing multi-LoRA systems across GPUs stall on online workloads. Pipeline parallelism leaves bubbles from heavy vocabulary projection on the final stage and varying sequence lengths, while sharded data parallelism blocks fast GPUs at layer barriers. However, because the shared backbone stays frozen and tenant adapters are independent, each GPU can run batches without synchronizing with peers. We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Each GPU reads base shards from peers without peer participation during compute and offloads compact adapter gradients to host shared memory after each microbatch. Any idle GPU can run any ready session's next microbatch while the host CPU runs optimizer updates asynchronously. While preserving step order per session, MintZero packs requests of varying lengths into multi-LoRA batches for bounded GPU queues and steals tail batches for idle GPUs. Across Qwen3.5-9B and Qwen3.8-27B, MintZero reaches 1.00x-1.06x FSDP2 throughput when running one session. In concurrent training, MintZero outperforms FSDP2 by up to 1.90x when requests have one sample per GPU and by up to 5.58x with fewer samples than GPUs. Across both regimes, it reaches 1.04x-1.45x the throughput of FSDP2 equipped with multi-LoRA batching and asynchronous host optimization. Removing the step barrier yields 1.08x-1.39x the concurrent throughput of ODC adapted to LoRA with overlapped host optimization. MintZero reaches 1.19x-1.29x the throughput of LoRAFusion (offline MILP) under online arrivals. Under bursty arrivals, it outperforms static GPU binding by 1.63x-1.67x and sustains 98.2% active GPU utilization.",
+ "published_at": "2026-12-09T00:00:00Z",
+ "summary": "We present MintZero, an asynchronous multi-LoRA system that eliminates collective communication across GPUs. Under bursty arrivals, it outperforms static GPU binding by 1.63x-1.67x and sustains 98.2% active GPU utilization.",
+ "topics": [
+  "theory"
+ ],
+ "embedding": "+/z2BgH++gEG/gX3/wMD+fv+A/sC+fv5AQT5/vzfBwMCBv4FAgL7/wMM+/oC+Pr+AQID//4C/AUFB/z+/gL0BgMBAPsACgIHCAELAgIIAf38+vz//wAB+v4A/QMIAfsDBQQAMgYBAAMC+wIC+gMC+gX/AwD+AAID+QUA/Ar8/w8CAv0D+wEBAwX4AQT9Aw37+Q0EAv34/AL++/0AAgT7Bvb//BD+8f0C/P0C+wP6Avvy/voGAgH9A/74/wD+//f//AL++AEA+vsBCgAE/gH5/gAFAPr/Cf8GBAj9/gX9/dz//wEI+gv/BAADBfwA+woBAv/9AwME9QYFFfv++wEF/vwDBA3/AAH6B//y/f8CBf77A/kJ//8A+AT8Av78/QAI9wD/BQABA/wBBgMB+fUACAEECAECBwQA//wC/PwFA9v6/QUCAQf9/gb+DAIJAQUK//r/AQEP/AD/AP4FBvb5CPr/Cf8ABQT+AwX+AAH9+fsD+/4CAAECAP/5/An/AQH9",
+ "votes": 44,
+ "featured_at": "2026-12-10T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.20313",
+   0.8292
+  ],
+  [
+   "2612.13730",
+   0.8268
+  ]
+ ]
+}

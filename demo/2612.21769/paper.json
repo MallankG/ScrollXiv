@@ -1,0 +1,31 @@
+{
+ "id": "2612.21769",
+ "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+ "authors": [
+  "Joowon Kim",
+  "Jung Hyun Lee",
+  "Joonsuk Park",
+  "Eunho Yang",
+  "Jeonghoon Kim"
+ ],
+ "abstract": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, while the commitment loss gradient opposes it for most encoder features. We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. The gradient pulls a code toward the encoder feature when selecting that code would lower the loss and pushes it away otherwise. This pull-push gradient replaces the auxiliary losses, so PPVQ trains the whole tokenizer with the reconstruction loss alone and keeps every code in use. On ImageNet 256times256, replacing only the quantizer of FVQ and IBQ with PPVQ lowers rFID at every codebook size we test, and class-conditional AR models trained on PPVQ tokens reach lower gFID. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ. Overall, PPVQ offers a way to train VQ tokenizers in which the reconstruction loss is the only training signal for every code.",
+ "published_at": "2026-12-15T00:00:00Z",
+ "summary": "We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ.",
+ "topics": [
+  "efficiency"
+ ],
+ "embedding": "9QD2AgMG+gD6BQP6BgIDBv4G//n//AH9/gAC+fzjBgIGAQEB+gP5/AH9/P8E+gD5+vv/BAEC/gIFEAADAgP0A/8DAQIBBf0E/gYDAAcC/AEC//0C/f4D+gb6/f/+//wBAP8AMgID//wC+P3/+AD6AQj8BPwEBf8I+gEF+wH3/BEGBwEG+v8G/gH/Agb9BgQA9Af7Bv/yCAcC/gQE/QL2AgH3+gwA9gP3Bf8BBP/+AwH1+gUD+PsACQX9/vv//wcB+gUH/P0H/fsDAgAC/v4A+v8JAfgC+vkDAwn9Avv/+9f//f8E9v3+AwEEB/0F/ggBCPv9/wL+9wYEE/oJBPoG/v8F/wkCAgT+BQTzAfr9/vwEA/0J/gD9AfwBAgD7//wH/f4FAwMBCgP/B/sCAPf5BQMD/AcDCP/7CP0F9v4DAdz9Agb+BAz0+v73BQr7BP4J+wMC/gAR/fwA//8I+/8CCAH8CP4D/P4DAAIABgUG/foA/wD+/wUD+v7+/wb7/gP7",
+ "votes": 44,
+ "featured_at": "2026-12-17T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.00568",
+   0.8168
+  ],
+  [
+   "2612.16310",
+   0.8098
+  ]
+ ]
+}

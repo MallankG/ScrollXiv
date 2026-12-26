@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:01.860
+Teach a model a new task,
+
+00:00:01.860 --> 00:00:03.510
+and it can lose an old one.
+
+00:00:03.690 --> 00:00:05.015
+It is called catastrophic
+
+00:00:05.015 --> 00:00:05.880
+forgetting.
+
+00:00:06.685 --> 00:00:07.885
+Why does it happen?
+
+00:00:07.885 --> 00:00:09.123
+The authors looked at how the
+
+00:00:09.123 --> 00:00:10.460
+changes are spread.
+
+00:00:10.705 --> 00:00:12.180
+Some tasks spread the change
+
+00:00:12.180 --> 00:00:13.117
+evenly.
+
+00:00:13.117 --> 00:00:15.200
+Others push hard on a few parts.
+
+00:00:15.390 --> 00:00:16.840
+If old skills depend on those
+
+00:00:16.840 --> 00:00:18.790
+parts, they get damaged.
+
+00:00:19.595 --> 00:00:21.345
+So the method watches the last few
+
+00:00:21.345 --> 00:00:22.280
+updates.
+
+00:00:22.470 --> 00:00:23.870
+It finds the direction they all
+
+00:00:23.870 --> 00:00:25.570
+push in, and makes that push
+
+00:00:25.570 --> 00:00:26.440
+softer.
+
+00:00:26.620 --> 00:00:28.270
+It needs no old data,
+
+00:00:28.270 --> 00:00:29.570
+which is handy when you cannot
+
+00:00:29.570 --> 00:00:30.410
+keep it.
+
+00:00:31.205 --> 00:00:32.930
+A small detail matters:
+
+00:00:32.930 --> 00:00:34.730
+which updates it remembers.
+
+00:00:34.930 --> 00:00:36.530
+Remember the original ones,
+
+00:00:36.530 --> 00:00:37.955
+and forgetting is about twenty
+
+00:00:37.955 --> 00:00:39.280
+three percent.
+
+00:00:39.280 --> 00:00:40.242
+Get it wrong,
+
+00:00:40.242 --> 00:00:42.060
+and it is about thirty nine.
+
+00:00:42.885 --> 00:00:44.660
+So to learn without forgetting,
+
+00:00:44.660 --> 00:00:46.890
+do not push too hard in one place.
+
+00:00:47.070 --> 00:00:48.895
+They tried it on models of seven
+
+00:00:48.895 --> 00:00:50.770
+and eight billion numbers.
+
+00:00:50.770 --> 00:00:52.220
+Larger ones are still to be
+
+00:00:52.220 --> 00:00:53.070
+tested.

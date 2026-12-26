@@ -1,0 +1,41 @@
+{
+ "id": "2612.36232",
+ "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+ "authors": [
+  "Lixin Wu",
+  "Yunfei Liu",
+  "Qiao Cheng",
+  "Yitao Duan"
+ ],
+ "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+ "published_at": "2026-12-22T00:00:00Z",
+ "summary": "We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words.",
+ "topics": [
+  "reinforcement-learning",
+  "language-models"
+ ],
+ "code_url": "https://github.com/netease-youdao/Confucius4-T3PO",
+ "embedding": "+v/8/wMA/QEC/QT6BQIFBP7/A/sK9AABBAcB/v3g/gAAAQAE+v/7AQAI/gAA+//+9Ab6+gMIBgcHCv4A+wHxBgEB+gf9CPsFAQoDBQX8//4D/f3//vv7Avn///4EBfcA/wH8MQX/A/kEAvkCAATz/AMBAQQJBQL/BQP++P72/gwC/gUE9gP/Bv/5/gQA/gT/9Q4A//34BQUE/Qb9BAD7+vn6+AkB9vz+/PsJAP4G/Pr2AAIHBfsBAgD8AAABAPwHAgIA/P0D/P4DBfr3+fv+AgAK/gACBgAFBAX9BfkB+9oAA/4E+QACCgX+/voDAf8BB/78CQT/9/8ED/8C/QQCAv0FAggAAAIC/f3z+v3+AP8FAf8C/vX99AQA+AP9AgP9/Qb9Agb9Bv0FAwQF+/z+DwEG/gMACvsDCv3+/QAFAtsABgT+/gP5/Ab6CQT9AwQOAwL6AAIW+wT///wG/PsACwAACP4BAQX9BwT7/wP6/PUCAQX/AwAHAP36/wH7AQT8",
+ "votes": 46,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 2,
+ "stars": 142,
+ "similar": [
+  [
+   "2507.19457",
+   0.8139
+  ],
+  [
+   "2612.10041",
+   0.806
+  ],
+  [
+   "2509.18154",
+   0.8048
+  ],
+  [
+   "2612.35519",
+   0.8024
+  ]
+ ]
+}

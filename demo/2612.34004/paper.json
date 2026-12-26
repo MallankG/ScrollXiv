@@ -1,0 +1,85 @@
+{
+ "id": "2612.34004",
+ "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+ "authors": [
+  "Heqing Yang",
+  "Yang Yi",
+  "Zitong Bai",
+  "Xuanyu Yin",
+  "Fengjiao Chen",
+  "Zhe Tang",
+  "Qi Lv",
+  "Minzhe Niu",
+  "Ziwen Wang",
+  "Xuezhi Cao",
+  "Linjiang Huang",
+  "Si Liu"
+ ],
+ "abstract": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets. Evaluating 21 models in controlled generalization settings, EmbodiGrade-Lab identifies new object positions and actions as the most challenging dimensions, whereas background, camera, and embodiment perturbations are handled comparatively well. EmbodiGrade-Real shows that real-world tasks remain demanding for VLM agents in terms of completion, safety and efficiency. Further, we verify the validity of human-data scaling, whose gains come from visual supervision together with data curation to enlarge the data pool from lower-quality data.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL).",
+ "topics": [
+  "robotics",
+  "evaluation"
+ ],
+ "code_url": "https://github.com/meituan-longcat/EmbodiGrade",
+ "embedding": "/QIH+/sGAf4BAgT5AwoEAPsHA/8B+wP9+wT+///iBf4LAv0G+wQB/QAB/PwE/f7+9v0A8/4IBP8EAwEE/Qf1BwUE+/0BAQL9CgQBBgL7Av4BAf///gID/gMG+QL+Avr9AwH+OAMABQQF/AH8AAf6/wQABAQHAgD7AQAC/QH1AhAE/QQA+gQDBQIG/gUCCgP79AsA/f8C/wYB/QAFAP33/fv++gUC+/j+A/0B/wMAAwL5//8JCPj8AQACA/0EAwP/+f0B/gL8+AECBwH5AwD9AwkG+Pj+AAIABQD7AfsDA9r+Av8E9wT+CP4D/vr+BAH/BPMA/gEE+AP8E/wHAfwF//oG/wv6//z4AATz+f/4//v/BAD/+vD+/QP4BwP+/fkE+gL5Bv7/DAMBBvoDAvoABgX8AQX9B/kFAAD/+AEFA90AAwn8AQT7Af/9AQYIBAMI+wb4+wgV+/8A/PIF+QEBBf0AB/79AwMG/wz9BAQB//sC/vr+/gn/BPz6+wL/Af/6",
+ "votes": 39,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 2,
+ "stars": 29,
+ "similar": [
+  [
+   "2612.04362",
+   0.9078
+  ],
+  [
+   "2612.05701",
+   0.8879
+  ],
+  [
+   "2612.11007",
+   0.882
+  ],
+  [
+   "2612.28983",
+   0.8778
+  ],
+  [
+   "2612.00978",
+   0.8748
+  ],
+  [
+   "2612.28590",
+   0.865
+  ],
+  [
+   "2611.39809",
+   0.8615
+  ],
+  [
+   "2612.27404",
+   0.8611
+  ],
+  [
+   "2612.18627",
+   0.8603
+  ],
+  [
+   "2612.17072",
+   0.8585
+  ],
+  [
+   "2612.37516",
+   0.8579
+  ],
+  [
+   "2612.18985",
+   0.8575
+  ],
+  [
+   "2612.21936",
+   0.8544
+  ]
+ ]
+}

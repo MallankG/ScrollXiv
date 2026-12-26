@@ -22,10 +22,13 @@ async function call(method: string, path: string, token: string, body: unknown, 
   return (await response.json()) as any
 }
 
-const folders = readdirSync(demo, { withFileTypes: true }).filter((entry) => entry.isDirectory())
-for (const { name } of folders) {
+// The Videos tab shows the newest first, so the most popular papers go last.
+const folders = readdirSync(demo, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .map(({ name }) => ({ name, paper: JSON.parse(readFileSync(new URL(`${name}/paper.json`, demo), 'utf8')) }))
+  .sort((a, b) => a.paper.votes - b.paper.votes)
+for (const { name, paper } of folders) {
   const read = (file: string) => readFileSync(new URL(`${name}/${file}`, demo))
-  const paper = JSON.parse(read('paper.json').toString())
   const { storyboard, result, model, prompt_version } = JSON.parse(read('video.json').toString())
   await call('POST', '/api/worker/papers', worker, { papers: [paper] })
 

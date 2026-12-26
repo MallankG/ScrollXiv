@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.075 --> 00:00:02.375
+Many robot models have billions of
+
+00:00:02.375 --> 00:00:03.610
+learned numbers.
+
+00:00:03.820 --> 00:00:04.845
+They are clever,
+
+00:00:04.845 --> 00:00:06.670
+but too slow for quick hands on a
+
+00:00:06.670 --> 00:00:07.890
+normal computer.
+
+00:00:08.650 --> 00:00:10.000
+When you walk to a shop,
+
+00:00:10.000 --> 00:00:11.500
+you plan the next step well,
+
+00:00:11.500 --> 00:00:12.890
+and the rest loosely.
+
+00:00:13.125 --> 00:00:14.912
+This model does the same:
+
+00:00:14.912 --> 00:00:16.550
+detail for the near future,
+
+00:00:16.550 --> 00:00:18.150
+a sketch for the far one.
+
+00:00:18.340 --> 00:00:19.840
+And it updates the plan a little
+
+00:00:19.840 --> 00:00:21.065
+at every step,
+
+00:00:21.065 --> 00:00:22.330
+not from the start.
+
+00:00:23.110 --> 00:00:25.060
+A small version matched or beat a
+
+00:00:25.060 --> 00:00:26.920
+model many times its size.
+
+00:00:27.130 --> 00:00:29.142
+That was on tests with new looks,
+
+00:00:29.142 --> 00:00:30.155
+new layouts,
+
+00:00:30.155 --> 00:00:32.110
+and instructions in other words.
+
+00:00:32.900 --> 00:00:35.000
+A quick robot can fix its mistakes
+
+00:00:35.000 --> 00:00:36.110
+as they happen.
+
+00:00:36.290 --> 00:00:37.990
+That matters more than one perfect
+
+00:00:37.990 --> 00:00:38.750
+plan.
+
+00:00:39.555 --> 00:00:40.655
+So sometimes a small,
+
+00:00:40.655 --> 00:00:42.155
+fast brain beats a big,
+
+00:00:42.155 --> 00:00:43.150
+slow one.
+
+00:00:43.340 --> 00:00:45.053
+The trade off is that it works
+
+00:00:45.053 --> 00:00:46.515
+best in the area it was trained
+
+00:00:46.515 --> 00:00:47.215
+for.

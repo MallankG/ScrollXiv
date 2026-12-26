@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.070 --> 00:00:01.733
+Most game worlds are finished
+
+00:00:01.733 --> 00:00:03.250
+before you start to play.
+
+00:00:03.485 --> 00:00:04.610
+This one is not.
+
+00:00:04.610 --> 00:00:06.340
+It grows wherever you go.
+
+00:00:07.160 --> 00:00:08.910
+Video models make worlds that look
+
+00:00:08.910 --> 00:00:10.448
+real, but they forget what
+
+00:00:10.448 --> 00:00:11.390
+changed.
+
+00:00:11.600 --> 00:00:13.800
+Coding agents remember everything,
+
+00:00:13.800 --> 00:00:15.675
+but they cannot draw every detail
+
+00:00:15.675 --> 00:00:16.600
+in time.
+
+00:00:17.425 --> 00:00:18.550
+So they meet in the middle,
+
+00:00:18.550 --> 00:00:20.120
+with plain boxes.
+
+00:00:20.300 --> 00:00:21.788
+The agent only says where things
+
+00:00:21.788 --> 00:00:23.710
+are, using boxes.
+
+00:00:23.890 --> 00:00:26.290
+The video model turns those boxes
+
+00:00:26.290 --> 00:00:28.040
+into a scene that looks real.
+
+00:00:28.875 --> 00:00:30.525
+New places are ready before you
+
+00:00:30.525 --> 00:00:31.320
+get there.
+
+00:00:31.530 --> 00:00:33.400
+What you change stays changed.
+
+00:00:33.590 --> 00:00:35.078
+And things keep moving,
+
+00:00:35.078 --> 00:00:36.650
+even when you are not looking.
+
+00:00:37.475 --> 00:00:38.950
+So you do not need to draw a whole
+
+00:00:38.950 --> 00:00:39.813
+world.
+
+00:00:39.813 --> 00:00:41.050
+You need the right sketch,
+
+00:00:41.050 --> 00:00:42.000
+in time.
+
+00:00:42.190 --> 00:00:44.065
+The fine detail is left for the
+
+00:00:44.065 --> 00:00:45.780
+video model to imagine.

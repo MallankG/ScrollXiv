@@ -1,0 +1,98 @@
+{
+ "id": "2612.09708",
+ "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+ "authors": [
+  "ZGCM Team",
+  "Haoxiang Guan",
+  "Jiyan He",
+  "Yifei Shen",
+  "Xiaoqing Zhang",
+  "Shuai Chen",
+  "Zhangquan Chen",
+  "Wenjun Feng",
+  "Jinghao Guo",
+  "Guang Liang",
+  "Xinping Lei",
+  "Hao Liu",
+  "Shuai Liu",
+  "Yuxuan Ren",
+  "Jinbo Sun",
+  "Chuyang Wei",
+  "Yantai Xie",
+  "Yanzhi Zhang",
+  "Kexin Zhou",
+  "Minghang Zhu",
+  "Kai Chen",
+  "Yitong Duan",
+  "Weiyang Jin",
+  "Tie-Yan Liu",
+  "Duyu Tang",
+  "Yu Shi",
+  "Zihan Zhang",
+  "Shuxin Zheng"
+ ],
+ "abstract": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B and exceeds publicly reported GLM-5.2 scores on most benchmarks. It is competitive with GLM-5.2 on held-out out-of-distribution benchmarks such as ALE and OfficeQA-Pro V2. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference. Seven findings highlight three lessons about the gains and limits of benchmaxxing. First, rollout-time skills improve both teacher distillation and self-distillation without being required at inference. Second, training on complementary tasks can improve performance on targeted benchmarks and transfer to tasks that require similar capabilities. Third, higher benchmark scores can come at the expense of user experience with longer reasoning, redundant tool calls, and failures to deliver before the context window runs out. We release the model weights, training data, environments, and infrastructure code to support further research on post-training.",
+ "published_at": "2026-12-06T00:00:00Z",
+ "summary": "We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. AI4AI infrastructure optimization and quantization-aware post-training further deliver 3.23x faster training and 3.16x faster MXFP4 inference.",
+ "topics": [
+  "efficiency",
+  "evaluation",
+  "theory"
+ ],
+ "code_url": "https://github.com/zgcagi/ZGCM-1.5",
+ "embedding": "+gEB/QQE/AEB/QX7BAYGA/4DA/r/+f/7BAP6+QDgAQADAgEC/f4AAAMH//8B9v389f74+f8IAQYCB/z+AAHyAQYC/fsCBgEIAwcGCwYBBP0E+Pz+AQADAgMBAAL/A/wFBwH9NQD7+AIH/gD7AQAA+gUABQQKAPsE/QQE/AL3+hD7+wQA+AACBQL//wL/CAn88hH9//r4AwcB/AEAAgH5Avb8/w///P4A/gQG/gH//fz2AAAGBPn/AwH/Av0CAPsBAgEB+gAHAPwBBf39/f3+/wQP/PkB/wICBAX5BAED/dkBBP0E/gH/BQIA+/8AAf7/AfIB/gT+9QT+EfgGAPwD/vkDBQj+AgIA/QHy/AL+AP0EAvsB+/j3/Qb8/gX5/P8J/AD9Af35BfwACwQC/vj8CgEHAQL+AgECCQAA+foKAuP9Awn7BAr2AP/4BwYDAAEH+wEB+wYR+wIEAfoN+/7/CwD9CAEFBQEG+QcABv0A9/z+/AAD/QcABfj4/AX+BgH7",
+ "votes": 57,
+ "featured_at": "2026-12-09T00:00:00Z",
+ "comments": 9,
+ "stars": 231,
+ "similar": [
+  [
+   "2612.24800",
+   0.8548
+  ],
+  [
+   "2612.12838",
+   0.8393
+  ],
+  [
+   "2612.33075",
+   0.8349
+  ],
+  [
+   "2612.21234",
+   0.834
+  ],
+  [
+   "2612.11567",
+   0.8331
+  ],
+  [
+   "2612.10884",
+   0.8321
+  ],
+  [
+   "2612.11484",
+   0.8294
+  ],
+  [
+   "2612.28863",
+   0.8275
+  ],
+  [
+   "2612.11879",
+   0.827
+  ],
+  [
+   "2612.21946",
+   0.8229
+  ],
+  [
+   "2611.09218",
+   0.8229
+  ],
+  [
+   "2612.21487",
+   0.8224
+  ]
+ ]
+}

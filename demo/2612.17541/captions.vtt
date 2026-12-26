@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.055 --> 00:00:01.955
+You are passing a cup to a robot,
+
+00:00:01.955 --> 00:00:03.420
+and you stop for a moment.
+
+00:00:03.610 --> 00:00:05.185
+The robot does not wait.
+
+00:00:05.185 --> 00:00:05.897
+It moves on,
+
+00:00:05.897 --> 00:00:07.220
+and the cup falls.
+
+00:00:08.030 --> 00:00:09.192
+In this test,
+
+00:00:09.192 --> 00:00:11.130
+a robot arm works with a partner
+
+00:00:11.130 --> 00:00:12.680
+that it does not control.
+
+00:00:12.870 --> 00:00:14.708
+When the partner is on time,
+
+00:00:14.708 --> 00:00:16.420
+it succeeds about forty six
+
+00:00:16.420 --> 00:00:17.690
+percent of the time.
+
+00:00:17.880 --> 00:00:19.330
+If the partner pauses for some
+
+00:00:19.330 --> 00:00:21.860
+seconds, that drops to about ten.
+
+00:00:22.630 --> 00:00:23.855
+The cause is hidden in the
+
+00:00:23.855 --> 00:00:24.680
+training.
+
+00:00:24.885 --> 00:00:26.910
+Each lesson contains several moves
+
+00:00:26.910 --> 00:00:27.960
+in a row.
+
+00:00:27.960 --> 00:00:29.160
+So while it waits,
+
+00:00:29.160 --> 00:00:30.610
+it already sees the move that
+
+00:00:30.610 --> 00:00:31.760
+comes next.
+
+00:00:31.950 --> 00:00:33.725
+It learns to guess when to go,
+
+00:00:33.725 --> 00:00:35.600
+and stops watching its partner.
+
+00:00:36.370 --> 00:00:38.195
+The fix is to remove the leaked
+
+00:00:38.195 --> 00:00:39.540
+move from the lesson.
+
+00:00:39.780 --> 00:00:41.380
+One way is to replace it with:
+
+00:00:41.380 --> 00:00:42.517
+hold still.
+
+00:00:42.517 --> 00:00:44.610
+The robot then learns to wait.
+
+00:00:45.435 --> 00:00:46.960
+So teamwork is about when,
+
+00:00:46.960 --> 00:00:48.200
+not only what.
+
+00:00:48.380 --> 00:00:49.830
+And there is still a long way to
+
+00:00:49.830 --> 00:00:50.692
+go.
+
+00:00:50.692 --> 00:00:52.468
+Even with a partner on time,
+
+00:00:52.468 --> 00:00:54.590
+it fails more often than not.

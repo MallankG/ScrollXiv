@@ -1,0 +1,80 @@
+{
+ "id": "2612.00568",
+ "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+ "authors": [
+  "Tianyi Chen",
+  "Sihan Chen",
+  "Xiaoyi Qu",
+  "Dan Zhao",
+  "Ruomei Yan",
+  "Can Goksen",
+  "Zhou Fang",
+  "Jean-Pascal Billaud",
+  "Maziar Sanjabi",
+  "Jason Li",
+  "Philippe Lacaille",
+  "Zejun Huang",
+  "Kunyu Cai",
+  "Christina Huang",
+  "Anil Ramakrishna",
+  "Daqi Sun",
+  "Mingfu Liang",
+  "Kavosh Asadi",
+  "Baekjin Kim",
+  "Loki Chen",
+  "Chongyang Bai",
+  "Henry Ma",
+  "Zaiwei Zhang",
+  "Yanhui Guo",
+  "Dian Yu",
+  "Feng Qi",
+  "Ankit Peshin",
+  "Yufei Li",
+  "Zhou Wang",
+  "Zhe Xu",
+  "Kevin Huang",
+  "Brooke Bian",
+  "Zhe Xu",
+  "Jongwoo Ko",
+  "Pashmina Cameron",
+  "Luming Liang",
+  "Yuzhen Huang",
+  "Shike Mei",
+  "Yavuz Yetim",
+  "Liyuan Li",
+  "Chao Li",
+  "Gaoxiang Liu",
+  "Sandeep Pandey",
+  "Xi Liu",
+  "Frank Shyu",
+  "Luke Simon"
+ ],
+ "abstract": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch between the forward and backward passes that can fundamentally limit the achievable quality of quantized models. To address this limitation, we introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. RFS analytically reflects the structure of quantization while remaining stable and computationally efficient. We further provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties. Moreover, RFS is plug-and-play and incurs negligible computational overhead with our optimized kernel. We extensively evaluate RFS across diverse quantization paradigms, spanning integer and floating-point quantization, weight and activation quantization, as well as quantization-aware training, quantization-aware distillation, and post-training quantization. Our experiments cover a broad spectrum of architectures, including large language models, diffusion language models, vision transformers, and convolutional neural networks, as well as diverse applications including generative recommendation, image classification, pre-training, and reasoning post-training. Across these diverse settings, RFS consistently improves upon strong state-of-the-art quantization baselines, demonstrating its broad applicability across quantization paradigms, model architectures, and applications.",
+ "published_at": "2026-12-05T00:00:00Z",
+ "summary": "We introduce Rotated Fourier Surrogate (RFS), a unified framework that extends STE with a principled gradient estimator. We provide rigorous theoretical guarantees for RFS, demonstrating well-conditioned gradients and favorable optimization properties.",
+ "topics": [
+  "efficiency"
+ ],
+ "embedding": "+QD7/wQC+wIBAAb3AwYMAv8EAvsG+wD8//8B+P7hBwIG/v0E+wL9/v0EAP7/+/n99QABAggDAgUHEAMF/gXzAvwDAvv+AwAD/AIIAQL/A/8H/////AD++/4F+P/6AfsA/wb7MQEB//38+PwA+gH2+wT7APwJBwEA/AEA+gP9/A0DAQACAfwECQD8Agj+/wMB9A32APz5Cgr7/wMG+/35/vb5/Q79/AH6/v0B+f4DAgP3/wL/+/cBAwH9+/77/f4A/QEE/wEE+v//A//6/vwCAgMC/fsC/v0JAQb8Bv/6+Nr8CwIJ8/0BCQf6AvwAAgEFBv0CAAL/9QYEE/4IBQAC/wMF/goD+wIA/wDy/wL8+/8HAf8F+f0A/QD9/wb2AwII/wAABP76CAAGCgAC/vn/DAQH/gcBCv/9CPwC9fwEAt4BBQgC/Aj7+gL0BgwDAgAF/gf7+wEV/fz+AP0A/PoDCPwECQEEBQAJAgH8BP0GBPoCAwf//QX9/Pn9/gP7AAT6",
+ "votes": 41,
+ "featured_at": "2026-12-09T00:00:00Z",
+ "comments": 3,
+ "similar": [
+  [
+   "2612.16310",
+   0.8355
+  ],
+  [
+   "2612.21769",
+   0.8168
+  ],
+  [
+   "2612.26601",
+   0.8154
+  ],
+  [
+   "2612.15336",
+   0.811
+  ]
+ ]
+}

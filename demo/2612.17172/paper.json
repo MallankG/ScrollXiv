@@ -1,0 +1,96 @@
+{
+ "id": "2612.17172",
+ "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+ "authors": [
+  "Ruiyang Si",
+  "Guodong Lv",
+  "Jiayu Huang",
+  "Haoqing Wang",
+  "Xiaoyi Zhang",
+  "Kewei Zhang",
+  "Feixiang Ruan",
+  "Yintianrun Zhang",
+  "Yufan Deng",
+  "Yichen Liu",
+  "Xu Huang",
+  "Ye Huang",
+  "Yihao Zhang",
+  "Hao Chen",
+  "Shukai Gong",
+  "Duomin Wang",
+  "Haiwen Feng",
+  "Xiuyu Li",
+  "Zhen Dong",
+  "Daquan Zhou"
+ ],
+ "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+ "published_at": "2026-12-10T00:00:00Z",
+ "summary": "We introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks.",
+ "topics": [
+  "robotics",
+  "agents",
+  "reasoning"
+ ],
+ "embedding": "9gL8/P4DAgb9BAT8BAkB/vEKAvkG9QT++Qf6/gDhAAEEBPwE+/79Bv4EBwAA/v7+9vz++gAEAQQDCgX6BAf1BAIG/AECAAACBQUCAQH9BP7+/vsB+gH+/QUC9QEF/fwEBgD7NQD6/QMJ/QL9/gf+/QMFBAEGAAEBAgP++/v1AA//AQMAAQUHBgMD/QEABgH99gYC/vcA/wkF/AEDA/r6APsA+gb79//8/wEA/AD/AAP3AgEE//cF//3++wEA/QEDBAUC/QL8+P0EAv76Afn8A/8H9//+Af/8/gL8/v4BBN7/APr9+v38A/8G/AAB/wUFAvYGAAAE9AT+FwELBP0F+vkH/A7/B//7/vn3+/v5Af4CAgIE/fH+AgH9BQAD/wEJ/QX3AgH6DAMBCf4GAfsCBwICAAb6AvkDBwME9/sFAN0ECAP8/wj6/gD5DAYI/f4K/Aj/AgMW+gkBA/sG/gABBvr7BQEBB/0DAAv8AAT7+vcC/f78/gT///36/QX+DAH8",
+ "votes": 101,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 3,
+ "similar": [
+  [
+   "2612.18627",
+   0.898
+  ],
+  [
+   "2612.33998",
+   0.8896
+  ],
+  [
+   "2612.38306",
+   0.8878
+  ],
+  [
+   "2612.28879",
+   0.8856
+  ],
+  [
+   "2612.23105",
+   0.8821
+  ],
+  [
+   "2612.00978",
+   0.8799
+  ],
+  [
+   "2612.35146",
+   0.8755
+  ],
+  [
+   "2607.26056",
+   0.8685
+  ],
+  [
+   "2612.12528",
+   0.8626
+  ],
+  [
+   "2612.17132",
+   0.8613
+  ],
+  [
+   "2612.05284",
+   0.8613
+  ],
+  [
+   "2612.31345",
+   0.8609
+  ],
+  [
+   "2612.17072",
+   0.86
+  ],
+  [
+   "2612.24235",
+   0.8599
+  ]
+ ]
+}

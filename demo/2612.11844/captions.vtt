@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:02.100
+AI is good at writing code.
+
+00:00:02.100 --> 00:00:03.600
+But code does not have to be an
+
+00:00:03.600 --> 00:00:04.300
+app.
+
+00:00:04.445 --> 00:00:06.220
+It can also be a film scene,
+
+00:00:06.220 --> 00:00:07.245
+a game world,
+
+00:00:07.245 --> 00:00:09.030
+or a robot’s next move.
+
+00:00:09.835 --> 00:00:11.485
+This review says they all work the
+
+00:00:11.485 --> 00:00:12.430
+same way.
+
+00:00:12.610 --> 00:00:14.260
+The AI writes code that says what
+
+00:00:14.260 --> 00:00:15.797
+to do, in what order,
+
+00:00:15.797 --> 00:00:16.600
+and when.
+
+00:00:16.825 --> 00:00:18.700
+Then a tool runs that code and
+
+00:00:18.700 --> 00:00:19.970
+makes the result.
+
+00:00:20.780 --> 00:00:22.443
+Running the code matters.
+
+00:00:22.443 --> 00:00:23.405
+In one test,
+
+00:00:23.405 --> 00:00:25.118
+a model guessed what its own code
+
+00:00:25.118 --> 00:00:26.130
+would output.
+
+00:00:26.310 --> 00:00:27.910
+It got about fifty four percent of
+
+00:00:27.910 --> 00:00:30.000
+school maths questions right.
+
+00:00:30.180 --> 00:00:31.905
+When the code was really run,
+
+00:00:31.905 --> 00:00:33.555
+the same model got about eighty
+
+00:00:33.555 --> 00:00:34.430
+percent.
+
+00:00:35.225 --> 00:00:37.270
+Code is also easy to change.
+
+00:00:37.485 --> 00:00:38.835
+To move a stage light,
+
+00:00:38.835 --> 00:00:40.260
+you change its position,
+
+00:00:40.260 --> 00:00:42.000
+and the scene is drawn again.
+
+00:00:42.825 --> 00:00:44.525
+So think of code as a remote
+
+00:00:44.525 --> 00:00:46.000
+control for AI.
+
+00:00:46.175 --> 00:00:47.412
+But be careful.
+
+00:00:47.412 --> 00:00:49.300
+Code that runs without errors may
+
+00:00:49.300 --> 00:00:51.120
+still not do what you asked.

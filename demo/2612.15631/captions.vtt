@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.403
+A picture is dots,
+
+00:00:01.403 --> 00:00:02.415
+sound is a wave,
+
+00:00:02.415 --> 00:00:03.760
+and words are words.
+
+00:00:03.930 --> 00:00:05.830
+They are so different that AI
+
+00:00:05.830 --> 00:00:07.405
+usually needs special tricks to
+
+00:00:07.405 --> 00:00:08.220
+join them.
+
+00:00:09.035 --> 00:00:10.985
+This model takes another path.
+
+00:00:10.985 --> 00:00:12.790
+It writes everything as code.
+
+00:00:12.995 --> 00:00:14.820
+Each line has a clear meaning,
+
+00:00:14.820 --> 00:00:16.750
+so you can change a single part.
+
+00:00:17.570 --> 00:00:19.957
+Words become letters and outlines.
+
+00:00:19.957 --> 00:00:22.380
+Pictures become lines and colours.
+
+00:00:22.620 --> 00:00:24.670
+Video says how those shapes move.
+
+00:00:24.865 --> 00:00:26.652
+And sound is written as a mix of
+
+00:00:26.652 --> 00:00:27.840
+simple waves,
+
+00:00:27.840 --> 00:00:29.910
+which a small program plays.
+
+00:00:30.735 --> 00:00:31.910
+So making a picture,
+
+00:00:31.910 --> 00:00:33.585
+a clip or a tune becomes the same
+
+00:00:33.585 --> 00:00:35.680
+task: writing code.
+
+00:00:35.860 --> 00:00:37.435
+They showed it working across nine
+
+00:00:37.435 --> 00:00:38.680
+different tasks.
+
+00:00:39.495 --> 00:00:41.170
+So one simple language can carry
+
+00:00:41.170 --> 00:00:43.490
+words, pictures and sound.
+
+00:00:43.715 --> 00:00:44.977
+One thing to know:
+
+00:00:44.977 --> 00:00:46.977
+real videos turn into simple drawn
+
+00:00:46.977 --> 00:00:48.710
+shapes, not photos.

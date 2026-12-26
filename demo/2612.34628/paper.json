@@ -1,0 +1,88 @@
+{
+ "id": "2612.34628",
+ "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+ "authors": [
+  "Xinglang Zhang",
+  "Hang Li",
+  "Donglin Bai",
+  "Yiqiu Guo",
+  "Xueting Han",
+  "Jing Bai"
+ ],
+ "abstract": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team.",
+ "topics": [
+  "agents"
+ ],
+ "embedding": "/AD9+QQCAAIE+goACf8D/PIBBff/+P8CAQX8/fflAwQIAwIH+/r9/gIDA/4D+//+8gH//fwIAgQDB/7+BgbyAwYI+voBAQQEBP0KCAEBCwD9+/8A/PwBAQgAAAgB/QH//AH6OAP//wAA+wP5/gf5AwP+Bv0BAgH+AQQGBAH/AA3/AQUH/P4B//z++v7+Awr38xEF/v78+QIB/f38Bfz3//wI/AwB8gL8Afn6+wEH/gD4AP4DBgIEBPn8/vn+APoS/QP//Ab79gH8BfwB/fkF/gkE/PoACPkCAQUC//8M++D+Av4C/wT7AgYK//wAAgL/CvgBBwQB9gACEv4DBgAG/foE/wb7Avz//v74+f/5Afv8AAAE/fb8/QL7/wIA/f4I+gYBBv35Cfz9AAAB/fwBCPkG/wUEBP4KBAID+QMC/eAH/gD5AwD/AAIDB/8CAAIK+wX/AgAZ/AgEBfkB/v/8B/z//v///wMA/w3+BQD79vcB/fz//AH+/wL+///+BgoA",
+ "votes": 202,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 15,
+ "similar": [
+  [
+   "2612.31967",
+   0.8953
+  ],
+  [
+   "2612.31265",
+   0.8738
+  ],
+  [
+   "2605.23904",
+   0.8548
+  ],
+  [
+   "2612.06455",
+   0.8524
+  ],
+  [
+   "2612.04464",
+   0.8359
+  ],
+  [
+   "2612.41368",
+   0.8313
+  ],
+  [
+   "2612.12838",
+   0.831
+  ],
+  [
+   "2610.14224",
+   0.8248
+  ],
+  [
+   "2612.13801",
+   0.8204
+  ],
+  [
+   "2612.22634",
+   0.8195
+  ],
+  [
+   "2612.39625",
+   0.8186
+  ],
+  [
+   "2612.21234",
+   0.8181
+  ],
+  [
+   "2511.12884",
+   0.8156
+  ],
+  [
+   "2612.41450",
+   0.8145
+  ],
+  [
+   "2612.18769",
+   0.814
+  ],
+  [
+   "2612.03355",
+   0.8139
+  ]
+ ]
+}

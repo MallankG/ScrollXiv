@@ -1,0 +1,64 @@
+{
+ "id": "2612.12517",
+ "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+ "authors": [
+  "Jie Jin",
+  "Ziyin Ma",
+  "Min Yin",
+  "Jinyu Chen",
+  "Haigang Song",
+  "Zhaoyi Zhang",
+  "Shude Yang",
+  "Yu Yao"
+ ],
+ "abstract": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's audio as the EP, and speaks as the anchor, clause by clause, reading whatever reasoning has arrived. The central question is when a spoken utterance may commit to an answer, since once heard it can only be retracted. Our commitment policy lets the anchor talk freely but not state a verdict or a number until the EP supports it. On the same weights and 1,000 Big Bench Audio questions, with thinking while speaking already in place, this policy alone raises the accuracy of the spoken answer from 83.1% to 97.6% and cuts retractions from 11.6% to 2.2% (159 questions corrected, 14 lost), for 0.34 s of extra delay to the first sound. Pacing, which lets the anchor write its next clause only when the queued speech is about to run out, holds its output to the speed of speech and leaves the compute to the EP. Against answering directly, the full structure raises Big Bench Audio from 52.7% to 97.6% (+40 to +51 points in each question type), VoiceBench BBH from 68.0 to 88.5 and MMSU from 59.2 to 82.3, and speaks 4.4 s earlier than thinking first. The released 29B system scores 97.1% judged on the audio it actually speaks, above every OpenAI realtime model on the public leaderboard. We also describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons. Weights, code and evaluation scripts are released (Apache-2.0).",
+ "published_at": "2026-12-08T00:00:00Z",
+ "summary": "We describe how the roles are trained to cooperate, where the structure helps and where it does not, and engineering lessons.",
+ "topics": [
+  "audio"
+ ],
+ "code_url": "https://github.com/adventists-ai/sophon-realtime",
+ "embedding": "+f/7/QAFAAAGAQECBwEJA/8ABQIC+/0D/Pz79f/jBP4IAfwC/AAABAICBfUB/f//+gD48/n/AQUDBwIBAP7zDfsGAQH6Bf8BAwACAgUEBwAA/v0AAAH///v/9gP/BAL7AgH3OP8AAPoD/P75/gb8AQT9AwkHAf//Agj+/QT0Bwr/Awf++gUFAgH7AP8B/gH/+REEAfn+/gEF9AT8Bfz+/P78/gcB9Pr9BPsD+wP9/P73AQIFAPoBAPf4Afr+A/wE/Qj79wkF+QP6Avj+//78/wkF//wBAv//AwP/Av4EAdsBBAMF+gP+CQAA/P4BAQQEBAIDAAP58wcBFv4CAgAF//YDBgj/AP77Avz79v75Af0EBP0HAv/8+v/8AgEF/gP+/wAC/fsBCP0HBQID9vf9DP8F/gQDDQAGBv0H+/oDAN0BAQL8Bv389Qf6CwME/AkNAAb9AAcO/wb+/fgF/v78BQL8//sIBP8DAAkCAQMD+/v9/vsHAwECBP4C+f7/CQcA",
+ "votes": 43,
+ "featured_at": "2026-12-09T00:00:00Z",
+ "comments": 4,
+ "stars": 908,
+ "similar": [
+  [
+   "2612.13684",
+   0.8539
+  ],
+  [
+   "2612.38500",
+   0.849
+  ],
+  [
+   "2612.11004",
+   0.8441
+  ],
+  [
+   "2612.35593",
+   0.8332
+  ],
+  [
+   "2410.17799",
+   0.827
+  ],
+  [
+   "2504.19413",
+   0.8201
+  ],
+  [
+   "2604.27393",
+   0.815
+  ],
+  [
+   "2612.18324",
+   0.8141
+  ],
+  [
+   "2612.16076",
+   0.8063
+  ]
+ ]
+}

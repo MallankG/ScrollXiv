@@ -1,0 +1,72 @@
+{
+ "id": "2612.19990",
+ "title": "Can Video Generation Models Really Learn to Reason?",
+ "authors": [
+  "Hongji Chen",
+  "Jingqi Tong",
+  "Hangcheng Li",
+  "Mingzhe Li",
+  "Yurong Mou",
+  "Yongzhuo Yang",
+  "Haowei Zhang",
+  "Zile Wang",
+  "Zhide Xie",
+  "Shenling Qiu",
+  "Ke Chen",
+  "Xiaomeng Hu",
+  "Chenglin Li",
+  "Shihan Dou",
+  "Hokin Deng",
+  "Yining Zheng",
+  "Tsung-Yi Ho",
+  "Jun Zhao",
+  "Xinchi Chen"
+ ],
+ "abstract": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain visual renderers. Because standard video pretraining mainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks.",
+ "published_at": "2026-12-12T00:00:00Z",
+ "summary": "To answer this, we build VideoGym to train and evaluate models across seven generalization levels.",
+ "topics": [
+  "generative-media",
+  "language-models"
+ ],
+ "code_url": "https://github.com/VideoGym/VideoGym",
+ "embedding": "/AT//AgE/P4CAQD2AwwEAf7+APwC/AP7//3+/ADj/gAHCP3/9wT4Av0F/foAAQP8+Pj8+v0E9wUFCAADAQTsAAAE/wH8B/4DAwQDA/8A//z+/v8DAgH8/AID/QL6Af/6Bfv5MPv9BQEEAfj//wL9AgEBAv8KBP8CAQED9QX1/QwG+wT/+gMIAAoC/f4ECQUA9Qz/BAH+BAj//AADAv78Afj+/gYC+/78Avn9BAT+AQPzAf0JBvEBBvz6AvgAAAcB+gIDAgAA/f/4Af38+v0B/gwI/v36Av8DBAH7/P0DANj6AgMD+wQCBAD+/vr4Bfz+BPcD9gIF7gYBFf8FAgMG+fkJ/gcCBfsBAf/w9wT/BAEEAf0GAPf++AT6BAQCAPsIAv76AAEAD/4ACgMC+/n9AgAA/wcAAvkGAQAD+AAEAOEAAAj+BAn9//r7AAoA+QMM/ggC/QUV+AD9AvQKAfwBCQAABf0BBf4E+gX9AQYIAPX///8DAAcAAgD//QADCgT+",
+ "votes": 61,
+ "featured_at": "2026-12-21T00:00:00Z",
+ "comments": 2,
+ "stars": 20,
+ "similar": [
+  [
+   "2612.06392",
+   0.8456
+  ],
+  [
+   "2612.12272",
+   0.8432
+  ],
+  [
+   "2612.22396",
+   0.8349
+  ],
+  [
+   "2612.16076",
+   0.8324
+  ],
+  [
+   "2612.21700",
+   0.8299
+  ],
+  [
+   "2612.20721",
+   0.8221
+  ],
+  [
+   "2612.26190",
+   0.8199
+  ],
+  [
+   "2612.13699",
+   0.8159
+  ]
+ ]
+}

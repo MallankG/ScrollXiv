@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.902
+AI can now draw the layout of
+
+00:00:01.902 --> 00:00:03.480
+small computer chips.
+
+00:00:03.670 --> 00:00:05.182
+The layouts pass all the usual
+
+00:00:05.182 --> 00:00:05.970
+checks.
+
+00:00:05.970 --> 00:00:07.220
+So, job done?
+
+00:00:08.035 --> 00:00:09.573
+This test adds what the usual
+
+00:00:09.573 --> 00:00:10.723
+checks leave out:
+
+00:00:10.723 --> 00:00:12.020
+physical stress.
+
+00:00:12.220 --> 00:00:13.745
+Do the wires wear out?
+
+00:00:13.745 --> 00:00:14.995
+Is there a backup if one
+
+00:00:14.995 --> 00:00:16.420
+connection fails?
+
+00:00:16.635 --> 00:00:18.335
+Then each layout is compared with
+
+00:00:18.335 --> 00:00:20.500
+one drawn by a human expert.
+
+00:00:21.280 --> 00:00:22.830
+Top models passed most of the
+
+00:00:22.830 --> 00:00:24.070
+basic checks.
+
+00:00:24.240 --> 00:00:26.160
+But almost ninety five percent of
+
+00:00:26.160 --> 00:00:28.048
+those layouts were worse than the
+
+00:00:28.048 --> 00:00:30.035
+human one on at least one stress
+
+00:00:30.035 --> 00:00:30.830
+test.
+
+00:00:31.610 --> 00:00:32.872
+The most common mistake was
+
+00:00:32.872 --> 00:00:33.680
+simple.
+
+00:00:33.890 --> 00:00:35.915
+They left out backup connections,
+
+00:00:35.915 --> 00:00:37.910
+which experts add out of habit.
+
+00:00:38.715 --> 00:00:40.790
+So experts carry rules that nobody
+
+00:00:40.790 --> 00:00:42.010
+wrote on the test.
+
+00:00:42.200 --> 00:00:44.200
+When agents were told those rules,
+
+00:00:44.200 --> 00:00:45.350
+they did much better,
+
+00:00:45.350 --> 00:00:46.750
+though gaps remained.

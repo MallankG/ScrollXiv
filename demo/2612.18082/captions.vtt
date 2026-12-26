@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:02.055
+One agent can do a task.
+
+00:00:02.055 --> 00:00:03.820
+What about a whole crowd of them?
+
+00:00:04.075 --> 00:00:05.900
+Nobody knows the rules yet,
+
+00:00:05.900 --> 00:00:07.425
+and this toolkit is made to find
+
+00:00:07.425 --> 00:00:08.125
+out.
+
+00:00:08.875 --> 00:00:10.700
+CAMEL is an open framework,
+
+00:00:10.700 --> 00:00:12.400
+built on four ideas.
+
+00:00:12.605 --> 00:00:14.018
+Agents can improve,
+
+00:00:14.018 --> 00:00:15.180
+teams can grow,
+
+00:00:15.180 --> 00:00:16.770
+and they remember what happened.
+
+00:00:16.960 --> 00:00:18.860
+The last one is unusual:
+
+00:00:18.860 --> 00:00:20.598
+the code itself is written to be a
+
+00:00:20.598 --> 00:00:22.650
+clear instruction for AI.
+
+00:00:23.455 --> 00:00:25.005
+You put it together from parts,
+
+00:00:25.005 --> 00:00:26.490
+like building blocks.
+
+00:00:26.680 --> 00:00:27.592
+Pick a model,
+
+00:00:27.592 --> 00:00:28.855
+add tools and memory,
+
+00:00:28.855 --> 00:00:30.000
+and make a team.
+
+00:00:30.190 --> 00:00:31.690
+People can use the parts,
+
+00:00:31.690 --> 00:00:33.490
+and so can coding agents.
+
+00:00:34.240 --> 00:00:35.702
+It was tried on more than thirty
+
+00:00:35.702 --> 00:00:37.200
+tests and uses.
+
+00:00:37.390 --> 00:00:38.703
+And it is popular:
+
+00:00:38.703 --> 00:00:40.415
+over eighteen thousand people
+
+00:00:40.415 --> 00:00:41.880
+starred it on GitHub.
+
+00:00:42.705 --> 00:00:44.580
+So this paper gives you the tools,
+
+00:00:44.580 --> 00:00:46.060
+not the final answer.
+
+00:00:46.230 --> 00:00:48.155
+The idea that agent teams follow
+
+00:00:48.155 --> 00:00:50.118
+growth rules is still a guess to
+
+00:00:50.118 --> 00:00:51.100
+be tested.

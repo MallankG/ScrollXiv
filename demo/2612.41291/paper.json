@@ -1,0 +1,158 @@
+{
+ "id": "2612.41291",
+ "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+ "authors": [
+  "Yuanhang Xiao",
+  "Weijia Zhang",
+  "Qiyi Wang",
+  "Dongming Zhang",
+  "Zetao Lian",
+  "Ruiqi Chen",
+  "Yuhang Tian",
+  "Haozhe Wang",
+  "Haotian Ren",
+  "Honglin Lin",
+  "Huanxuan Liao",
+  "Zichen Xu",
+  "Xiatao Sun",
+  "Shuo Lu",
+  "Yunyi Yang",
+  "Juanxi Tian",
+  "Runkun Chen",
+  "Liyang Li",
+  "Jianyong Xia",
+  "Guangyue Peng",
+  "Cheng Yang",
+  "Fanjunduo Wei",
+  "Shijie Guo",
+  "Ellis Xu",
+  "Qiuhe Hong",
+  "Yanjie Liang",
+  "Chenxin Li",
+  "Ming Xu",
+  "Shubo Li",
+  "Zequn Xie",
+  "Haoyang Zhang",
+  "Guanyu Jiang",
+  "Qiliang Liang",
+  "Shuwen Xu",
+  "Haodong Li",
+  "Zhenheng Tang",
+  "Yanjun Zhao",
+  "Hao Wang",
+  "Xianpan Zhou",
+  "Dubing Chen",
+  "Zihan Wang",
+  "Weijie Wang",
+  "Pyuyi Chufeng Huang",
+  "Yifan Zhou",
+  "Hongbo Wang",
+  "Tianfu Wang",
+  "Hongshan Lin",
+  "Junwei He",
+  "Jianye Pang",
+  "Junyi Zhu",
+  "Yunhao Zhuang",
+  "Zenghao Guan",
+  "Wei Feng",
+  "Chunji Lv",
+  "Songhan Zuo",
+  "Xinyi Huang",
+  "Yuchen Li",
+  "Xiuyuan Zhu",
+  "Zihao Ji",
+  "Muzhen Cai",
+  "Siyuan Liang",
+  "Yuan Liu",
+  "Hao Wang",
+  "Haoning Xu",
+  "Xuanyi Liu",
+  "Junlong Li",
+  "Wenkui Yang",
+  "Yuzhe Zhang",
+  "Liyang Gao",
+  "Quan He",
+  "Siyuan Qiu",
+  "Juntao Li",
+  "Yupu Wang",
+  "Meng Liu",
+  "Ziyi Guo",
+  "Dehan Li",
+  "Jun Feng",
+  "Xiao Cui",
+  "Chenyue Wang",
+  "Junhao Shi",
+  "Bizhe Bai",
+  "Dongyang Chen",
+  "Jialin Zhang",
+  "Yuzheng Xu",
+  "Yifan Jiang",
+  "Jiehang Zhong",
+  "Diandian Zhang",
+  "Donghao Zhou",
+  "Yanzhe Liang",
+  "Chen Huang",
+  "Yucong Sun",
+  "Haojie Hu",
+  "Youxin Jiang"
+ ],
+ "abstract": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We evaluated 1,525 builds with both earlier and final-turn tests. Of the 53 that passed every final-turn test, 25 failed at least one earlier test. In a separate study of 19 rule changes, 72 of 76 runs met the new rule when it took effect. All 72 met it at every subsequent check through delivery.",
+ "published_at": "2026-12-24T00:00:00Z",
+ "summary": "We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests.",
+ "topics": [
+  "agents",
+  "3d"
+ ],
+ "code_url": "https://github.com/suyoumo/3DGameAgentBench",
+ "embedding": "+P8CAQAB/QD/AQP8AwMEAfsDA/3//wf++Qf39/3lAwEB//z/+v4B/AALBP4B/gP+/f8E9wL/BgMBDQEAAwL1BQsK+/n+Cv0FAwUEBQL5Bfv4+v3+/vwDBQH//wYF//oC/wH+NQL4+gAF+wX5AQb8BAj/AQUAAQL+AQwC/Af9/w0DBQEF+gUD/gIH/wL/Bgb/8wYFBv0ABQQC+fz/Cf/zAP3+/gf8+f8DAvn9Aff7/Pz2AAUEAwD+Afn3/QAB//0A+goEAAL8+f0FAwEB/gMF+QoD9f0AA/77AQH+BPoEBdv//foC/QD6AgIHAAD/BvoAAPoFA/sB8QQAFwEBAgIC+/QKAgL6+vr9AAD1/f/7AfoF//4AAvf8+AEABQUB/f4I/wD4CQH+Bv4ABgH+AAL9Av8D/QP9AAALBQEK+Pr+/94AAwUA/wP7/fwEBwH/Av4JAAj8BAAc/AUEBfcCAPr+EP4ABPwAAAL//wUBAgv+/vkB9vz/+gAEAwH//f78CwT8",
+ "votes": 96,
+ "featured_at": "2026-12-25T00:00:00Z",
+ "comments": 1,
+ "stars": 16,
+ "similar": [
+  [
+   "2612.33947",
+   0.852
+  ],
+  [
+   "2612.39766",
+   0.8405
+  ],
+  [
+   "2612.21234",
+   0.8292
+  ],
+  [
+   "2612.13254",
+   0.8278
+  ],
+  [
+   "2612.22634",
+   0.8273
+  ],
+  [
+   "2511.12884",
+   0.8267
+  ],
+  [
+   "2612.32326",
+   0.8258
+  ],
+  [
+   "2612.17181",
+   0.8183
+  ],
+  [
+   "2612.12838",
+   0.817
+  ],
+  [
+   "2612.26709",
+   0.8167
+  ],
+  [
+   "2612.10395",
+   0.8136
+  ]
+ ]
+}

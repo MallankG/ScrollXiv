@@ -1,0 +1,178 @@
+{
+ "id": "2612.25628",
+ "title": "FEAL: The First Exam for Agentic Laboratories",
+ "authors": [
+  "Renxiong Wang",
+  "Jingxuan Fan",
+  "Xueying Ding",
+  "Harish Adsule",
+  "Summer Eunhyung Ann",
+  "Yiran Cheng",
+  "Emma Covey",
+  "Xiangfeng \"William\" Deng",
+  "Yusong \"Sebastian\" Deng",
+  "Kelsey Fu",
+  "Ya Gao",
+  "Austin Granmoe",
+  "Yuxin Guo",
+  "Tianyu Jia",
+  "Jessica Karaguesian",
+  "Jeehyun Kim",
+  "Binxu Li",
+  "Jianhui Li",
+  "Pei Li",
+  "Shun Li",
+  "Xinhui Li",
+  "Jikai Liu",
+  "Sheng Liu",
+  "Shufeng Liu",
+  "Yilin Lu",
+  "Zheqi Lyv",
+  "Shihan Ma",
+  "Georgie Nahass",
+  "Jun Ni",
+  "Yang Ouyang",
+  "Tong Shen",
+  "Deying Song",
+  "Xiaoyu Song",
+  "Fang Sun",
+  "Mo Sun",
+  "Jing Tang",
+  "Andy Poyi Tsai",
+  "Yuxuan Wang",
+  "Nathan Webb",
+  "Yuanyuan Wei",
+  "Yuyang Zhang",
+  "Zixuan Zhang",
+  "Yilin Zhao",
+  "Wenhan Zheng",
+  "Zeru Zhu",
+  "Xingang Guo",
+  "Weijun Luo",
+  "Jimmy Feng",
+  "Feyza Akyurek",
+  "Minglai Yang",
+  "Kaiwen Zhou",
+  "Chen Yang",
+  "Jianhong Tu",
+  "David Lee",
+  "Nathan S. Babcock",
+  "Vincent Clark",
+  "Ning Ding",
+  "Alexander Droster",
+  "Ben M. J. Lancaster",
+  "Jun Park",
+  "Grace Perry",
+  "Atul Pradhan",
+  "Jongmin Sung",
+  "Abril Herrlein",
+  "Oscar Kavanagh",
+  "Lisiman Hua",
+  "Charles Blanluet",
+  "Milo Chamberlin",
+  "Hyeongrak Choi",
+  "Le Cong",
+  "Dario Farina",
+  "Peng Gao",
+  "Quanquan Gu",
+  "Zihuai He",
+  "Liangbing Hu",
+  "Na Li",
+  "Xi Ling",
+  "Ji Liu",
+  "Mengxia Liu",
+  "Shilong Liu",
+  "Chuck Ng",
+  "Chenxi Qiu",
+  "Homa Rashidisabet",
+  "Dan Roth",
+  "Yinming Shao",
+  "Cong Su",
+  "Shuo Sun",
+  "Yizhou Sun",
+  "Chunsheng Wang",
+  "Fei Wang",
+  "Haozhe \"Harry\" Wang",
+  "Mengdi Wang",
+  "Wei Wang",
+  "Ying Wang",
+  "Di Wu",
+  "Shize Yang",
+  "Chengxi Zang",
+  "Xiuquan Zhou",
+  "Christy Li",
+  "Chenguang Wang",
+  "Darvin Yi",
+  "Tong Zhao",
+  "Yuan \"Emily\" Xue"
+ ],
+ "abstract": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.",
+ "published_at": "2026-12-15T00:00:00Z",
+ "summary": "To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents.",
+ "topics": [
+  "agents",
+  "science"
+ ],
+ "embedding": "+QQA/P4ABAcE/wX3Agf8/fUCBf4C/AP8/Ar/9/nkAv4D/wME/Pj8AQj+AAID/Qb9/PoG+/8F/gQJCQIA/gTzBQsE+vcHAwQCBQMGBwH7CPv7+gEB+v0BBQYC/wP8AAH7/AL/Nv/7AQX++fz4/gMDBgX+AAIG/wP5/wQFAQf7AQ36AAX9+v0AAgD9+wP8BwT19QoFAfr4AQX+/QMAAwT5AvoB/Q8A/f8DA/0C/vv+9f79AgIBBPsCBP3/+/r9/gAJAAb9/gP98/0HAgAGAP8JAwv/+//3Afb+AwMDAwIHAtj2Av8H/AT9BQAGBvr+AAIAAvkEBP8B+AABEv0BA/sC/v4BAAUGAP3//QH7+vv9APkAA/4CAff8+gD8AAQB//4I/gD9Cvz+EgD9Bf0A+/4HAQH8/QMIA/0IAAEG+f4DAtwDCAb6+P/9Bf8BAQMHAwAI9wH/AgMZ+f0EBPQB/AD7Af0CBP7+AP0F/gX/BgL8/P0B/fsB/QIDBQX+/QIBDQb/",
+ "votes": 53,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.35038",
+   0.8838
+  ],
+  [
+   "2612.37602",
+   0.8762
+  ],
+  [
+   "2612.18501",
+   0.8289
+  ],
+  [
+   "2612.13082",
+   0.8259
+  ],
+  [
+   "2612.34082",
+   0.8247
+  ],
+  [
+   "2612.10395",
+   0.8228
+  ],
+  [
+   "2612.01540",
+   0.8194
+  ],
+  [
+   "2612.12838",
+   0.8185
+  ],
+  [
+   "2612.22634",
+   0.8163
+  ],
+  [
+   "2605.03042",
+   0.8154
+  ],
+  [
+   "2612.35524",
+   0.8092
+  ],
+  [
+   "2612.00957",
+   0.8087
+  ],
+  [
+   "2612.39625",
+   0.8031
+  ],
+  [
+   "2612.25928",
+   0.8013
+  ]
+ ]
+}

@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.790
+In many AI made worlds,
+
+00:00:01.790 --> 00:00:03.302
+you turn around and the room has
+
+00:00:03.302 --> 00:00:04.210
+changed.
+
+00:00:04.400 --> 00:00:05.600
+The sofa moved,
+
+00:00:05.600 --> 00:00:07.280
+or the wall is a new colour.
+
+00:00:08.075 --> 00:00:10.175
+One fix is to start with a rough
+
+00:00:10.175 --> 00:00:12.110
+model made of simple blocks.
+
+00:00:12.325 --> 00:00:14.475
+A video model then paints over it
+
+00:00:14.475 --> 00:00:15.750
+to make it look real.
+
+00:00:15.930 --> 00:00:17.818
+And a memory finds earlier views
+
+00:00:17.818 --> 00:00:19.030
+of the same spot,
+
+00:00:19.030 --> 00:00:20.190
+to copy from.
+
+00:00:20.980 --> 00:00:21.805
+To teach this,
+
+00:00:21.805 --> 00:00:23.642
+you need lots of examples.
+
+00:00:23.642 --> 00:00:25.870
+So they built a large open set.
+
+00:00:26.050 --> 00:00:27.613
+It has four hundred sixty one
+
+00:00:27.613 --> 00:00:29.600
+scenes, with sketches from rough
+
+00:00:29.600 --> 00:00:30.500
+to fine.
+
+00:00:30.680 --> 00:00:32.267
+And many walks that come back to
+
+00:00:32.267 --> 00:00:33.400
+where they began.
+
+00:00:34.195 --> 00:00:36.232
+A model trained on this data makes
+
+00:00:36.232 --> 00:00:37.610
+good looking video.
+
+00:00:37.780 --> 00:00:39.717
+And when you return to a place,
+
+00:00:39.717 --> 00:00:41.317
+it stays more alike than in the
+
+00:00:41.317 --> 00:00:43.600
+best closed models they tested.
+
+00:00:44.415 --> 00:00:45.828
+So a world feels real when it
+
+00:00:45.828 --> 00:00:46.860
+remembers.
+
+00:00:47.060 --> 00:00:48.410
+The training scenes are made by
+
+00:00:48.410 --> 00:00:50.350
+computer, not filmed.

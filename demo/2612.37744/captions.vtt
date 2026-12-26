@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:02.202
+A big server has plenty of memory.
+
+00:00:02.202 --> 00:00:03.850
+Your laptop does not.
+
+00:00:04.075 --> 00:00:05.650
+So companies often store a
+
+00:00:05.650 --> 00:00:07.510
+different model for each size.
+
+00:00:08.305 --> 00:00:09.705
+This method builds them like
+
+00:00:09.705 --> 00:00:10.970
+nesting dolls.
+
+00:00:11.240 --> 00:00:12.615
+Some models are made of many
+
+00:00:12.615 --> 00:00:14.765
+experts, and only a few work on
+
+00:00:14.765 --> 00:00:15.710
+each word.
+
+00:00:15.940 --> 00:00:17.740
+Line the experts up by how useful
+
+00:00:17.740 --> 00:00:18.603
+they are.
+
+00:00:18.603 --> 00:00:20.315
+A smaller model just drops the
+
+00:00:20.315 --> 00:00:21.380
+last ones.
+
+00:00:22.185 --> 00:00:23.885
+Then the big and small models
+
+00:00:23.885 --> 00:00:24.950
+train together.
+
+00:00:25.130 --> 00:00:26.830
+If the small one already has the
+
+00:00:26.830 --> 00:00:27.980
+right answer,
+
+00:00:27.980 --> 00:00:29.505
+the big one may not change the
+
+00:00:29.505 --> 00:00:30.730
+parts they share.
+
+00:00:31.485 --> 00:00:32.922
+At half its size,
+
+00:00:32.922 --> 00:00:34.660
+one model kept ninety seven
+
+00:00:34.660 --> 00:00:36.240
+percent of its accuracy.
+
+00:00:36.420 --> 00:00:38.070
+And it needed about forty six
+
+00:00:38.070 --> 00:00:39.470
+percent less memory.
+
+00:00:40.275 --> 00:00:41.900
+So you do not need a new model for
+
+00:00:41.900 --> 00:00:43.037
+each device.
+
+00:00:43.037 --> 00:00:44.650
+You need one that folds.
+
+00:00:44.870 --> 00:00:46.320
+This works for models built from
+
+00:00:46.320 --> 00:00:47.557
+many experts,
+
+00:00:47.557 --> 00:00:49.100
+not for every kind.

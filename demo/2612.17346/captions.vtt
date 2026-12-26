@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:01.160
+Ask for a poster,
+
+00:00:01.160 --> 00:00:02.710
+and the picture is lovely.
+
+00:00:02.710 --> 00:00:04.340
+But the letters are wrong.
+
+00:00:04.545 --> 00:00:06.083
+Image models still struggle with
+
+00:00:06.083 --> 00:00:07.270
+text, counts,
+
+00:00:07.270 --> 00:00:08.230
+and layout.
+
+00:00:09.025 --> 00:00:10.563
+Code can place every letter
+
+00:00:10.563 --> 00:00:12.410
+exactly where it belongs.
+
+00:00:12.585 --> 00:00:14.210
+But code alone looks flat,
+
+00:00:14.210 --> 00:00:15.870
+like stickers on a photo.
+
+00:00:16.685 --> 00:00:17.960
+So this method stops in the
+
+00:00:17.960 --> 00:00:18.660
+middle.
+
+00:00:18.830 --> 00:00:20.080
+An agent looks at the rough
+
+00:00:20.080 --> 00:00:22.155
+picture and uses code to fix the
+
+00:00:22.155 --> 00:00:23.460
+exact parts.
+
+00:00:23.685 --> 00:00:25.485
+Then the image model finishes only
+
+00:00:25.485 --> 00:00:26.560
+those areas,
+
+00:00:26.560 --> 00:00:27.760
+so they blend in.
+
+00:00:28.520 --> 00:00:30.532
+It was the best open method on six
+
+00:00:30.532 --> 00:00:31.945
+of seven tests,
+
+00:00:31.945 --> 00:00:33.740
+with no extra training.
+
+00:00:33.930 --> 00:00:35.680
+You can also edit the same picture
+
+00:00:35.680 --> 00:00:36.855
+again and again,
+
+00:00:36.855 --> 00:00:38.670
+without it slowly changing.
+
+00:00:39.485 --> 00:00:41.135
+So some jobs need an artist,
+
+00:00:41.135 --> 00:00:42.585
+and some need a ruler.
+
+00:00:42.585 --> 00:00:43.550
+Use both.
+
+00:00:43.740 --> 00:00:45.115
+The price is time,
+
+00:00:45.115 --> 00:00:46.565
+because the agent has to look
+
+00:00:46.565 --> 00:00:47.800
+several times.

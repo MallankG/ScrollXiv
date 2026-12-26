@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:01.768
+Many robots move like this:
+
+00:00:01.768 --> 00:00:03.230
+move, stop, think.
+
+00:00:03.230 --> 00:00:04.680
+Move, stop, think.
+
+00:00:04.880 --> 00:00:06.518
+You do not walk like that.
+
+00:00:06.518 --> 00:00:07.705
+You plan the next step while
+
+00:00:07.705 --> 00:00:08.930
+taking this one.
+
+00:00:09.755 --> 00:00:11.505
+So here, the model guesses the
+
+00:00:11.505 --> 00:00:13.355
+next move while the arm is still
+
+00:00:13.355 --> 00:00:14.120
+moving.
+
+00:00:14.310 --> 00:00:15.485
+When the move ends,
+
+00:00:15.485 --> 00:00:16.860
+the next one is ready.
+
+00:00:17.095 --> 00:00:18.595
+Then it takes a fresh look,
+
+00:00:18.595 --> 00:00:19.920
+and corrects the guess if it was
+
+00:00:19.920 --> 00:00:20.640
+off.
+
+00:00:21.400 --> 00:00:23.470
+The old way waits between moves.
+
+00:00:23.660 --> 00:00:25.148
+The new way moves straight on to
+
+00:00:25.148 --> 00:00:26.060
+the next.
+
+00:00:26.240 --> 00:00:28.128
+And if they point the same way,
+
+00:00:28.128 --> 00:00:29.740
+it blends them into one smooth
+
+00:00:29.740 --> 00:00:30.560
+motion.
+
+00:00:31.355 --> 00:00:32.805
+In simulated tests,
+
+00:00:32.805 --> 00:00:35.000
+the robot was faster and smoother.
+
+00:00:35.180 --> 00:00:37.030
+And it succeeded about as often as
+
+00:00:37.030 --> 00:00:38.092
+before.
+
+00:00:38.092 --> 00:00:39.880
+The model itself did not need new
+
+00:00:39.880 --> 00:00:40.700
+training.
+
+00:00:41.525 --> 00:00:42.850
+So the trick is not to think
+
+00:00:42.850 --> 00:00:43.750
+faster.
+
+00:00:43.750 --> 00:00:45.650
+It is to think at the right time.
+
+00:00:45.840 --> 00:00:47.690
+If the scene changes suddenly,
+
+00:00:47.690 --> 00:00:49.252
+the guess is wrong and must be
+
+00:00:49.252 --> 00:00:50.060
+fixed.

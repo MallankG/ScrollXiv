@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.020 --> 00:00:02.008
+Picture a busy street in Seoul.
+
+00:00:02.008 --> 00:00:03.690
+An ambulance is coming.
+
+00:00:03.915 --> 00:00:05.677
+How would the drivers make way?
+
+00:00:05.677 --> 00:00:07.480
+This model lets you ask.
+
+00:00:08.265 --> 00:00:09.815
+Other city models learn from
+
+00:00:09.815 --> 00:00:11.115
+street photos.
+
+00:00:11.115 --> 00:00:12.750
+They know how a city looks.
+
+00:00:12.920 --> 00:00:14.465
+But a photo does not show how
+
+00:00:14.465 --> 00:00:15.727
+traffic moves,
+
+00:00:15.727 --> 00:00:17.278
+or how drivers react to each
+
+00:00:17.278 --> 00:00:17.978
+other.
+
+00:00:18.715 --> 00:00:20.890
+You ask a question in plain words,
+
+00:00:20.890 --> 00:00:23.310
+and an AI turns it into a program.
+
+00:00:23.510 --> 00:00:25.760
+A simulation of the city runs it,
+
+00:00:25.760 --> 00:00:27.572
+and each driver reacts only to
+
+00:00:27.572 --> 00:00:28.690
+what they can see.
+
+00:00:28.905 --> 00:00:30.392
+Then a video model draws the
+
+00:00:30.392 --> 00:00:32.610
+scene, from any car you like.
+
+00:00:33.390 --> 00:00:34.628
+There is a catch.
+
+00:00:34.628 --> 00:00:36.378
+A car could be red in one view and
+
+00:00:36.378 --> 00:00:37.540
+blue in another.
+
+00:00:37.775 --> 00:00:39.863
+So a shared memory keeps every car
+
+00:00:39.863 --> 00:00:41.575
+and street looking the same in all
+
+00:00:41.575 --> 00:00:42.420
+views.
+
+00:00:43.225 --> 00:00:45.250
+So the trick is to simulate first,
+
+00:00:45.250 --> 00:00:46.500
+and draw second.
+
+00:00:46.700 --> 00:00:48.600
+For now, it covers one city:
+
+00:00:48.600 --> 00:00:49.380
+Seoul.

@@ -1,0 +1,119 @@
+{
+ "id": "2612.17072",
+ "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+ "authors": [
+  "Peiyan Li",
+  "Tianyi Xia",
+  "Yunfan Lou",
+  "Yutao Wang",
+  "Xiyu Zhu",
+  "Tianle Jin",
+  "Chengdong Xu",
+  "Zihan Wang",
+  "Zeding Li",
+  "Junjian Chi",
+  "Qisen Ma",
+  "Wenke Xia",
+  "Zhi Wang",
+  "Wen Ye",
+  "Yixiang Chen",
+  "Jiabing Yang",
+  "Yuan Xu",
+  "Yuze Zhu",
+  "Yide Guan",
+  "Wenxuan Song",
+  "Qiwei Li",
+  "Jun Guo",
+  "Pinxin Liu",
+  "Yingdong Hu",
+  "Dong An",
+  "Keji He",
+  "Chenyang Si",
+  "Shiyu Huang",
+  "Zhibo Pang",
+  "Sizhe An",
+  "Shanghang Zhang",
+  "Hanwu Liu",
+  "Yan Huang",
+  "Liang Wang",
+  "Tao Kong",
+  "Baoqiu Cui",
+  "Tieniu Tan"
+ ],
+ "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+ "published_at": "2026-12-11T00:00:00Z",
+ "summary": "We investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. A low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success.",
+ "topics": [
+  "robotics"
+ ],
+ "embedding": "/foE/AEDAAX/BAT5BQgC//QH//YB+QT9+wf7+fzlAQABAQEH+/7/AQQDAvwA/AP9+/799f4CBAAEBwMAAgn1BgkH9/0D//8ABwIGBf/9Bfv//wH/+gQEAAQB+gUBAP4BBQP4OAH+AAAD/QL//Qn+//8CAgQAAgX7BQQB/v73/wz/+wX++QQBAQT/+QcDCQj99AcEA/sA/ggF/wH+BP33A/3+/AT/+P36Av8B/v4B//zz/QMFBfoB//sC/v3/AgIF/gYDBQD99/z9A/8A+/3//QYI9vwBAPv/AQgA/f0FAtr/Af4A+gP6Bv4K/PsD/gIBBv8EAAAE9AT/FvcFAfoDAPYCAQsBCQH7/gL1/Pv5AP4B/AAA+fP7/wP9BwMA/fwJ/Qf4AwMACQYDBfwAAgD/Bf4BBAYBA/oDBvv/9/8CAN0CBAf+/wX3/f/+BAQIBgMKAwb9/QoX+QL9+/cM/wECAwD8B/3+Af8DAQ0BAgX8+vYCA/gA+wUAAfz4+Qb9BwD7",
+ "votes": 78,
+ "featured_at": "2026-12-14T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.38306",
+   0.8914
+  ],
+  [
+   "2612.37516",
+   0.8912
+  ],
+  [
+   "2612.00957",
+   0.8886
+  ],
+  [
+   "2612.11007",
+   0.8881
+  ],
+  [
+   "2612.05284",
+   0.8874
+  ],
+  [
+   "2612.35146",
+   0.8861
+  ],
+  [
+   "2612.05701",
+   0.8812
+  ],
+  [
+   "2612.31345",
+   0.8758
+  ],
+  [
+   "2612.34071",
+   0.8716
+  ],
+  [
+   "2612.18627",
+   0.8697
+  ],
+  [
+   "2612.00978",
+   0.8668
+  ],
+  [
+   "2612.02290",
+   0.8658
+  ],
+  [
+   "2612.28879",
+   0.8656
+  ],
+  [
+   "2612.23105",
+   0.8639
+  ],
+  [
+   "2612.13193",
+   0.8635
+  ],
+  [
+   "2612.27404",
+   0.8609
+  ]
+ ]
+}

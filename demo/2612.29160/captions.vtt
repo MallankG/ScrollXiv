@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.010 --> 00:00:02.285
+The biggest AI models live in data
+
+00:00:02.285 --> 00:00:03.180
+centres.
+
+00:00:03.415 --> 00:00:05.190
+So your private questions have to
+
+00:00:05.190 --> 00:00:06.490
+travel there too.
+
+00:00:07.285 --> 00:00:09.322
+A model like that does not fit in
+
+00:00:09.322 --> 00:00:11.120
+a laptop’s fast memory.
+
+00:00:11.355 --> 00:00:13.742
+So ESPA spreads it over every kind
+
+00:00:13.742 --> 00:00:15.770
+of storage the machine has.
+
+00:00:15.980 --> 00:00:18.005
+The parts needed now stay close,
+
+00:00:18.005 --> 00:00:19.430
+and it guesses which parts come
+
+00:00:19.430 --> 00:00:20.200
+next.
+
+00:00:20.960 --> 00:00:22.872
+That way, a model with one point
+
+00:00:22.872 --> 00:00:24.947
+six trillion learned numbers ran
+
+00:00:24.947 --> 00:00:26.070
+on a laptop.
+
+00:00:26.270 --> 00:00:28.233
+The laptop had a graphics card
+
+00:00:28.233 --> 00:00:29.595
+with twenty four gigabytes of
+
+00:00:29.595 --> 00:00:30.400
+memory.
+
+00:00:31.160 --> 00:00:33.248
+It also avoids repeating work it
+
+00:00:33.248 --> 00:00:34.430
+has already done.
+
+00:00:34.660 --> 00:00:36.880
+Many searches are joined into one.
+
+00:00:37.060 --> 00:00:38.685
+And it has to ask you before it
+
+00:00:38.685 --> 00:00:40.180
+touches private data.
+
+00:00:41.015 --> 00:00:42.927
+So your own computer can do more
+
+00:00:42.927 --> 00:00:43.860
+than you think.
+
+00:00:44.050 --> 00:00:45.725
+What holds it back is moving data
+
+00:00:45.725 --> 00:00:47.960
+around, not doing the maths.

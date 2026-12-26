@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:01.822
+Following instructions is one
+
+00:00:01.822 --> 00:00:02.623
+thing.
+
+00:00:02.623 --> 00:00:04.110
+Making a good method better is
+
+00:00:04.110 --> 00:00:04.870
+another.
+
+00:00:05.105 --> 00:00:06.730
+That is what researchers do,
+
+00:00:06.730 --> 00:00:08.220
+so can AI do it?
+
+00:00:09.025 --> 00:00:10.750
+This exam has eighty research
+
+00:00:10.750 --> 00:00:13.025
+tasks, written with more than one
+
+00:00:13.025 --> 00:00:14.760
+hundred thirty experts.
+
+00:00:14.960 --> 00:00:16.923
+The agent gets a working method
+
+00:00:16.923 --> 00:00:18.235
+and twelve hours to make it
+
+00:00:18.235 --> 00:00:19.020
+better.
+
+00:00:19.245 --> 00:00:20.982
+Then it is tested on data the
+
+00:00:20.982 --> 00:00:22.370
+agent never saw.
+
+00:00:23.140 --> 00:00:24.915
+The best system scored about forty
+
+00:00:24.915 --> 00:00:26.800
+nine out of one hundred.
+
+00:00:26.980 --> 00:00:28.080
+For comparison,
+
+00:00:28.080 --> 00:00:29.492
+the reference solution scores
+
+00:00:29.492 --> 00:00:30.350
+sixty.
+
+00:00:31.140 --> 00:00:32.890
+All of the systems did worse on
+
+00:00:32.890 --> 00:00:34.815
+hidden data than on the data they
+
+00:00:34.815 --> 00:00:35.690
+could see.
+
+00:00:35.925 --> 00:00:37.900
+So a rising score can fool you,
+
+00:00:37.900 --> 00:00:39.770
+and it can fool the agent too.
+
+00:00:40.585 --> 00:00:42.485
+So always check an improvement on
+
+00:00:42.485 --> 00:00:44.130
+data nobody has seen.
+
+00:00:44.370 --> 00:00:46.070
+Real research takes longer than
+
+00:00:46.070 --> 00:00:47.308
+twelve hours,
+
+00:00:47.308 --> 00:00:48.595
+so this is only part of the
+
+00:00:48.595 --> 00:00:49.420
+picture.

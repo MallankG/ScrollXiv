@@ -1,0 +1,68 @@
+{
+ "id": "2612.33656",
+ "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+ "authors": [
+  "Maria Ivanova",
+  "Vitaly Kadulin",
+  "Dmitrii Babaev"
+ ],
+ "abstract": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
+ "published_at": "2026-12-20T00:00:00Z",
+ "summary": "We adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard.",
+ "topics": [
+  "evaluation",
+  "language-models"
+ ],
+ "code_url": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+ "embedding": "9AD4AAYA+QAE//z+BQUEBv8IAfwE/AL9/Qb+/fzg/v8PBQEC/QEAAgED/v/++QH99QL9+v0IAAUDCvn+/wL0AwgF+/4AAwMFAAcACAYBA/v//AH8Af3+AQj9AvwBAfgHAwT/Nfr/+/oE+QYCBPv4/gf7BgMJAf4E+QEA+QH//Q4B+wEH+gf+AfwC/f8BAwQB7gz4APn6AgYA+wQDBP/5/QIB+wz7+gH8Av4DAQQD+/76/gQEAff9CwP9//r9A/r/AAQB/QYA//8BDAD+/v8BAAEI9v0CAQX4BQb9BPkBAt38A/8A9f7+AQUD//UA/v8DA/z/AgIF8wL7Ef4I/QL+APgKAAYBAwD7/f/2+/v9+PcI/AAJAfX+/P79AAf++vgC/QEBAvv6Cvz9AgQAAPz8BwgI+QYCBAAGBwAA+foGBeH+BAT5AgfzAP8FCgb7AP0J+wYDAAUW/AUBAv8GAAP/DP78CgQAAgQG///9AQUH+vz8/f8B/gcC/QH4/gP+Bgb6",
+ "votes": 115,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 5,
+ "stars": 4,
+ "similar": [
+  [
+   "2612.13254",
+   0.8468
+  ],
+  [
+   "2612.21234",
+   0.8353
+  ],
+  [
+   "2612.29253",
+   0.8299
+  ],
+  [
+   "2612.12838",
+   0.8284
+  ],
+  [
+   "2612.25624",
+   0.8233
+  ],
+  [
+   "2612.09708",
+   0.8158
+  ],
+  [
+   "2612.09384",
+   0.8144
+  ],
+  [
+   "2612.15230",
+   0.8093
+  ],
+  [
+   "2612.10354",
+   0.8069
+  ],
+  [
+   "2612.29491",
+   0.8068
+  ],
+  [
+   "2612.01540",
+   0.8065
+  ]
+ ]
+}

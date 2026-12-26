@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.295
+You see a photo,
+
+00:00:01.295 --> 00:00:02.720
+and you know roughly how far away
+
+00:00:02.720 --> 00:00:03.860
+each thing is.
+
+00:00:04.090 --> 00:00:06.240
+Most AI models only see a flat
+
+00:00:06.240 --> 00:00:07.010
+picture.
+
+00:00:07.795 --> 00:00:09.645
+ArcheOne takes a photo and a
+
+00:00:09.645 --> 00:00:10.600
+sentence.
+
+00:00:10.790 --> 00:00:12.090
+It works out which object you
+
+00:00:12.090 --> 00:00:12.790
+mean.
+
+00:00:13.015 --> 00:00:14.440
+Then it gives you a box in three
+
+00:00:14.440 --> 00:00:16.590
+D, with the object’s real place
+
+00:00:16.590 --> 00:00:17.610
+and size.
+
+00:00:18.370 --> 00:00:20.032
+It learned from over eight hundred
+
+00:00:20.032 --> 00:00:21.410
+thousand images.
+
+00:00:21.580 --> 00:00:22.980
+They came with more than four
+
+00:00:22.980 --> 00:00:24.405
+million boxes,
+
+00:00:24.405 --> 00:00:26.055
+and over eight million questions
+
+00:00:26.055 --> 00:00:27.130
+and answers.
+
+00:00:27.910 --> 00:00:29.460
+You can also give it depth,
+
+00:00:29.460 --> 00:00:31.123
+which tells it how far away things
+
+00:00:31.123 --> 00:00:31.823
+are.
+
+00:00:31.910 --> 00:00:32.860
+On new data,
+
+00:00:32.860 --> 00:00:34.560
+that improved its score by about
+
+00:00:34.560 --> 00:00:36.185
+forty two percent.
+
+00:00:36.185 --> 00:00:38.170
+A rival gained about twenty.
+
+00:00:38.985 --> 00:00:41.323
+So AI is moving from naming things
+
+00:00:41.323 --> 00:00:42.760
+to knowing where they are.
+
+00:00:42.950 --> 00:00:44.925
+It does better with depth data,
+
+00:00:44.925 --> 00:00:47.090
+and an ordinary photo has none.

@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.542
+An artist steps back,
+
+00:00:01.542 --> 00:00:03.590
+looks, and fixes what is wrong.
+
+00:00:03.815 --> 00:00:06.065
+Most AI world builders never take
+
+00:00:06.065 --> 00:00:07.230
+that step back.
+
+00:00:08.010 --> 00:00:09.560
+An agent writes a world as a
+
+00:00:09.560 --> 00:00:11.798
+program, and a video model makes
+
+00:00:11.798 --> 00:00:12.820
+it look real.
+
+00:00:13.000 --> 00:00:14.600
+But the video model does not know
+
+00:00:14.600 --> 00:00:16.275
+this world, so it gets things
+
+00:00:16.275 --> 00:00:17.050
+wrong.
+
+00:00:17.830 --> 00:00:19.830
+It starts from a single picture.
+
+00:00:20.010 --> 00:00:21.835
+The agent looks at the video,
+
+00:00:21.835 --> 00:00:24.160
+throws out or repairs bad parts,
+
+00:00:24.160 --> 00:00:26.120
+and trains the model on the rest.
+
+00:00:26.325 --> 00:00:28.638
+Each round uses harder tasks,
+
+00:00:28.638 --> 00:00:29.825
+chosen from what went wrong
+
+00:00:29.825 --> 00:00:30.680
+before.
+
+00:00:31.440 --> 00:00:33.128
+It beat other world models at
+
+00:00:33.128 --> 00:00:34.660
+following controls.
+
+00:00:34.850 --> 00:00:36.875
+Its worlds were also more steady,
+
+00:00:36.875 --> 00:00:38.480
+and looked better overall.
+
+00:00:39.295 --> 00:00:41.032
+So checking your own work helps AI
+
+00:00:41.032 --> 00:00:41.732
+too.
+
+00:00:41.890 --> 00:00:43.765
+The price is that every new world
+
+00:00:43.765 --> 00:00:45.670
+needs its own small training.

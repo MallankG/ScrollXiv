@@ -1,0 +1,82 @@
+{
+ "id": "2612.22573",
+ "title": "360°-JEPA: Latent Prediction Is All You Need",
+ "authors": [
+  "Yao Zhang",
+  "Shijie Lian",
+  "Bin Yu",
+  "Haishan Liu",
+  "Changti Wu",
+  "Hang Phung",
+  "Zheng Hu",
+  "Kai Hu",
+  "Yichao Du",
+  "Zhirui Zhang",
+  "Zhaoyang Zeng",
+  "Yu Wu",
+  "Kai Chen"
+ ],
+ "abstract": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+ "published_at": "2026-12-14T00:00:00Z",
+ "summary": "We introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+ "topics": [
+  "3d",
+  "vision"
+ ],
+ "code_url": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+ "embedding": "//z//wcK/P38AgP3/gYF//0KBP0I+QL++QX++vzfAAEDAv/6+QP7//wF+P77/gMBAP/98QECAAgEBwMCBQT2BAUG+Pj9/v0FAf0D/v0C/vUEAgADBQX/+wAE+f0AAPYDCAkDMgECAf4G+f0B/Qj9/AH9Av8GCAP6+QT//AD4+g8GAwUJAQQBBgj9/gYABQIE+wz6Afz5BQj+/wH8AQL3AP38/Qv99gECAv0A/wf7BwPwAgIC/vb+Bvz7BP/+AAEB9wMGBv8C9/8GBQAD//sABwEH+PkGAQEBBQT8AAD5++AGA/sD/AMCDP4C/QL+AP7/CvYB/Af9+QMGF/4C//wF/vwCAg8A9voA/QX1+P34CQAEBPYC+vcC/Pv+BP/8/PgA//z6AwD7CfsACv8OAwD7BQEEAgoCAvf/BQAC+fkGBd8CAgT//Qj4AP74BAoGAf4M/QT/AAES/P/8//j7A/oAA/79DAQEAAEF/gb9AQIFB/r6/v8GAgD//vn6AQH8AvwA",
+ "votes": 290,
+ "featured_at": "2026-12-16T00:00:00Z",
+ "comments": 2,
+ "stars": 1295,
+ "similar": [
+  [
+   "2612.30758",
+   0.8592
+  ],
+  [
+   "2612.26249",
+   0.8571
+  ],
+  [
+   "2612.38455",
+   0.8564
+  ],
+  [
+   "2612.38632",
+   0.8504
+  ],
+  [
+   "2512.10685",
+   0.8478
+  ],
+  [
+   "2612.07585",
+   0.8356
+  ],
+  [
+   "2612.11717",
+   0.835
+  ],
+  [
+   "2612.36757",
+   0.8341
+  ],
+  [
+   "2612.05662",
+   0.8323
+  ],
+  [
+   "2612.01299",
+   0.8312
+  ],
+  [
+   "2612.10935",
+   0.8305
+  ],
+  [
+   "2612.29130",
+   0.8303
+  ]
+ ]
+}

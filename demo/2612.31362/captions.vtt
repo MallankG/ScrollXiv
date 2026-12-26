@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.845
+You can close your eyes and still
+
+00:00:01.845 --> 00:00:03.130
+walk to your kitchen.
+
+00:00:03.345 --> 00:00:04.670
+You carry a map of space in your
+
+00:00:04.670 --> 00:00:05.270
+head.
+
+00:00:05.270 --> 00:00:06.840
+Does AI have one?
+
+00:00:07.670 --> 00:00:09.620
+Most AI today is trained on fixed
+
+00:00:09.620 --> 00:00:10.495
+data.
+
+00:00:10.495 --> 00:00:12.095
+It takes an input and gives an
+
+00:00:12.095 --> 00:00:12.990
+output.
+
+00:00:13.245 --> 00:00:14.720
+Spatial intelligence asks for
+
+00:00:14.720 --> 00:00:16.558
+more: to see a place,
+
+00:00:16.558 --> 00:00:17.395
+reason about it,
+
+00:00:17.395 --> 00:00:18.540
+and act in it.
+
+00:00:19.355 --> 00:00:20.580
+This handbook walks through the
+
+00:00:20.580 --> 00:00:21.492
+whole skill,
+
+00:00:21.492 --> 00:00:22.770
+step by step.
+
+00:00:23.000 --> 00:00:24.737
+First, how to store a space.
+
+00:00:24.737 --> 00:00:26.640
+Then, how to find what is in it.
+
+00:00:26.855 --> 00:00:28.205
+Then reasoning about it,
+
+00:00:28.205 --> 00:00:30.200
+and even creating new scenes.
+
+00:00:31.005 --> 00:00:32.205
+Why does it matter?
+
+00:00:32.205 --> 00:00:34.310
+Robots need it to move and work.
+
+00:00:34.555 --> 00:00:36.192
+So do virtual reality,
+
+00:00:36.192 --> 00:00:37.900
+city maps, and medicine.
+
+00:00:38.715 --> 00:00:40.315
+So a smart machine needs more than
+
+00:00:40.315 --> 00:00:41.115
+eyes.
+
+00:00:41.115 --> 00:00:42.780
+It needs a sense of place.
+
+00:00:43.020 --> 00:00:44.608
+One gap stands out.
+
+00:00:44.608 --> 00:00:46.070
+Today’s models are poor at
+
+00:00:46.070 --> 00:00:47.850
+deciding where to look next.

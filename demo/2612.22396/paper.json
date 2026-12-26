@@ -1,0 +1,93 @@
+{
+ "id": "2612.22396",
+ "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+ "authors": [
+  "Hao Ai",
+  "Qi Cai",
+  "Jingwen Chen",
+  "Yang Chen",
+  "Chengmin Gao",
+  "Zijian Gong",
+  "Dong Li",
+  "Yehao Li",
+  "Chang Liu",
+  "Tao Mei",
+  "Yingwei Pan",
+  "Yi Peng",
+  "Zhaofan Qiu",
+  "Zhen Shen",
+  "Leilei Shi",
+  "Liwu Xu",
+  "Jing Wang",
+  "Shipeng Wang",
+  "Yimeng Wang",
+  "Ting Yao",
+  "Kai Yu",
+  "Yiheng Zhang",
+  "Rui Zheng"
+ ],
+ "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+ "published_at": "2026-12-14T00:00:00Z",
+ "summary": "This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective.",
+ "topics": [
+  "generative-media",
+  "audio",
+  "agents"
+ ],
+ "code_url": "https://github.com/HiDream-ai/API-World",
+ "embedding": "/gH//AMG+/wGBAb5BQYDAfz9AfsH/Af99wD9+vzjAfoHBPwA+AH6A/0GBPsB+gT7+vz4/AAE/gUFCgT+BQnzCAQG/vwHAvwFBQIGBAT7/fr//vz8/v4C/PwC8wb8/QACBPsBNAEABgIK/vj8+gT6/QMHBwIBBQP+AwQD+QPwAQ8D/AQD/AQG/wL5/P8BCQD69QoHAfwAAAL9/wAAAAL8Afv+/g3++vwBAv75AwX//gPxAP8BA/UDB/73BfkB/gcCAAgCBgIB+/3+/fz+/vwAAAYE+/4B//z9BQT+/gQB/t3/+//7/wj8CwIAB/37Bv4CBvwE/f4G8wT8Ev4CBAAH//f+/QsAAPf7APvy+wH8//z/A/sG//j9AQX5AwD//wAJ/wL8AQH9DAAEBgMC//YDBgUC/QD+A/sHAQMD9QAAANr/AAb9AQj9/f/8AgIJ/wMK/Ab8AAYY/QP/AfsF/fgGBvz+BwEFBAAD/wn+AgQF/PYA+vwDAgQB/AEA+wX/CAb6",
+ "votes": 116,
+ "featured_at": "2026-12-15T00:00:00Z",
+ "comments": 2,
+ "stars": 259,
+ "similar": [
+  [
+   "2612.29238",
+   0.8688
+  ],
+  [
+   "2612.26709",
+   0.8665
+  ],
+  [
+   "2612.26190",
+   0.8599
+  ],
+  [
+   "2612.22951",
+   0.8579
+  ],
+  [
+   "2612.11333",
+   0.8567
+  ],
+  [
+   "2612.06392",
+   0.8549
+  ],
+  [
+   "2612.10424",
+   0.8538
+  ],
+  [
+   "2612.07890",
+   0.8536
+  ],
+  [
+   "2612.28983",
+   0.8533
+  ],
+  [
+   "2612.00978",
+   0.8521
+  ],
+  [
+   "2612.29445",
+   0.8479
+  ],
+  [
+   "2612.09618",
+   0.8453
+  ]
+ ]
+}

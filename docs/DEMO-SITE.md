@@ -23,7 +23,7 @@ https://render.com/deploy?repo=https://github.com/MallankG/ScrollXiv
 
 A **Blueprint** is the file `render.yaml`. It asks for one server on the free plan and makes random secret tokens for you. The build adds the sample papers and demo videos.
 
-**2. Check it.** This should print `"ok":true` and 3 videos:
+**2. Check it.** This should print `"ok":true` and 99 videos:
 
 ```bash
 curl https://scrollxiv-api.onrender.com/api/health
@@ -42,6 +42,8 @@ cd web && BASE_URL=https://scrollxiv.vercel.app npm run e2e:real
 ## Good to know
 
 - Render's free server sleeps after 15 minutes without visitors. Waking it can take a minute.
+- 96 of the 99 videos have scripts written by an AI agent. Programs checked every number against the paper, but no person has read every script. Watch before you trust, and press Report if one is wrong.
+- The papers are a snapshot from 25 December 2026. New Today counts days, so it runs empty after a few days. The daily job on Cloudflare fixes that.
 - Every restart brings back the sample data. Likes, reports and new videos are gone.
 - The server sees all visitors as coming from Vercel, so they share the limits meant for one visitor: 150 searches and 150 likes or other actions a minute.
 - The tokens are in the Render dashboard, under **Environment**. `ADMIN_TOKEN` opens `/admin`.

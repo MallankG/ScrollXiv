@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.770
+You do a job many times,
+
+00:00:01.770 --> 00:00:03.230
+and you get better at it.
+
+00:00:03.410 --> 00:00:05.310
+Is that true for AI agents with a
+
+00:00:05.310 --> 00:00:06.110
+memory?
+
+00:00:06.915 --> 00:00:08.715
+This test gives agents long
+
+00:00:08.715 --> 00:00:10.103
+streams of tasks,
+
+00:00:10.103 --> 00:00:11.540
+far longer than they can hold in
+
+00:00:11.540 --> 00:00:12.330
+mind.
+
+00:00:12.540 --> 00:00:14.730
+They can keep notes between tasks.
+
+00:00:14.910 --> 00:00:15.860
+And along the way,
+
+00:00:15.860 --> 00:00:17.330
+some rules change.
+
+00:00:18.150 --> 00:00:19.475
+Memory saved time,
+
+00:00:19.475 --> 00:00:21.260
+because agents searched less.
+
+00:00:21.430 --> 00:00:23.255
+But it did not reliably make them
+
+00:00:23.255 --> 00:00:24.750
+succeed more often.
+
+00:00:25.535 --> 00:00:27.160
+Agents sometimes saved the wrong
+
+00:00:27.160 --> 00:00:27.930
+lesson.
+
+00:00:28.110 --> 00:00:29.948
+Or they turned one case into a
+
+00:00:29.948 --> 00:00:31.350
+rule for everything.
+
+00:00:31.540 --> 00:00:33.440
+And they kept using old steps
+
+00:00:33.440 --> 00:00:35.230
+after the rules had changed.
+
+00:00:36.055 --> 00:00:37.580
+So a notebook does not make you
+
+00:00:37.580 --> 00:00:38.380
+wise.
+
+00:00:38.380 --> 00:00:40.050
+You have to know what to write.
+
+00:00:40.240 --> 00:00:41.815
+The same agent could do well in
+
+00:00:41.815 --> 00:00:44.240
+one run and badly in the next.

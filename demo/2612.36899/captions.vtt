@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:02.035
+Most AI helpers send your work to
+
+00:00:02.035 --> 00:00:03.890
+a big computer far away.
+
+00:00:04.125 --> 00:00:05.400
+That costs money,
+
+00:00:05.400 --> 00:00:07.470
+and it raises privacy questions.
+
+00:00:08.275 --> 00:00:10.325
+WorkX uses a small model on your
+
+00:00:10.325 --> 00:00:12.000
+computer, and a big one in the
+
+00:00:12.000 --> 00:00:12.800
+cloud.
+
+00:00:12.990 --> 00:00:13.815
+At each step,
+
+00:00:13.815 --> 00:00:15.515
+it asks how hard the job is,
+
+00:00:15.515 --> 00:00:16.590
+and picks one.
+
+00:00:16.825 --> 00:00:18.425
+Both share the same history,
+
+00:00:18.425 --> 00:00:20.020
+so nothing gets lost.
+
+00:00:20.780 --> 00:00:22.680
+It used about forty three percent
+
+00:00:22.680 --> 00:00:23.955
+less of the cloud,
+
+00:00:23.955 --> 00:00:25.430
+and cost about thirty eight
+
+00:00:25.430 --> 00:00:26.530
+percent less.
+
+00:00:26.705 --> 00:00:28.230
+But there is a price.
+
+00:00:28.230 --> 00:00:29.905
+The quality score fell from about
+
+00:00:29.905 --> 00:00:31.770
+ninety six to eighty six.
+
+00:00:32.590 --> 00:00:34.640
+Running AI on a laptop is hard
+
+00:00:34.640 --> 00:00:35.403
+work.
+
+00:00:35.403 --> 00:00:36.515
+So they shrink the model’s
+
+00:00:36.515 --> 00:00:37.430
+numbers.
+
+00:00:37.630 --> 00:00:38.993
+They let it guess ahead,
+
+00:00:38.993 --> 00:00:40.380
+reuse past work,
+
+00:00:40.380 --> 00:00:42.005
+and ease off when the laptop gets
+
+00:00:42.005 --> 00:00:42.740
+hot.
+
+00:00:43.565 --> 00:00:44.752
+So you can keep more of your work
+
+00:00:44.752 --> 00:00:47.040
+at home, and save money too.
+
+00:00:47.215 --> 00:00:49.015
+But this was a small test,
+
+00:00:49.015 --> 00:00:50.490
+with only nine simulated
+
+00:00:50.490 --> 00:00:51.730
+conversations.

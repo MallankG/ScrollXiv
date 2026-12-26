@@ -1,0 +1,79 @@
+{
+ "id": "2612.39578",
+ "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+ "authors": [
+  "Yuxue Yang",
+  "Chenjie Cao",
+  "Yisu Zhang",
+  "Xuhui Zuo",
+  "Yuyang Yin",
+  "Junta Wu",
+  "Lue Fan",
+  "Chunchao Guo",
+  "Tengfei Wang",
+  "Zhaoxiang Zhang"
+ ],
+ "abstract": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces frame indices with pose ranks for trajectory smoothness, permutation invariance, and spatial memory across revisits. Third, unified 3D rendering guidance injects point-cloud or 3D Gaussian Splatting (3DGS) priors alongside Plücker rays and camera-only training to preserve generative priors across unobserved and corrupted regions. We further adapt WorldVerse into a 4-step autoregressive variant for streaming, long-horizon exploration. Experiments show that WorldVerse excels in single-image exploration with precise camera control and spatial memory, sparse-view novel view synthesis, and 3DGS enhancement. Our project page is available at https://world-verse.github.io.",
+ "published_at": "2026-12-23T00:00:00Z",
+ "summary": "We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs.",
+ "topics": [
+  "3d",
+  "generative-media"
+ ],
+ "code_url": "https://github.com/YuxueYang1204/WorldVerse",
+ "embedding": "Af7/AQUK9v/+BgT3Bgv9/fgAA/oJ9wT9/QT++/7h/v8EBPn//AH5AwEGBPv6/AP++/0A+fsCAgcDBwH+Bv70BwQH/wD///sCAgUF/QL9/PwGAP3//wL8/fwC9/3+A/z9CgIFMwMCDgQJ/PkB/AT+/wED+/r9BgL5/wQE+gT2BA4J/wQG/gX//wj+A/wDBwT/+gwAAf34BQf/AP4D//33BfsC/AoA9gMC/AT3/v4CBgPxBv4DAfYDAgD5Bf4C+wME+wcE/gP+/PwIAPz5AP0CAf8L9P0BAwD9Bf/8/v/4BN78/wQH/QD+CQEAAQP/BP/+Bff7/AH+8gD9FwEBAQEI/v0E/wv69fj//wL2AP35BQQABfgE+PYA//76Bv79//0E/gD6CP/7A/8GCgYGA/b9BwUAAgYCA/v+Af0B9PkFAeD+AQX//wz8Bfv8BAYFAAEIAQgA/gUU/QAA/P3/APkABf/9CwUI/wH/AwoAAgIDBvkA+/8JAAED//34/wD5AP76",
+ "votes": 36,
+ "featured_at": "2026-12-25T00:00:00Z",
+ "comments": 1,
+ "stars": 22,
+ "similar": [
+  [
+   "2612.29238",
+   0.8946
+  ],
+  [
+   "2612.30758",
+   0.8844
+  ],
+  [
+   "2612.11702",
+   0.8826
+  ],
+  [
+   "2612.35523",
+   0.873
+  ],
+  [
+   "2612.31529",
+   0.8649
+  ],
+  [
+   "2612.22951",
+   0.8612
+  ],
+  [
+   "2612.34622",
+   0.8607
+  ],
+  [
+   "2612.09618",
+   0.8575
+  ],
+  [
+   "2612.11686",
+   0.8556
+  ],
+  [
+   "2612.12528",
+   0.8548
+  ],
+  [
+   "2612.36757",
+   0.8533
+  ],
+  [
+   "2612.28983",
+   0.8516
+  ]
+ ]
+}

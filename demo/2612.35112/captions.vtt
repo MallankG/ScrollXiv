@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.805
+Good doctors do not guess.
+
+00:00:01.805 --> 00:00:03.850
+They check a trusted source first.
+
+00:00:04.090 --> 00:00:06.340
+Medical AI needs the same habit,
+
+00:00:06.340 --> 00:00:07.770
+and good tools for it.
+
+00:00:08.560 --> 00:00:10.535
+This project gives an AI agent
+
+00:00:10.535 --> 00:00:12.635
+fifteen tools that reach seventy
+
+00:00:12.635 --> 00:00:13.900
+five sources.
+
+00:00:14.075 --> 00:00:15.225
+Think of textbooks,
+
+00:00:15.225 --> 00:00:17.590
+guidelines, and drug databases.
+
+00:00:17.760 --> 00:00:19.723
+It also gets written skills that
+
+00:00:19.723 --> 00:00:21.510
+say when and how to use them.
+
+00:00:22.315 --> 00:00:23.890
+Building all this by hand takes
+
+00:00:23.890 --> 00:00:24.852
+too long.
+
+00:00:24.852 --> 00:00:26.990
+So the toolbox improves itself.
+
+00:00:27.190 --> 00:00:29.040
+A second AI reads what the agent
+
+00:00:29.040 --> 00:00:31.220
+did, and edits the tools.
+
+00:00:31.430 --> 00:00:32.805
+Then a test decides:
+
+00:00:32.805 --> 00:00:33.705
+keep the change,
+
+00:00:33.705 --> 00:00:34.950
+or roll it back.
+
+00:00:35.715 --> 00:00:37.040
+With the toolbox,
+
+00:00:37.040 --> 00:00:39.002
+the same agent did better on all
+
+00:00:39.002 --> 00:00:40.790
+the medical tests they tried.
+
+00:00:40.980 --> 00:00:43.055
+The tools also helped other AI
+
+00:00:43.055 --> 00:00:44.980
+models that were not used to build
+
+00:00:44.980 --> 00:00:45.680
+them.
+
+00:00:46.405 --> 00:00:48.405
+So better tools can help as much
+
+00:00:48.405 --> 00:00:49.700
+as a better brain.
+
+00:00:49.880 --> 00:00:51.430
+But this is research.
+
+00:00:51.430 --> 00:00:52.730
+It is not a replacement for a
+
+00:00:52.730 --> 00:00:53.570
+doctor.

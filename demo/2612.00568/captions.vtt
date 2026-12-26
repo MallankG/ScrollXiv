@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:02.532
+A model is a huge pile of numbers.
+
+00:00:02.532 --> 00:00:04.270
+Round them, and it gets smaller
+
+00:00:04.270 --> 00:00:05.300
+and faster.
+
+00:00:05.480 --> 00:00:06.830
+But round too roughly,
+
+00:00:06.830 --> 00:00:08.070
+and it gets worse.
+
+00:00:08.890 --> 00:00:10.800
+Rounding looks like a staircase.
+
+00:00:11.020 --> 00:00:12.870
+Training needs a slope to follow,
+
+00:00:12.870 --> 00:00:14.590
+and a flat step has none.
+
+00:00:14.825 --> 00:00:17.000
+So the usual trick is to pretend
+
+00:00:17.000 --> 00:00:18.550
+that the staircase is a straight
+
+00:00:18.550 --> 00:00:19.300
+line.
+
+00:00:20.105 --> 00:00:21.480
+That works, but it hides what
+
+00:00:21.480 --> 00:00:22.950
+rounding really does.
+
+00:00:23.140 --> 00:00:24.952
+The new method uses smooth waves
+
+00:00:24.952 --> 00:00:26.290
+that follow the steps,
+
+00:00:26.290 --> 00:00:27.590
+and stay stable.
+
+00:00:28.385 --> 00:00:29.760
+You can drop it into existing
+
+00:00:29.760 --> 00:00:32.760
+training, at almost no extra cost.
+
+00:00:32.940 --> 00:00:34.815
+It was tested on language models
+
+00:00:34.815 --> 00:00:36.115
+and image models,
+
+00:00:36.115 --> 00:00:38.010
+during training and after.
+
+00:00:38.815 --> 00:00:40.690
+So a small change to the signal
+
+00:00:40.690 --> 00:00:42.290
+can help a small model learn
+
+00:00:42.290 --> 00:00:42.990
+better.
+
+00:00:43.170 --> 00:00:44.682
+The size of the gain depends on
+
+00:00:44.682 --> 00:00:46.470
+the model and on how hard you
+
+00:00:46.470 --> 00:00:47.260
+round.

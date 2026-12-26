@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.920
+You ask an AI a question,
+
+00:00:01.920 --> 00:00:03.920
+and it sends back a wall of text.
+
+00:00:04.190 --> 00:00:05.740
+Somewhere in there is the one
+
+00:00:05.740 --> 00:00:06.920
+thing you wanted.
+
+00:00:07.690 --> 00:00:09.653
+Researchers studied over forty
+
+00:00:09.653 --> 00:00:11.720
+thousand turns of real chats.
+
+00:00:11.920 --> 00:00:13.783
+What you reply to shows which part
+
+00:00:13.783 --> 00:00:14.890
+you cared about.
+
+00:00:15.155 --> 00:00:16.930
+So, can a model guess that part
+
+00:00:16.930 --> 00:00:18.280
+before you answer?
+
+00:00:19.095 --> 00:00:20.445
+Not very well.
+
+00:00:20.445 --> 00:00:21.445
+When the key part was in the
+
+00:00:21.445 --> 00:00:23.682
+middle, every model scored below
+
+00:00:23.682 --> 00:00:25.300
+forty six percent.
+
+00:00:25.480 --> 00:00:26.905
+And models that are smarter
+
+00:00:26.905 --> 00:00:28.930
+overall were not always better at
+
+00:00:28.930 --> 00:00:29.660
+this.
+
+00:00:30.475 --> 00:00:32.200
+Here is the good news.
+
+00:00:32.200 --> 00:00:33.850
+Move the right part to the front,
+
+00:00:33.850 --> 00:00:35.640
+and keep every word the same.
+
+00:00:35.840 --> 00:00:37.540
+Conversations get shorter,
+
+00:00:37.540 --> 00:00:39.430
+and more tasks get finished.
+
+00:00:40.255 --> 00:00:41.968
+So good help is not only about
+
+00:00:41.968 --> 00:00:42.980
+what you say.
+
+00:00:42.980 --> 00:00:44.810
+It is about what comes first.
+
+00:00:45.055 --> 00:00:47.280
+Some tests used simulated users,
+
+00:00:47.280 --> 00:00:48.550
+not real people.

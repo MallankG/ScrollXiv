@@ -1,0 +1,71 @@
+{
+ "id": "2612.16918",
+ "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+ "authors": [
+  "Weiyu Zhao",
+  "Haozhe Xie",
+  "Shuo Yang",
+  "Sizhe Zhao",
+  "Huan Wang",
+  "Shuigen Wang",
+  "Qinglin Liu",
+  "Chenyang Wang",
+  "Shengping Zhang",
+  "Xiangyang Ji"
+ ],
+ "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+ "published_at": "2026-12-10T00:00:00Z",
+ "summary": "We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. With EgoDex pretraining, it improves average success from 52.1% to 64.6% in SimplerEnv and from 38.7% to 61.7% on the Franka tasks.",
+ "topics": [
+  "language-models",
+  "robotics"
+ ],
+ "code_url": "https://github.com/Weiyu0726/MiDiVLA",
+ "embedding": "9fv/AP8K/AAAAAb5/QgGAv8DAPkC/AgAAf7+/ATiBf4HAgEC+//8AAICAPr9/QP9+AD99AMFAwAGCwUAAwX2BvwE/AYB/v0DBQMB/wD+/vYDAP3+/QL//wAB8wQC//v/AP/9NAMBBPwH/f8AAgP9/wD9BgAGAwb9AQEC9wD1AA4D/wMD/gMFBQf8/wABAgP++w7+/f//AgoAAQQBBPz3Avr7/wn/9f37/QABAP0FAgXyAf0GAPUGBgACAv8HAAID/QQDAwL/+P0CAP76/fz5A/8I+P8D/gH8/wT/AAD+Atv//AAC9QL5DQIC//v8AgQEB/cA/P7/8gX/FgEG+QAI9f8H/Q/+BQH6+wLv/P38Bf4BAwAF+/gAAgD9A/4BAPoIA//5Av76CwUECAIA//f+BwUA+gT7A/z/BwME9wUDBOD/BwcAAAv2AAP6BQkL/AEIAAf8/wQR+wP6+/cI+fwEBgD/Av0B/gIEBAr7AQQBAPUE//0B/wYDCPn4+v76///2",
+ "votes": 37,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 2,
+ "stars": 29,
+ "similar": [
+  [
+   "2612.29342",
+   0.8957
+  ],
+  [
+   "2612.15996",
+   0.8918
+  ],
+  [
+   "2612.21677",
+   0.8851
+  ],
+  [
+   "2612.12528",
+   0.8833
+  ],
+  [
+   "2612.18985",
+   0.8829
+  ],
+  [
+   "2612.28879",
+   0.882
+  ],
+  [
+   "2506.01844",
+   0.8815
+  ],
+  [
+   "2612.36781",
+   0.881
+  ],
+  [
+   "2612.05699",
+   0.8724
+  ],
+  [
+   "2612.28983",
+   0.87
+  ]
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "id": "2612.16984",
+ "title": "Can Coding Agents Build Search Engines?",
+ "authors": [
+  "Jianlyu Chen",
+  "Bingyu Yan",
+  "Haoran Jin",
+  "Niklas Muennighoff",
+  "Jianjin Zhang",
+  "Nan Wang",
+  "Jiahao Wang",
+  "Lei Xiong",
+  "Siqi Bao",
+  "Chaozhuo Li",
+  "Qiwei Ye",
+  "Defu Lian",
+  "Zheng Liu"
+ ],
+ "abstract": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark for evaluating coding agents' capabilities in search engine development and optimization. Search-Engine Bench comprises 47 realistic tasks spanning the modern search stack, including building and optimizing search pipelines, training backbone models, and developing retrieval-augmented generation systems. Each task separates interactive development on public validation data from isolated evaluation on private held-out queries. We further evaluate representative proprietary and open-weight LLMs paired with widely used coding-agent harnesses. Our experimental results show that, although coding agents can produce executable solutions on most runs, substantial limitations remain in adapting to task-specific requirements, balancing search quality against latency and resource constraints, effectively leveraging validation feedback, and generalizing to unseen queries. These findings highlight key directions for advancing coding agents in autonomous search engine development. We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+ "published_at": "2026-12-10T00:00:00Z",
+ "summary": "We publicly release the complete benchmark data and evaluation toolkit to facilitate future research, and welcome community contributions to continuously expand the benchmark.",
+ "topics": [
+  "agents",
+  "evaluation"
+ ],
+ "code_url": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
+ "embedding": "9/38AP4F+gH//wYBBQcFAPoFBPkG/gP3+QH9/v3nAf8MBQMA/wECAQMFAAQA/gX98f/+/QIGAgQADf39AwTyCAUI/P7+BgUFAwIHDwH8Bfr69vv++P4D/wYABQL+/vsF+wQBMAQFAPcD+wL+AgIC/gj9AAEBBAH//AEDAgP/AQ/9BAME+wQF/fwE+gL6Bgb+8goAA/j4/QAE9/kDBwD0+/8E/Qv89f3//wUB/voE+vn4AwEBAPoGAfn5//n+AfsAAgUE/gX+/P4GA//8AgEA/gQH+P7++v39AAcCBPwEAN/6+/3++wL8/wUF/f0F//0CA/wFCf0H8AUBEf4DAQIB9/QF/Aj8AP/9/QH4+v76/fgH/wAG//T2/f7/Awn7/QAG+wT7//74C/0FBP4C+gX/Cv4K+wMBA/sHCQQD9fkG/eECAQj8AAX3/wX/CwD+BP8I/QYA/wQf+wcHAPb//P4BEP0BCf4BA/sCAggFCAb9+/gB/v7+/Qf///79+wP/CAP/",
+ "votes": 36,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 5,
+ "stars": 49,
+ "similar": [
+  [
+   "2612.15230",
+   0.8838
+  ],
+  [
+   "2612.39766",
+   0.8581
+  ],
+  [
+   "2612.21234",
+   0.854
+  ],
+  [
+   "2612.28290",
+   0.8523
+  ],
+  [
+   "2612.18082",
+   0.8434
+  ],
+  [
+   "2612.13254",
+   0.8422
+  ],
+  [
+   "2612.12838",
+   0.842
+  ],
+  [
+   "2610.22732",
+   0.8363
+  ],
+  [
+   "2612.22634",
+   0.8361
+  ],
+  [
+   "2610.14224",
+   0.8355
+  ],
+  [
+   "2612.13801",
+   0.8337
+  ],
+  [
+   "2611.09218",
+   0.829
+  ]
+ ]
+}

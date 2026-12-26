@@ -1,0 +1,80 @@
+{
+ "id": "2612.31363",
+ "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+ "authors": [
+  "Yang Liu",
+  "Zhenwei Wang",
+  "Yijia Guo",
+  "Pengfei Wang",
+  "Chenjie Cao",
+  "Junta Wu",
+  "Penghao Zhao",
+  "Jinhao Zhang",
+  "Junran Peng",
+  "Tengfei Wang",
+  "Chunchao Guo",
+  "Zhaoxiang Zhang"
+ ],
+ "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
+ "published_at": "2026-12-18T00:00:00Z",
+ "summary": "We present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA.",
+ "topics": [
+  "3d"
+ ],
+ "code_url": "https://github.com/Wang-pengfei/WorldMirror-3",
+ "embedding": "/P4ABgQE+f79BAP0AQr+AQIIAPoD8wED/PwA+f3fAP39/fr5AAT9AvwJ+vv6/QMCAf77+wQFAQYBCgP6CQDyAQMH//8ABvsGAwQB/wAC+vkF//7/AvwGAfz/9gL/BPoCBAQBLAECAgID+AIC+wYA/AL/BAMGAwH9AgX/+vz3+gsKAQYH+P8B/wP5/gAABAgD+RD8Avn9Dgf//gT9/AT0Bvn7/gQA9QT9/gICAwD+Awfy/AEIAPP/AQD4AAECCP8B/gUE/wUJ/wUJAgACAQP8AP4L+/z+/f7+BQL3/wD6AN0C/QAE/QIECgQAAAH+AwL+Avb69wIB+wgAFv4H/v4I/PsB/gQC/P74/QXx/gD4Av8DBvkD/vwA/QD7/wT6/PoAAAb8/wD8Cv8CEAcN//v6CP4A/woGBfz4AgQD9/gDBtz8/AEBAQf7BPz4BQQH/QMM/wD/+wAP/QL//gEC/fcABPn/DgAEAwIH/wf/BAsGAfkB/P8C/wYI//n6AwP6/fz9",
+ "votes": 86,
+ "featured_at": "2026-12-21T00:00:00Z",
+ "comments": 3,
+ "stars": 143,
+ "similar": [
+  [
+   "2612.30758",
+   0.8643
+  ],
+  [
+   "2612.35477",
+   0.8552
+  ],
+  [
+   "2612.38632",
+   0.854
+  ],
+  [
+   "2612.17335",
+   0.8501
+  ],
+  [
+   "2612.15485",
+   0.8445
+  ],
+  [
+   "2612.38455",
+   0.8411
+  ],
+  [
+   "2612.15486",
+   0.8378
+  ],
+  [
+   "2612.11717",
+   0.8323
+  ],
+  [
+   "2612.05662",
+   0.829
+  ],
+  [
+   "2612.07983",
+   0.8257
+  ],
+  [
+   "2612.22573",
+   0.8191
+  ],
+  [
+   "2611.21339",
+   0.8177
+  ]
+ ]
+}

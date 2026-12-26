@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.640
+To answer one question,
+
+00:00:01.640 --> 00:00:03.530
+you do not reread the whole book.
+
+00:00:03.745 --> 00:00:05.408
+You jump to the right page.
+
+00:00:05.408 --> 00:00:07.470
+AI models can learn that too.
+
+00:00:08.240 --> 00:00:10.090
+The model splits a long text into
+
+00:00:10.090 --> 00:00:11.250
+small blocks.
+
+00:00:11.465 --> 00:00:13.115
+A light helper gives each block a
+
+00:00:13.115 --> 00:00:14.130
+quick score.
+
+00:00:14.335 --> 00:00:16.048
+Then the model reads only the best
+
+00:00:16.048 --> 00:00:16.760
+ones.
+
+00:00:17.555 --> 00:00:18.780
+You would think less work means
+
+00:00:18.780 --> 00:00:19.905
+more speed.
+
+00:00:19.905 --> 00:00:21.550
+Often, it does not.
+
+00:00:21.760 --> 00:00:23.510
+A chip also spends time moving
+
+00:00:23.510 --> 00:00:25.330
+data and waiting for it.
+
+00:00:26.155 --> 00:00:27.493
+So they shaped the method to fit
+
+00:00:27.493 --> 00:00:28.300
+the chip.
+
+00:00:28.480 --> 00:00:30.230
+The memory it needs for past text
+
+00:00:30.230 --> 00:00:31.830
+shrinks by four times.
+
+00:00:32.635 --> 00:00:34.823
+So a clever idea still has to fit
+
+00:00:34.823 --> 00:00:36.380
+the machine it runs on.
+
+00:00:36.580 --> 00:00:37.968
+There is a cost.
+
+00:00:37.968 --> 00:00:38.968
+In one test,
+
+00:00:38.968 --> 00:00:40.205
+squeezing the memory hurt
+
+00:00:40.205 --> 00:00:42.430
+accuracy, until five layers were
+
+00:00:42.430 --> 00:00:43.520
+left alone.

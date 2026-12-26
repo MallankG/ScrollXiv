@@ -1,0 +1,77 @@
+{
+ "id": "2612.35234",
+ "title": "Keep Moving, Robot",
+ "authors": [
+  "Shihua Zhang",
+  "Zhenxiong Tan",
+  "Shizun Wang",
+  "Qiuhong Shen",
+  "Xinchao Wang"
+ ],
+ "abstract": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates.",
+ "topics": [
+  "robotics"
+ ],
+ "code_url": "https://github.com/SuhZhang/AsyncRUA",
+ "embedding": "9P7+AwII/wP+CAr8BAT+/vMDCPwG/f/++Ab8+v/jA/sCAf4D/AH/Av////oA/AEB/gAA9gAB/wQDCgX8BgbzBgAB+/sCBAIACAUB/QL7Bf8A//j9/AMA/wL+9QIC//kC/wH+MgYBBQQC+v/8+wb8AwP/BgEGAQH9/gYE/fz7BRD/AQMG/wAIBQL6AQP+AAT9/AkCAf39/QUG/AEDBQD2APgB+Qf++P7+///+AwH5AgP0AfwE/PYGBfz//QEA/v4AAQgCAgP9/Pn8AP36/vn9BAMH+f4EAvYD/AUB/v8DAtkBAv0F9fz9Cf4BAAD8AggABfgB/gX/8QEBEvwLAv0C/PwFAA/9Bf4A/vr5+/37BAP+AP0E/Pv+A/r6BwEC/gQI/QP6BwT/C/4FDgH+Afb/BwAEBgL5BvgBCAAE/P0FAdz/AgQBAAT6+wH3DAUHBf4R+wf/AgQV/QMD//gDAf4DBf4ABQAKBP0DCgz8BgL5/vf++Pr9/wMBAAD4+wX1CP7+",
+ "votes": 39,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 3,
+ "stars": 49,
+ "similar": [
+  [
+   "2612.17132",
+   0.9006
+  ],
+  [
+   "2612.28879",
+   0.8933
+  ],
+  [
+   "2612.18627",
+   0.8808
+  ],
+  [
+   "2612.23913",
+   0.8616
+  ],
+  [
+   "2506.01844",
+   0.86
+  ],
+  [
+   "2612.35146",
+   0.8593
+  ],
+  [
+   "2612.17172",
+   0.8593
+  ],
+  [
+   "2612.00978",
+   0.8549
+  ],
+  [
+   "2612.23105",
+   0.8513
+  ],
+  [
+   "2612.31345",
+   0.8511
+  ],
+  [
+   "2612.38306",
+   0.8495
+  ],
+  [
+   "2612.29342",
+   0.8443
+  ],
+  [
+   "2612.24235",
+   0.8426
+  ]
+ ]
+}

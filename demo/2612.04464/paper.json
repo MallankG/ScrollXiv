@@ -1,0 +1,91 @@
+{
+ "id": "2612.04464",
+ "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+ "authors": [
+  "Yingpeng Ma",
+  "Yifei Leng",
+  "Yixin Huang",
+  "Yurun Chen",
+  "Chiyu Song",
+  "Shudong Liu",
+  "Jianing Zhao",
+  "Pu Shi",
+  "Xinyi Yang",
+  "Yafu Li",
+  "Jianhao Yan",
+  "Yun Luo",
+  "Dehan Kong",
+  "Derek F. Wong"
+ ],
+ "abstract": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues. Each workday combines routine operational responsibilities with a cross-department project whose subtasks only colleagues can complete, requiring agents to carry company procedures through dependent steps and maintain progress across responsibilities as new events arrive. We combine expert review and solvability checks with programmatic verification of business outcomes, prohibited actions, and temporal constraints. A workday is solved only when all required responsibilities are completed and no prohibited action occurs. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays and Gemini 4 Carbon solves 55.4%, while 13 models remain below 20%. These results reveal a substantial gap between current frontier agents and the reliability required to carry out organizational work autonomously.",
+ "published_at": "2026-12-02T00:00:00Z",
+ "summary": "We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday built around nine business systems, a company handbook, and 15 simulated colleagues.",
+ "topics": [
+  "agents",
+  "evaluation"
+ ],
+ "code_url": "https://github.com/SecondAct-AI/ORGWorld",
+ "embedding": "/AH9/gEAAwEE/QQDAwT/+/gDBvsD+vz9+wb8+vzq/PoFCgYF//8D//8AAv78/QQC8wUC+vwIAgYGCgL8AP/zBgcF9fv8BgADCQQKBwL8Bf38+voF+AUCAQcD/wr//f7+AQH6NQD//gAA+AL5/gT2AwX8BgMJBAH9BgUEB/z8AgoAAQYCAAUEA/wA+wH9BgP5+RQKAvn7+gEB+//9BQD3Avz++w/+8wACAAP+/fwF/v/3AwACA/4BAwP9Av79AfsE+gcB/gP9+AD/Bv75BP7//QUG+vv+Av8DAwD8BP0NBtv+//3/AgH5AQEIAP0AAAX6AfP/BAD99AX+D/gB/v0F+vUD/wj1AP/+APv6+gD8AfkA//7//vX3/Ab9AwD69wUL/QP+A/z+CPr7CPn9/f8BCP4GBAYBA/8IBAQC9gEJ/97+AAX9//79/PwJBgIFAwQG+gMC/gcY+wkICfYE+//3B//+BAAGAQEB/gn9BwP6+QMC/fr9AAH/BP/6//4ECQb9",
+ "votes": 83,
+ "featured_at": "2026-12-07T00:00:00Z",
+ "comments": 6,
+ "stars": 15,
+ "similar": [
+  [
+   "2612.15352",
+   0.8554
+  ],
+  [
+   "2612.31967",
+   0.8532
+  ],
+  [
+   "2612.39200",
+   0.8436
+  ],
+  [
+   "2612.10395",
+   0.8404
+  ],
+  [
+   "2612.34628",
+   0.8359
+  ],
+  [
+   "2612.22634",
+   0.8358
+  ],
+  [
+   "2612.25636",
+   0.8292
+  ],
+  [
+   "2610.14224",
+   0.8219
+  ],
+  [
+   "2612.39625",
+   0.8212
+  ],
+  [
+   "2612.12838",
+   0.8186
+  ],
+  [
+   "2612.31265",
+   0.8174
+  ],
+  [
+   "2612.28863",
+   0.817
+  ],
+  [
+   "2612.33947",
+   0.8163
+  ],
+  [
+   "2612.08340",
+   0.8161
+  ]
+ ]
+}

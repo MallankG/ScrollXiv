@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.055 --> 00:00:01.955
+You see someone lift a full cup,
+
+00:00:01.955 --> 00:00:03.130
+and you can almost feel the
+
+00:00:03.130 --> 00:00:03.900
+weight.
+
+00:00:04.130 --> 00:00:05.755
+Robots learning from video miss
+
+00:00:05.755 --> 00:00:06.710
+that part.
+
+00:00:07.480 --> 00:00:09.017
+People wore gloves that measure
+
+00:00:09.017 --> 00:00:10.905
+touch, while a camera filmed their
+
+00:00:10.905 --> 00:00:11.750
+hands.
+
+00:00:11.930 --> 00:00:13.780
+The model learned how what you see
+
+00:00:13.780 --> 00:00:15.230
+goes with what you feel.
+
+00:00:15.485 --> 00:00:16.735
+Now it can guess the touch from
+
+00:00:16.735 --> 00:00:17.860
+video alone.
+
+00:00:18.640 --> 00:00:19.665
+For both hands,
+
+00:00:19.665 --> 00:00:21.265
+it predicts the pose,
+
+00:00:21.265 --> 00:00:22.840
+and how close each part is to the
+
+00:00:22.840 --> 00:00:23.740
+object.
+
+00:00:23.920 --> 00:00:25.745
+It also predicts where they touch,
+
+00:00:25.745 --> 00:00:27.380
+and how the touch changes.
+
+00:00:28.170 --> 00:00:29.257
+There is a catch:
+
+00:00:29.257 --> 00:00:30.520
+gloves look nothing like bare
+
+00:00:30.520 --> 00:00:31.370
+hands.
+
+00:00:31.615 --> 00:00:32.940
+So they made pairs of the same
+
+00:00:32.940 --> 00:00:35.310
+video, with and without the glove.
+
+00:00:36.125 --> 00:00:38.000
+So robots may learn a soft touch
+
+00:00:38.000 --> 00:00:39.500
+just by watching us.
+
+00:00:39.670 --> 00:00:41.495
+They also tried it on a real robot
+
+00:00:41.495 --> 00:00:43.690
+hand, and more data helped.

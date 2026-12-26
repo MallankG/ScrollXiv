@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.060 --> 00:00:02.047
+Most video generators work like a
+
+00:00:02.047 --> 00:00:03.130
+slow printer.
+
+00:00:03.345 --> 00:00:05.270
+You type, you wait for minutes,
+
+00:00:05.270 --> 00:00:06.495
+and you only see it when it is
+
+00:00:06.495 --> 00:00:07.195
+done.
+
+00:00:08.010 --> 00:00:10.085
+Vidu S three streams video in real
+
+00:00:10.085 --> 00:00:12.085
+time, on graphics cards that
+
+00:00:12.085 --> 00:00:13.310
+people can buy.
+
+00:00:13.545 --> 00:00:15.182
+So you can ask for a change while
+
+00:00:15.182 --> 00:00:16.440
+it is still playing.
+
+00:00:17.220 --> 00:00:18.745
+There are three models.
+
+00:00:18.745 --> 00:00:20.132
+The first makes characters who
+
+00:00:20.132 --> 00:00:21.420
+speak, move,
+
+00:00:21.420 --> 00:00:23.440
+and change clothes when you ask.
+
+00:00:23.630 --> 00:00:25.743
+The second edits a live video:
+
+00:00:25.743 --> 00:00:26.555
+new outfits,
+
+00:00:26.555 --> 00:00:27.380
+new backgrounds,
+
+00:00:27.380 --> 00:00:28.490
+new styles.
+
+00:00:28.690 --> 00:00:30.310
+The third is for games.
+
+00:00:31.105 --> 00:00:32.305
+You describe a game,
+
+00:00:32.305 --> 00:00:34.060
+and agents write its code.
+
+00:00:34.270 --> 00:00:35.432
+The code draws a rough,
+
+00:00:35.432 --> 00:00:36.640
+simple picture.
+
+00:00:36.855 --> 00:00:38.405
+Then the video model redraws it
+
+00:00:38.405 --> 00:00:40.670
+live, in the style you chose.
+
+00:00:41.485 --> 00:00:43.360
+So video is turning from something
+
+00:00:43.360 --> 00:00:44.722
+you wait for into something you
+
+00:00:44.722 --> 00:00:45.460
+steer.
+
+00:00:45.695 --> 00:00:47.270
+Some of the tests used clips of
+
+00:00:47.270 --> 00:00:48.690
+only ten seconds.

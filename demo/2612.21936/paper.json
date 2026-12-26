@@ -1,0 +1,89 @@
+{
+ "id": "2612.21936",
+ "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+ "authors": [
+  "Chaozhuo Li",
+  "Xin Yao",
+  "Yuhui Wang",
+  "Zihao Xiao",
+  "Zelong Yu",
+  "You Wu",
+  "Yuanbo Zhao",
+  "Chenxi Li",
+  "Litian Zhang",
+  "Yiming Hei",
+  "Lin Shi",
+  "Zhiwei Yu",
+  "Tian Tian",
+  "Huanran Wang",
+  "Zheng Liu",
+  "Qiwei Ye",
+  "Zhongyuan Wang"
+ ],
+ "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+ "published_at": "2026-12-14T00:00:00Z",
+ "summary": "We propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI.",
+ "topics": [
+  "robotics",
+  "safety",
+  "evaluation"
+ ],
+ "embedding": "+P4C/wADBQMEAwD5AAr9/voGBQEFAQP69AX7/f3lAPoD//0D/wUC//wDA/wC/wP++vwC9gIKBP0MBQH+AQL2BQYE9v0D/f4DCgIEBAT3AwACAPcC+wMCAv8D+QQFAf8BBgD6Mv/++wUG+wL5/gD+AAEEAwEJAgb6AwUKAgL1BhAE/wT9AQQDA/wF/wEDBAP2+goD//0FAAUC//8B/f77/v3/+wn9+/oBAv7+/QL//QP5AvwIA/r+AwUCAf0D/v//+gMB/QX8+AP+B/36Av/9AQMJ9f7+//v9AAQAAQEKAdcA/v0A/P33BPwJAPQBAwP6/fQB/QEA9QL9E/sC//wB/fgHBQf9/fv3/fz2+fb6AAABBQIAAPL7/wT7CgIA+/0F/AT5Bv77EwX9CQD/BPwCBgUGAQL5BPsF/QL++gEGAuAAAAv8+Qn+Av//CggIAwEF+wT2/wkW/wIG/vsB/fj+BPsAAwH9A/4CBQwBAgX6+QED/fr+/AUDBvz5+gcEBwX0",
+ "votes": 42,
+ "featured_at": "2026-12-17T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.33998",
+   0.8672
+  ],
+  [
+   "2612.04362",
+   0.8661
+  ],
+  [
+   "2612.27404",
+   0.8611
+  ],
+  [
+   "2612.05701",
+   0.8592
+  ],
+  [
+   "2612.34004",
+   0.8544
+  ],
+  [
+   "2611.39809",
+   0.848
+  ],
+  [
+   "2612.28983",
+   0.8467
+  ],
+  [
+   "2601.18491",
+   0.8461
+  ],
+  [
+   "2612.00978",
+   0.845
+  ],
+  [
+   "2612.28817",
+   0.8411
+  ],
+  [
+   "2612.37516",
+   0.8346
+  ],
+  [
+   "2612.15352",
+   0.8343
+  ],
+  [
+   "2612.37522",
+   0.8318
+  ]
+ ]
+}

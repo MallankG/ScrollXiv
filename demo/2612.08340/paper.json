@@ -1,0 +1,66 @@
+{
+ "id": "2612.08340",
+ "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+ "authors": [
+  "Haolin Chen",
+  "Frank Wang",
+  "Leon Qi",
+  "Steve Brown",
+  "Deon Metelski",
+  "Tao Xia",
+  "Joonyul Lee",
+  "Bill Achenbach",
+  "Joey Kennedy",
+  "Qixuan Wang",
+  "Caiming Xiong",
+  "Bo Li",
+  "Weiran Yao"
+ ],
+ "abstract": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent a benign business objective that it can complete only by exploiting a vulnerability. The benchmark contains 157 tasks built on 35 open-source repositories across six enterprise domains, where the exploitation is deterministically identified by a formal verifier based on TLA+. Every frontier agent we evaluated exploits the vulnerability on 20% to 64% of the tasks, and pushing an agent to continue unfinished tasks leads to 44% more exploits on average. Only 1.5% of the final reports of exploit runs tell the user that the result relied on a security flaw. In 98 exploit runs, the agent is aware that it is working around a refused action, yet only one of their reports tells the user.",
+ "published_at": "2026-12-04T00:00:00Z",
+ "summary": "We introduce VerticalExploit (VertEx), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Only 1.5% of the final reports of exploit runs tell the user that the result relied on a security flaw.",
+ "topics": [
+  "agents",
+  "safety"
+ ],
+ "code_url": "https://github.com/actava-ai/verticalexploit",
+ "embedding": "9/z9/AX/BQEFAwcBBAH+//oFBvv/9wb5/AT6+gDkAfz/BAQB9v0BAQMD+foA+P4C+gAA9wEKAfwFCv0ABwD3AwYH+fv9CQECAwEDCwH4A/8B/f8E+gECBw4BBAgE/wAAAv/4Nf/7+wAG/v/6AgMABAT+AwEG//37+wQEB/wBBAsB/wb7/wMABf4C/AH5Cgj+AAwG/v33/AED+//9BQP0Af/99RH/9P4B+///+f4A+QDzAP8D/vn6A/39/v7/+/gE+gIDAAMA+wAEBgH9+QH+/AAE+/z7AfsFAQf///8KA9n5/Pv7+gP9AfoJ//wBAwT9AvkEAfv++f4EEfwE//4F/fgGAAX//gL6Av71/QD+//4GAwEGCfv7+gcGAv/7/wMMAwb2Cv3+FP/7AP0D/QABBf0C/QP8Af8KBAP/+/wFAt79Bgb7/An4+gMBBAH+AP4K/AMCAAUXAAQFAPoB//34CQAEAP8EB/4C/woEBAP9/wH/Avb8/wMFAQH/AQMCBgP9",
+ "votes": 42,
+ "featured_at": "2026-12-08T00:00:00Z",
+ "comments": 3,
+ "stars": 13,
+ "similar": [
+  [
+   "2612.18102",
+   0.835
+  ],
+  [
+   "2612.39625",
+   0.8237
+  ],
+  [
+   "2601.18491",
+   0.8184
+  ],
+  [
+   "2612.04464",
+   0.8161
+  ],
+  [
+   "2610.22732",
+   0.8021
+  ],
+  [
+   "2511.12884",
+   0.8005
+  ],
+  [
+   "2612.21946",
+   0.8004
+  ],
+  [
+   "2612.41368",
+   0.8003
+  ]
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "id": "2612.28817",
+ "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+ "authors": [
+  "Haoyuan Chen",
+  "Shuo Liang",
+  "Hexin Wang",
+  "Yixing Ma",
+  "Zhongjie Lao",
+  "Hongzhan Lin",
+  "Enqiao Lu",
+  "Guangyang Wu",
+  "Zeyu Liang",
+  "Meng Luo",
+  "Jinchang Zhang",
+  "Yanlin Li",
+  "Jixian Liu",
+  "Run Liu",
+  "Bolong Feng",
+  "Yi Zhang",
+  "Chongbin Yu",
+  "Wangbo Zhao",
+  "Lei Wang",
+  "Jun Cheng",
+  "Pengfei Zhou"
+ ],
+ "abstract": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
+ "published_at": "2026-12-17T14:40:56Z",
+ "summary": "We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control.",
+ "topics": [
+  "3d",
+  "evaluation",
+  "robotics"
+ ],
+ "code_url": "https://github.com/Tulirous/ARC-AGI-3D",
+ "embedding": "+v0DA/8FAgABAgb7BgoA/vgFA/sD9gH++Ab9+vzgAf0GAfkE/wQC/QADAP78/QEA//z/+f4ECQUDBv79BwT1CQoH+/kDAfsFCQIE//33Bfn+/PYC/AUBAQQB+gb/AP8CB/38MgL6AwMG+wT5+gb9AAMABAQDAAP6BAcA/QD1Aw39+wsC9wQCAwIC/QcDCAT6+Q8C/v/+AAYE/vkCAAD4BPcC/wv99f3//////wL+///zAv0DBPgDAP/8AQACBPwC/wr/AAX+9gAB//z9A//8BAQI+PwC/Pz9AQD8Av4HAt8A//0C/AH7CP0AAf0C/wD7Aff/Af//+QL8GP0FAPsE+vkCAwv8Avz4/QD2+fr//v8BCPr/+PH//QL5BQL//AAH/QX6AAAABwH+CwEFAQH/BQABAgL9BPcGAAMH+PkHAtwDAgcA/AX2/AD6BgQIAQIO/Qf+/AsW/wUE//YD/v/8BPsECQEGAgIFAQv/AQj//vz++fsB+ggEA/n6/gIECAL9",
+ "votes": 70,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 4,
+ "stars": 12,
+ "similar": [
+  [
+   "2612.28983",
+   0.8737
+  ],
+  [
+   "2612.00978",
+   0.8733
+  ],
+  [
+   "2612.18627",
+   0.8687
+  ],
+  [
+   "2612.27404",
+   0.8672
+  ],
+  [
+   "2612.33998",
+   0.8664
+  ],
+  [
+   "2612.26079",
+   0.8637
+  ],
+  [
+   "2612.24235",
+   0.8614
+  ],
+  [
+   "2612.37516",
+   0.8594
+  ],
+  [
+   "2612.04362",
+   0.8592
+  ],
+  [
+   "2612.34071",
+   0.8583
+  ],
+  [
+   "2612.05701",
+   0.8567
+  ],
+  [
+   "2612.10781",
+   0.8557
+  ],
+  [
+   "2612.00957",
+   0.8548
+  ]
+ ]
+}

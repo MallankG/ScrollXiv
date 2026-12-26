@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.755
+An AI counts cells in a picture
+
+00:00:01.755 --> 00:00:03.580
+and says: zero.
+
+00:00:03.755 --> 00:00:05.030
+But the picture is blank,
+
+00:00:05.030 --> 00:00:06.855
+because the dye never worked.
+
+00:00:06.855 --> 00:00:08.000
+Did it notice?
+
+00:00:08.805 --> 00:00:10.430
+This exam uses virtual
+
+00:00:10.430 --> 00:00:11.567
+experiments,
+
+00:00:11.567 --> 00:00:13.640
+built from real lab recordings.
+
+00:00:13.840 --> 00:00:15.765
+The agent picks what to measure,
+
+00:00:15.765 --> 00:00:17.240
+with a limited budget.
+
+00:00:17.495 --> 00:00:19.507
+Sometimes the data is bad.
+
+00:00:19.507 --> 00:00:20.595
+Then it should look again,
+
+00:00:20.595 --> 00:00:22.440
+or stop and ask for help.
+
+00:00:23.220 --> 00:00:25.220
+Twelve models took the exam,
+
+00:00:25.220 --> 00:00:27.370
+on ninety kinds of experiments.
+
+00:00:27.560 --> 00:00:29.310
+The best one passed every version
+
+00:00:29.310 --> 00:00:30.600
+of just fifteen.
+
+00:00:31.390 --> 00:00:33.065
+Agents can read a number.
+
+00:00:33.065 --> 00:00:34.830
+The hard part is doubting it.
+
+00:00:35.100 --> 00:00:36.738
+Some did not notice that the
+
+00:00:36.738 --> 00:00:38.490
+sample was the wrong one.
+
+00:00:39.305 --> 00:00:41.155
+So a good scientist does not only
+
+00:00:41.155 --> 00:00:42.405
+read results.
+
+00:00:42.405 --> 00:00:43.640
+They question them.
+
+00:00:43.850 --> 00:00:46.040
+For now, keep a person in the lab.

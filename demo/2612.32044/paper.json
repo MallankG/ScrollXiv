@@ -1,0 +1,72 @@
+{
+ "id": "2612.32044",
+ "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+ "authors": [
+  "Chengxiang Huang",
+  "Haopeng Zhang",
+  "Yuzhe Han",
+  "Rui Dai",
+  "Kaikui Liu",
+  "Xiangxiang Chu",
+  "Piotr Koniusz"
+ ],
+ "abstract": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
+ "published_at": "2026-12-19T00:00:00Z",
+ "summary": "We propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step.",
+ "topics": [
+  "theory",
+  "language-models"
+ ],
+ "code_url": "https://github.com/AMAP-ML/DiGPro",
+ "embedding": "/P39//gK/QAHAwT6CAgIAfwFA/gI/gIA/AD8/P/cBwMEAPoC9wL9//oC+vn9+fz4AP7+9gUFBQQFCwIBBAXyAwMEAf3+Bv4DAAYIAf0FAPwLAfv6AP39/P77+wAB/vwDCAj8Mv8BBAL/+gEC+gT7/AP/BAUGBAb8/gEB+gD6+xAA/gQG+P7+BAD1BQH8Agj/9RH9Av/8/f4A+wMAAAH9BPX//A0B/Pv8/gAJBAP8AAT0+wACBfv+Bv38BfwCA/8CAf/8AQH+//79A/z9Av//AwsH+vsC/gEB+wP+BQEA+d7+BAAH8gYABgH+APn+AAAHAf0GAAP/9AcCEfwE/P4GAvoCAgv7AAD+BP/18fz6/v8BBQAC+PsB/P74/QL++wAA/gX7AwP6CP8AAwAA//QBBAQCBQYADwAFBwAC+PwDAeACBQQBCQb4AAf8DAcFAwEKAAT7/gQR+wT6//gC/vkBDP0BBv0HA/8FAQD6BQYH/fb8BAIH/wP9/Pz8+QH9Bf38",
+ "votes": 64,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 4,
+ "stars": 67,
+ "similar": [
+  [
+   "2612.10052",
+   0.8525
+  ],
+  [
+   "2612.32186",
+   0.84
+  ],
+  [
+   "2612.20844",
+   0.8266
+  ],
+  [
+   "2612.27713",
+   0.8192
+  ],
+  [
+   "2612.12272",
+   0.8174
+  ],
+  [
+   "2612.06732",
+   0.8166
+  ],
+  [
+   "2612.12933",
+   0.8147
+  ],
+  [
+   "2612.06439",
+   0.8144
+  ],
+  [
+   "2612.37536",
+   0.8143
+  ],
+  [
+   "2612.06330",
+   0.8116
+  ],
+  [
+   "2612.10041",
+   0.811
+  ]
+ ]
+}

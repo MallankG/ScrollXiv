@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.870
+Imagine waking up as a crane,
+
+00:00:01.870 --> 00:00:03.230
+or a robot dog.
+
+00:00:03.440 --> 00:00:05.150
+Could you work out how to move?
+
+00:00:05.955 --> 00:00:08.180
+This test gives AI one thousand
+
+00:00:08.180 --> 00:00:10.442
+tasks, across one hundred forty
+
+00:00:10.442 --> 00:00:11.970
+three kinds of bodies.
+
+00:00:12.150 --> 00:00:13.350
+And things go wrong,
+
+00:00:13.350 --> 00:00:14.990
+just as in real life.
+
+00:00:15.230 --> 00:00:16.418
+Sensors fail,
+
+00:00:16.418 --> 00:00:17.380
+motors break,
+
+00:00:17.380 --> 00:00:19.250
+and some instructions are missing.
+
+00:00:20.020 --> 00:00:22.158
+The best models show early signs
+
+00:00:22.158 --> 00:00:23.990
+of knowing what body they have.
+
+00:00:24.170 --> 00:00:25.620
+They can even learn about it while
+
+00:00:25.620 --> 00:00:26.560
+they move.
+
+00:00:26.735 --> 00:00:28.185
+But careful touch and steady
+
+00:00:28.185 --> 00:00:29.860
+balance are still hard to get
+
+00:00:29.860 --> 00:00:30.560
+right.
+
+00:00:31.385 --> 00:00:32.685
+So the weak point is the last
+
+00:00:32.685 --> 00:00:33.430
+step.
+
+00:00:33.620 --> 00:00:35.207
+Understanding is there.
+
+00:00:35.207 --> 00:00:36.820
+Turning it into safe movement is
+
+00:00:36.820 --> 00:00:37.540
+not.
+
+00:00:38.375 --> 00:00:40.400
+So knowing your body is one thing.
+
+00:00:40.400 --> 00:00:42.060
+Using it well is another.
+
+00:00:42.265 --> 00:00:44.277
+Also, the simulation pauses while
+
+00:00:44.277 --> 00:00:45.703
+the AI thinks.
+
+00:00:45.703 --> 00:00:47.390
+The real world will not.

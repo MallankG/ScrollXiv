@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:02.185
+You ask an AI to build a game.
+
+00:00:02.185 --> 00:00:03.648
+Then you ask for changes,
+
+00:00:03.648 --> 00:00:04.970
+again and again.
+
+00:00:05.175 --> 00:00:07.075
+Each time, the new thing works.
+
+00:00:07.075 --> 00:00:08.710
+But what about the old things?
+
+00:00:09.500 --> 00:00:11.175
+This test follows sixty five
+
+00:00:11.175 --> 00:00:13.050
+browser games through more than
+
+00:00:13.050 --> 00:00:14.690
+five hundred requests.
+
+00:00:14.880 --> 00:00:16.167
+People add rules,
+
+00:00:16.167 --> 00:00:16.743
+change them,
+
+00:00:16.743 --> 00:00:17.970
+and take some back.
+
+00:00:18.205 --> 00:00:19.668
+So the test works out what should
+
+00:00:19.668 --> 00:00:21.440
+be true at every step.
+
+00:00:22.215 --> 00:00:24.078
+Fifty three builds passed every
+
+00:00:24.078 --> 00:00:26.050
+test for the latest request.
+
+00:00:26.265 --> 00:00:27.940
+Yet twenty five of those had
+
+00:00:27.940 --> 00:00:29.400
+broken something older.
+
+00:00:30.160 --> 00:00:31.760
+There is good news too.
+
+00:00:31.760 --> 00:00:33.172
+When a rule was changed,
+
+00:00:33.172 --> 00:00:35.050
+agents mostly got it right.
+
+00:00:35.230 --> 00:00:36.968
+And once the new rule worked,
+
+00:00:36.968 --> 00:00:38.830
+it kept working until the end.
+
+00:00:39.655 --> 00:00:41.580
+So when AI edits your project,
+
+00:00:41.580 --> 00:00:43.280
+test the old parts too.
+
+00:00:43.505 --> 00:00:45.292
+This study only looked at games in
+
+00:00:45.292 --> 00:00:46.230
+the browser.

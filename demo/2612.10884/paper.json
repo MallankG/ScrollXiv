@@ -1,0 +1,84 @@
+{
+ "id": "2612.10884",
+ "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+ "authors": [
+  "Dongyang Fan",
+  "Alex Gronskiy",
+  "JP Vasseur",
+  "Besmira Nushi"
+ ],
+ "abstract": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: continual learning across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and self-improvement through repeated attempts at the same task. We compare in-context learning against external memory systems across nine frontier and open-weight models. Our findings are sobering. The memory mechanisms that we evaluated are unreliable for long-running task streams: success rates vary widely across seeds, as differences in retained lessons lead to persistent performance gaps across runs. External memory reduces exploration cost but does not consistently improve task success. And memory-based self-improvement is not guaranteed: retaining experience does not consistently outperform independent sampling, and its benefits depend on model capability and on the detail and frequency of verifier feedback.",
+ "published_at": "2026-12-07T00:00:00Z",
+ "summary": "We present a large-scale study of agentic memory on DejaVuBench, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering.",
+ "topics": [
+  "agents",
+  "reinforcement-learning",
+  "theory"
+ ],
+ "embedding": "+wEA/f4FAQME+wcABwUDA/UDA/f++AX/9wT6+P/jAwIDAQAE/QD8BAMI/Pv5+AP6+/77+QMIAwYBCwD9BQDzAgUK+f/+AwAHAAUJCgAABv0C/P75+/4BAQf9AQUB//8CAwb/Nf4B/gEF+gD9/QL6AgT+AwUDAAP+/QcF//34+Q78/gQA+gT/AwH7/P8ADgr77wwOA/3/+gUD+AAFAv/2//kA/g3/+/37/wAAAP7//v/0+f8BBvgBBAD8/wEAAP4ABAQA+gEB+f//Bv3/AAD8/wgF9foBA/0AAQf+Af4GAdz5/f0D/Af9AgD9/AD8BP8CA/oE//8D8QMAFfkD//sC/PX//wz9Bfv8AP339gH6/wAC/wIC+PX6+wL+BwT+/P8IAgf6BP79Cfz7BvkC//8CBPoGAwYCA/oFAgQC9v4DAeIC/wYABgb7/gH+BwYFAggK/gX+AQkW/gED/v0G/fwAC/z/Bv8ABQEH/Qv/BwUE9fX/AfkE/gcC/vr7/AABCf75",
+ "votes": 34,
+ "featured_at": "2026-12-08T00:00:00Z",
+ "comments": 12,
+ "similar": [
+  [
+   "2612.38570",
+   0.8965
+  ],
+  [
+   "2612.05284",
+   0.866
+  ],
+  [
+   "2612.21234",
+   0.86
+  ],
+  [
+   "2612.28863",
+   0.8561
+  ],
+  [
+   "2612.29491",
+   0.8545
+  ],
+  [
+   "2612.21970",
+   0.8543
+  ],
+  [
+   "2612.37536",
+   0.8542
+  ],
+  [
+   "2612.25282",
+   0.8536
+  ],
+  [
+   "2612.18192",
+   0.8536
+  ],
+  [
+   "2605.23904",
+   0.8534
+  ],
+  [
+   "2612.17072",
+   0.8533
+  ],
+  [
+   "2612.22634",
+   0.8528
+  ],
+  [
+   "2610.22732",
+   0.8512
+  ],
+  [
+   "2612.10994",
+   0.8488
+  ],
+  [
+   "2612.09310",
+   0.8467
+  ]
+ ]
+}
