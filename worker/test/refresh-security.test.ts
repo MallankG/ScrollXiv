@@ -187,7 +187,7 @@ describe('tokens', () => {
     }
   })
 
-  it('cannot be guessed without end', { timeout: 15_000 }, async () => {
+  it('cannot be guessed without end', { timeout: 45_000 }, async () => {
     await sameMinute()
     const headers = { Authorization: 'Bearer guess', 'cf-connecting-ip': '203.0.113.50' }
     const codes = []

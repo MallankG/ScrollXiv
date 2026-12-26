@@ -97,7 +97,7 @@ describe('search in our index', () => {
     }
   })
 
-  it('stops one address from searching without end', { timeout: 15_000 }, async () => {
+  it('stops one address from searching without end', { timeout: 45_000 }, async () => {
     await sameMinute()
     const headers = { 'cf-connecting-ip': '192.0.2.44' }
     const replies = await Promise.all(Array.from({ length: 160 }, () => json('/api/suggest?q=robot', { headers })))
@@ -188,7 +188,7 @@ describe('search on Hugging Face', () => {
     expect(Date.now() - started).toBeLessThan(5000)
   })
 
-  it('is asked at most 20 times a minute for one address, and search goes on without it', { timeout: 15_000 }, async () => {
+  it('is asked at most 20 times a minute for one address, and search goes on without it', { timeout: 45_000 }, async () => {
     await sameMinute()
     const outside = mockHuggingFace(() => [])
     const headers = { 'cf-connecting-ip': '192.0.2.45' }
