@@ -1,0 +1,73 @@
+{
+ "id": "2612.26075",
+ "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+ "authors": [
+  "Junwei Chen",
+  "Jinrui Zhang",
+  "Zhiyuan Qi",
+  "Lei Zhang"
+ ],
+ "abstract": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+ "published_at": "2026-12-16T00:00:00Z",
+ "summary": "To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding.",
+ "topics": [
+  "efficiency",
+  "generative-media"
+ ],
+ "code_url": "https://github.com/PolyU-VCLab/StreamDuo",
+ "embedding": "/AMC/gYI/P4C/wX5AQoGAvsCAfoE9gEB+/r//f7lA/wABPz3/AX7A/0G/vr2+gYC/gH4/QQD/QcEDAL+BQHxBP4I+wUCAfcDAwMDBAEE/PgDAQL5Af4C/AH/9QMAAf0EBAQEMAH/Bv4I/fv/+wT6/QMGCAL/AgkDAQEA+f7xBAsC/QEB/AQCBQT+BP0CBAUB8Q8EAv7/AwH9+wD7AP/7APr1/gcD+v8AAf4D/gX/AAP4/vkAAu8ABv77AfkECgABAgQBBQYB+v76AP77AAD5/wUB/P/9AAT4BQb8/wb5/dsBAv0E+gIACgf5//74BgIHBPsH+wAH9Aj7EwEE+gEG+fgAAAYCAPr6/QH29/8CAvwHA/gAAPsDAAH8Bf4A/fsEAv/6/wP8DPkCBgoI/Pj+C/0D+QoEBv7/BQEB9/gBAd4FAgMCBAj6AQL5BQoB+QUOAAEB/wQT+wH+/vgF//n+CP75A/8FAwQH/gL6BQgJ+/P+AP8GBQQD/f7+AP76BQP9",
+ "votes": 45,
+ "featured_at": "2026-12-17T00:00:00Z",
+ "comments": 3,
+ "stars": 43,
+ "similar": [
+  [
+   "2612.20721",
+   0.8607
+  ],
+  [
+   "2612.11333",
+   0.8601
+  ],
+  [
+   "2612.13504",
+   0.8599
+  ],
+  [
+   "2611.21339",
+   0.8543
+  ],
+  [
+   "2612.31529",
+   0.8442
+  ],
+  [
+   "2612.21700",
+   0.8416
+  ],
+  [
+   "2612.16368",
+   0.8385
+  ],
+  [
+   "2612.24502",
+   0.8357
+  ],
+  [
+   "2612.38897",
+   0.8292
+  ],
+  [
+   "2612.22396",
+   0.8264
+  ],
+  [
+   "2612.15490",
+   0.8237
+  ],
+  [
+   "2612.27215",
+   0.8221
+  ]
+ ]
+}

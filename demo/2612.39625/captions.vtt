@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.005 --> 00:00:00.955
+If you asked for it,
+
+00:00:00.955 --> 00:00:01.980
+then yes.
+
+00:00:01.980 --> 00:00:03.680
+If a strange web page asked,
+
+00:00:03.680 --> 00:00:04.620
+then no.
+
+00:00:04.820 --> 00:00:06.595
+An AI agent has to tell the
+
+00:00:06.595 --> 00:00:07.470
+difference.
+
+00:00:08.250 --> 00:00:10.187
+A strong agent is not always a
+
+00:00:10.187 --> 00:00:11.120
+safe one.
+
+00:00:11.290 --> 00:00:12.815
+But make it too careful,
+
+00:00:12.815 --> 00:00:14.340
+and it starts refusing normal
+
+00:00:14.340 --> 00:00:15.050
+work.
+
+00:00:15.865 --> 00:00:17.240
+So they train it with pairs that
+
+00:00:17.240 --> 00:00:18.710
+look almost the same.
+
+00:00:18.905 --> 00:00:20.880
+Only one detail changes:
+
+00:00:20.880 --> 00:00:22.580
+who asked, what the proof says,
+
+00:00:22.580 --> 00:00:23.800
+or what is allowed.
+
+00:00:23.980 --> 00:00:25.680
+The agent learns to do the safe
+
+00:00:25.680 --> 00:00:27.900
+one and stop at the risky one.
+
+00:00:28.655 --> 00:00:30.768
+It got more capable too.
+
+00:00:30.768 --> 00:00:32.955
+On one test of using a computer,
+
+00:00:32.955 --> 00:00:34.593
+the small model went from about
+
+00:00:34.593 --> 00:00:36.990
+fifty six percent to seventy nine.
+
+00:00:37.170 --> 00:00:38.908
+The bigger version was best on
+
+00:00:38.908 --> 00:00:41.240
+eighteen of twenty ability tests.
+
+00:00:42.075 --> 00:00:43.875
+So a good agent does the work,
+
+00:00:43.875 --> 00:00:45.340
+and knows where to stop.
+
+00:00:45.565 --> 00:00:47.153
+These tests were run by the team
+
+00:00:47.153 --> 00:00:48.130
+that built it.

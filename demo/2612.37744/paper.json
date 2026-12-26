@@ -1,0 +1,64 @@
+{
+ "id": "2612.37744",
+ "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+ "authors": [
+  "Chongjun Tu",
+  "Wei Cheng",
+  "Peng Ye",
+  "Yicheng Rong",
+  "Gang Yu",
+  "Difan Zou",
+  "Tao Chen"
+ ],
+ "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe.",
+ "published_at": "2026-12-22T00:00:00Z",
+ "summary": "We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets.",
+ "topics": [
+  "efficiency",
+  "theory"
+ ],
+ "code_url": "https://github.com/Transl9/Nested-MoE",
+ "embedding": "9wH+/gYC/gAE+f72CQcIAvwFA/wC9P8AAAAE+P7dBQIGB/4C/QP+/AUG/P4FAP/9+v0D9/gEAAcDBAYE/gnzBwAH/vz/BAYEAwT9BgQCBwD/+/v7AgD++wL6+f8DAQUEBQH6Mv/+/QH99Pz8+wH6+wX+BQcKAf0B//8G/f/2/RH+AgAC+f0FBP/8/v//BAj/9BP8Afr8AAb/+f4CAwP6APr8+AX/+P//BPsFAgQE+wL3+wMG//X/Bv77BPr+AvsG//8C/AIE/wEACPz6+/3+AAYC/fj8/wECBwQA//3++d78Bf4C+QUDA/76BvoD/gAHAfwF/wQE9gMGE/sC/f8E//wGAgv9Bf77//70+P78A/4AAvsF+/wB9gj5/wH6+v4H+gAA/gH+Bf4GBwcC+vQEDfoF/wcHCPwFBgMC9f4B/uAE/AoECAT4Bfv9BgkF/wUM/AUE/goT/QT9//oG+//9BQEGAvwAA/8E9wMBBQMF/Pz8Bf0E/QX/Bvz3/QIDBAT6",
+ "votes": 45,
+ "featured_at": "2026-12-23T00:00:00Z",
+ "comments": 2,
+ "stars": 55,
+ "similar": [
+  [
+   "2612.12933",
+   0.8606
+  ],
+  [
+   "2612.10052",
+   0.8311
+  ],
+  [
+   "2612.11484",
+   0.8227
+  ],
+  [
+   "2611.30844",
+   0.8201
+  ],
+  [
+   "2612.35428",
+   0.817
+  ],
+  [
+   "2612.10041",
+   0.817
+  ],
+  [
+   "2612.09775",
+   0.8157
+  ],
+  [
+   "2612.09708",
+   0.8136
+  ],
+  [
+   "2612.16368",
+   0.8122
+  ]
+ ]
+}

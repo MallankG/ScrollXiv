@@ -1,0 +1,73 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.668
+Take a photo of a street.
+
+00:00:01.668 --> 00:00:03.650
+Now imagine walking into it.
+
+00:00:03.870 --> 00:00:05.895
+AI must invent what is around the
+
+00:00:05.895 --> 00:00:07.620
+corner, and keep it the same
+
+00:00:07.620 --> 00:00:08.370
+later.
+
+00:00:09.200 --> 00:00:10.975
+Video models think in time:
+
+00:00:10.975 --> 00:00:12.700
+this frame, then the next.
+
+00:00:12.870 --> 00:00:14.665
+But a place does not care when you
+
+00:00:14.665 --> 00:00:15.510
+visit it.
+
+00:00:16.325 --> 00:00:18.375
+So this model sorts its views by
+
+00:00:18.375 --> 00:00:19.750
+where the camera was.
+
+00:00:20.005 --> 00:00:22.043
+Nearby views share details,
+
+00:00:22.043 --> 00:00:23.830
+even if you saw them long ago.
+
+00:00:24.045 --> 00:00:26.082
+A rough 3D sketch of the scene
+
+00:00:26.082 --> 00:00:27.990
+also helps to guide the drawing.
+
+00:00:28.750 --> 00:00:30.337
+It can explore a world from one
+
+00:00:30.337 --> 00:00:32.425
+photo, and fill in between a few
+
+00:00:32.425 --> 00:00:33.380
+photos.
+
+00:00:33.590 --> 00:00:35.615
+A faster version draws the world
+
+00:00:35.615 --> 00:00:36.600
+as you move.
+
+00:00:37.435 --> 00:00:38.710
+So a world is a map,
+
+00:00:38.710 --> 00:00:39.680
+not a movie.
+
+00:00:39.890 --> 00:00:41.628
+For now, nothing in it moves on
+
+00:00:41.628 --> 00:00:42.450
+its own.

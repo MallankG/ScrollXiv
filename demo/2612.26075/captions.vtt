@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.570
+Watching a live video,
+
+00:00:01.570 --> 00:00:03.345
+an AI has to do more than one
+
+00:00:03.345 --> 00:00:04.045
+thing.
+
+00:00:04.205 --> 00:00:05.605
+Remember what happened,
+
+00:00:05.605 --> 00:00:07.330
+and see what is happening now.
+
+00:00:08.155 --> 00:00:10.255
+Strangely, simple models that only
+
+00:00:10.255 --> 00:00:12.655
+see the last few frames do just as
+
+00:00:12.655 --> 00:00:14.290
+well as complex ones.
+
+00:00:14.495 --> 00:00:16.520
+Old frames help with memory,
+
+00:00:16.520 --> 00:00:17.545
+but they get in the way of the
+
+00:00:17.545 --> 00:00:18.390
+present.
+
+00:00:19.195 --> 00:00:20.695
+So the past is stored as short
+
+00:00:20.695 --> 00:00:21.695
+written notes,
+
+00:00:21.695 --> 00:00:22.880
+not pictures.
+
+00:00:23.110 --> 00:00:24.960
+One teacher knows the notes,
+
+00:00:24.960 --> 00:00:26.560
+and another looks only at recent
+
+00:00:26.560 --> 00:00:27.470
+frames.
+
+00:00:27.680 --> 00:00:29.330
+A single student learns from
+
+00:00:29.330 --> 00:00:31.080
+whichever fits the question.
+
+00:00:31.850 --> 00:00:33.738
+The student beat simple models,
+
+00:00:33.738 --> 00:00:34.800
+memory systems,
+
+00:00:34.800 --> 00:00:36.160
+and video agents.
+
+00:00:36.340 --> 00:00:37.840
+It scored about seventy five
+
+00:00:37.840 --> 00:00:40.265
+percent on one live video test,
+
+00:00:40.265 --> 00:00:42.250
+and about eighty three on another.
+
+00:00:43.075 --> 00:00:44.500
+So you do not need to keep every
+
+00:00:44.500 --> 00:00:45.388
+picture.
+
+00:00:45.388 --> 00:00:46.780
+Good notes will do.
+
+00:00:46.965 --> 00:00:48.728
+Of course, a short note can leave
+
+00:00:48.728 --> 00:00:50.210
+out a small detail.

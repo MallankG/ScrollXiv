@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:01.945
+A window pops up and covers the
+
+00:00:01.945 --> 00:00:03.100
+button you want.
+
+00:00:03.300 --> 00:00:04.587
+You close it first.
+
+00:00:04.587 --> 00:00:06.970
+Many AI agents just click anyway.
+
+00:00:07.760 --> 00:00:09.610
+This test has over three thousand
+
+00:00:09.610 --> 00:00:11.660
+screens from ninety seven real
+
+00:00:11.660 --> 00:00:12.430
+apps.
+
+00:00:12.675 --> 00:00:14.662
+Sometimes the button is missing.
+
+00:00:14.662 --> 00:00:16.025
+Sometimes it is blocked,
+
+00:00:16.025 --> 00:00:17.210
+or switched off.
+
+00:00:17.410 --> 00:00:19.380
+The right answer is to not click.
+
+00:00:20.190 --> 00:00:22.378
+Models made for clicking sometimes
+
+00:00:22.378 --> 00:00:23.860
+notice a missing button.
+
+00:00:24.035 --> 00:00:25.735
+But when it is blocked or off,
+
+00:00:25.735 --> 00:00:27.423
+they refuse at most two percent of
+
+00:00:27.423 --> 00:00:28.280
+the time.
+
+00:00:29.095 --> 00:00:30.607
+Here is the odd part.
+
+00:00:30.607 --> 00:00:32.295
+Ask the same model to judge its
+
+00:00:32.295 --> 00:00:34.307
+own click, and it often says:
+
+00:00:34.307 --> 00:00:35.430
+that is wrong.
+
+00:00:35.675 --> 00:00:37.250
+So let it check first.
+
+00:00:37.250 --> 00:00:39.013
+The average score jumps from about
+
+00:00:39.013 --> 00:00:40.990
+fifty six to seventy six.
+
+00:00:41.795 --> 00:00:43.908
+So a small pause before acting
+
+00:00:43.908 --> 00:00:45.290
+makes a big difference.
+
+00:00:45.470 --> 00:00:47.120
+It means an extra step for each
+
+00:00:47.120 --> 00:00:49.108
+click, but one wrong click can
+
+00:00:49.108 --> 00:00:50.610
+ruin the whole task.

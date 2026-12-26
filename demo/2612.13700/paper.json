@@ -1,0 +1,58 @@
+{
+ "id": "2612.13700",
+ "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+ "authors": [
+  "Mengting Chen",
+  "Zuan Gao",
+  "Taihang Hu",
+  "Yefeng Shen",
+  "Xingjian Wang",
+  "Zhao Wang",
+  "Zhengtao Wu",
+  "Hao Yan",
+  "Ge Wu",
+  "Hao Sun",
+  "Tao Liu",
+  "Yaqi Cai",
+  "Wei Li",
+  "Bo Zheng"
+ ],
+ "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content. Second, we design a multi-task training paradigm that benefits video virtual try-on with other related tasks (image try-on, general video editing, etc.). Third, to optimize interaction responses, we propose event-guided streaming reinforcement learning that explores forked rollouts near interaction events, and calculates rewards not only based on the current chunk but also considers future trajectories. We also introduce WearAct-Bench, a benchmark that measures garment fidelity, long-term consistency, and interaction correctness. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks. Project Page: https://taobaotmall-algorithmproducts.github.io/wearact/",
+ "published_at": "2026-12-08T00:00:00Z",
+ "summary": "We present WearAct, a streaming, high-quality, and interactive try-on framework. Experimental results show that WearAct achieves state-of-the-art performance on both public and our proposed benchmarks.",
+ "topics": [
+  "reinforcement-learning"
+ ],
+ "code_url": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+ "embedding": "9gQC/wMK/f3//wH6/AcHAgIB/gEC/AL9+fv/+gDmAv0HBPn9/gL5BPsI/PsE/gP++Qb7/AEDBAQJCAQBAgP4BgIF/wMFAgEHBQYCBQP8/f37+wX//f0FAAEA9wf+A/4CAAD9Nv0AAwcF+vwC/AP+/gb8/gcEBwP7AQQC+fj2Ag0C+wUA9wEAAAAB+gMEBgn4/AwCAfr6BAP4/wD8Bv78Aff2/wQA9wD//QAAAf0FAwXx/gcGCPcC//39Bf0IAwH5/wUF/vwA+P0GBP/+/wH7/AgD+gQC/wD9Bwj+A/7//tcEBAH9/gT8CgIKA/v9BAMCAvj9+gMA9AUEEQMB+wAE9PMDAQv5A/r4AAHzAAL4/fQAAvkGAPn7+wD//AH6A/wHAAb8Av36Cf0CBgD6AgT+CwT9/QMBBPkGAv7/9/4F/dv/Agr6AAf6Av//BgMDAgUIAAL8+wIT+gUA/vgG/fkBCAL+AAEF/wAE/wcBAwUFAPb/AAEE/wMD/f/9AQkB/v//",
+ "votes": 36,
+ "featured_at": "2026-12-09T00:00:00Z",
+ "comments": 2,
+ "stars": 709,
+ "similar": [
+  [
+   "2612.28590",
+   0.8258
+  ],
+  [
+   "2612.11333",
+   0.8221
+  ],
+  [
+   "2612.15683",
+   0.8118
+  ],
+  [
+   "2612.05000",
+   0.8078
+  ],
+  [
+   "2612.38500",
+   0.8065
+  ],
+  [
+   "2612.22396",
+   0.8041
+  ]
+ ]
+}

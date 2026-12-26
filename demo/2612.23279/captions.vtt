@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:02.130
+Fake voices keep getting better.
+
+00:00:02.310 --> 00:00:03.972
+And detectors that look perfect in
+
+00:00:03.972 --> 00:00:06.322
+the lab break down on new voices,
+
+00:00:06.322 --> 00:00:08.470
+languages and phone lines.
+
+00:00:09.275 --> 00:00:11.200
+So this team trained a detector on
+
+00:00:11.200 --> 00:00:12.630
+far more variety.
+
+00:00:12.830 --> 00:00:14.443
+Twenty six thousand hours of
+
+00:00:14.443 --> 00:00:17.070
+audio, from forty two collections.
+
+00:00:17.250 --> 00:00:19.220
+And more than forty languages.
+
+00:00:19.990 --> 00:00:21.965
+On fifteen public tests,
+
+00:00:21.965 --> 00:00:23.865
+the best released detector had an
+
+00:00:23.865 --> 00:00:25.415
+error rate of about sixteen
+
+00:00:25.415 --> 00:00:26.250
+percent.
+
+00:00:26.440 --> 00:00:27.665
+The new one gets about four
+
+00:00:27.665 --> 00:00:28.502
+percent.
+
+00:00:28.502 --> 00:00:30.320
+That is four times lower.
+
+00:00:31.070 --> 00:00:32.670
+They also trained more than eighty
+
+00:00:32.670 --> 00:00:34.150
+models to learn why.
+
+00:00:34.340 --> 00:00:35.590
+The part that listens first
+
+00:00:35.590 --> 00:00:36.790
+matters most,
+
+00:00:36.790 --> 00:00:38.410
+and data beats design.
+
+00:00:38.630 --> 00:00:40.055
+Adding noise while training is a
+
+00:00:40.055 --> 00:00:40.955
+must.
+
+00:00:40.955 --> 00:00:43.130
+Without it, errors rise by fifty
+
+00:00:43.130 --> 00:00:44.170
+nine percent.
+
+00:00:44.985 --> 00:00:46.448
+So the lesson is simple:
+
+00:00:46.448 --> 00:00:48.350
+train on the messy real world.
+
+00:00:48.530 --> 00:00:49.980
+It still struggles with voice
+
+00:00:49.980 --> 00:00:52.170
+generators it has never met.
+
+00:00:52.365 --> 00:00:53.940
+And with voices from commercial
+
+00:00:53.940 --> 00:00:54.980
+services.

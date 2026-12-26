@@ -1,0 +1,73 @@
+{
+ "id": "2612.26709",
+ "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+ "authors": [
+  "Yaqi Zhao",
+  "Zeyue Tian",
+  "Lin Wang",
+  "Mingzhe Zheng",
+  "Mengtian Li",
+  "Weijia Chen",
+  "Ziyu Wan",
+  "Qifeng Chen",
+  "Hongyu Liu"
+ ],
+ "abstract": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
+ "published_at": "2026-12-16T00:00:00Z",
+ "summary": "We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds.",
+ "topics": [
+  "agents"
+ ],
+ "code_url": "https://github.com/NoizAI/AuraWorld",
+ "embedding": "+f/+/QQC+AH+Awf9BAcDAfQBBfYI/gP69gb7/P/lAP0DBf78+f/4A/8DA/z++gT+9wD4+P0B/wEFDgL7AQL3CAcJ/v0CAv4BAwAGBAL/Avn7/vwA/gMDAgYB9wH//v8CAQD9NgX6BQII+PoA/QL6/gQCAvz9BAD9AgYI/QT2AA4FAQML/gQBAQAB/f4DC//+9gYEAv37/QX+AP8AAv/4A/0D/gv7+gD+AwL5AAEA/wPzBgIDBfwCB/73Af39AAEI/gYE/AMA+f4CBvz7A/0A/wQH9vwCA/wAAgQCAPz7A9v9//7+/QX6BgIE/wICA/4CBvgBAf8H9AX/FP0DAwAD/vUEAgz6APoA//70+/35//7/Af0F/vT5AQT+CAH++gAHAgT6B/z2Cv7/AgYAAPsBBgIG/wMA/fwEBQAE8vwC/t37BAb5AQgA/vwDAwQIBvwJAAgCAAUa/QYEA/gG/fv/CPz/BgECAAECAwYCAAX9//cE+/wE/AAD+AP7/Qf1CgP7",
+ "votes": 37,
+ "featured_at": "2026-12-17T00:00:00Z",
+ "comments": 2,
+ "stars": 354,
+ "similar": [
+  [
+   "2612.22951",
+   0.9087
+  ],
+  [
+   "2612.29238",
+   0.878
+  ],
+  [
+   "2612.07890",
+   0.8725
+  ],
+  [
+   "2610.14224",
+   0.872
+  ],
+  [
+   "2612.06392",
+   0.872
+  ],
+  [
+   "2612.17181",
+   0.868
+  ],
+  [
+   "2612.22396",
+   0.8665
+  ],
+  [
+   "2612.11844",
+   0.8631
+  ],
+  [
+   "2612.18226",
+   0.8575
+  ],
+  [
+   "2612.09618",
+   0.8559
+  ],
+  [
+   "2612.33998",
+   0.8553
+  ]
+ ]
+}

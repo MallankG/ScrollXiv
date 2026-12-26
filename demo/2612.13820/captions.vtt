@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:01.922
+Every heartbeat changes the colour
+
+00:00:01.922 --> 00:00:03.810
+of your skin a tiny bit.
+
+00:00:04.020 --> 00:00:04.833
+You cannot see it,
+
+00:00:04.833 --> 00:00:06.133
+but a camera can.
+
+00:00:06.133 --> 00:00:07.290
+Can AI?
+
+00:00:08.075 --> 00:00:09.925
+Researchers tested thirty one
+
+00:00:09.925 --> 00:00:12.340
+models that understand images.
+
+00:00:12.510 --> 00:00:14.035
+They read emotions and eye state
+
+00:00:14.035 --> 00:00:16.330
+well, and gaze only partly.
+
+00:00:16.500 --> 00:00:18.200
+But for pulse and breathing,
+
+00:00:18.200 --> 00:00:19.675
+their guesses did not match the
+
+00:00:19.675 --> 00:00:20.920
+real sensors.
+
+00:00:21.690 --> 00:00:23.740
+And bigger models were no better.
+
+00:00:23.740 --> 00:00:25.180
+So where does it go wrong?
+
+00:00:25.370 --> 00:00:27.360
+The pulse is there in the video.
+
+00:00:27.535 --> 00:00:29.210
+But the first layers wipe out
+
+00:00:29.210 --> 00:00:30.935
+small colour changes,
+
+00:00:30.935 --> 00:00:32.523
+and nothing compares one frame
+
+00:00:32.523 --> 00:00:33.560
+with the next.
+
+00:00:34.365 --> 00:00:36.228
+So they added simple extra steps
+
+00:00:36.228 --> 00:00:37.510
+to a small model.
+
+00:00:37.740 --> 00:00:39.640
+One averages the skin colour,
+
+00:00:39.640 --> 00:00:41.560
+and the other compares frames.
+
+00:00:42.375 --> 00:00:44.662
+So sometimes AI fails not because
+
+00:00:44.662 --> 00:00:45.850
+it cannot think,
+
+00:00:45.850 --> 00:00:47.520
+but because it cannot see.
+
+00:00:47.700 --> 00:00:49.037
+When the heart rate was given as
+
+00:00:49.037 --> 00:00:51.063
+text, some big models did
+
+00:00:51.063 --> 00:00:52.160
+understand it.

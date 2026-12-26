@@ -1,0 +1,93 @@
+{
+ "id": "2612.07395",
+ "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+ "authors": [
+  "Xunhao Lai",
+  "Vito Zhang",
+  "Yufeng Yang",
+  "Weiqi Xu",
+  "Xiaoyu He",
+  "Xiaolong Li",
+  "Yanxi Wu",
+  "Haichao Zhu",
+  "Qingliang Zhang",
+  "Da Chen",
+  "Zihang Ma",
+  "Xingyi Han",
+  "Yulong Ao",
+  "Songquan Zhu",
+  "Jinkai Hu",
+  "Zhaowu Pan",
+  "Zekun Li",
+  "Jiayao Li",
+  "Ziyao Ren",
+  "Simin Xiong",
+  "Jingkai Zhou",
+  "Haohai Sun",
+  "Pengyu Zhao"
+ ],
+ "abstract": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
+ "published_at": "2026-12-04T00:00:00Z",
+ "summary": "We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization.",
+ "topics": [
+  "efficiency"
+ ],
+ "embedding": "+gH8A/4C+v8J/v75BQYFAwABBfgD9v/4/QD++fzdBAMLAQD5/wD6AAAH+/8D9f38+//+/gECBQMFBgH7Awb3BAMBAvr/BgcHBgMEBAMFBf7+/Pv7AQD5AwH7/v4B+/sEBAf6MQUF/f0F+f8D+v4A+QgCBv8KAwAC+AQA+wX1/Q0AAAED+AII/wIBAQL7Bgr++A0B/P/2CQAC9/8CAwH5AfwB+w3+9gT//AED/wEI/wT0AP0DAfn////5BAH//PYE+gQB+wQE+PwEAPr/AP77/wAH/vj7//38AQj7Agn9+dv7AfwA+AkBDAUAAvn+/gT8BPr7BQUF+gQIE/79/P4E+wAAAQsH/gP3/AD0+QAHBf8HAPoG+QL5/vr+Af/1+v8DAf/+/vr9A/0EDAIL//kACgQE/gIGCQP/A/cB//oE/t8AAv4CAAv8/AD5CgYD/gEL/f///wQT+AT9/AEG///+Cvr7DQIICAYHAAH/Bf3//P4BAwAHAf8D/f8A/QH9AgP/",
+ "votes": 60,
+ "featured_at": "2026-12-07T00:00:00Z",
+ "comments": 3,
+ "similar": [
+  [
+   "2612.09934",
+   0.8647
+  ],
+  [
+   "2612.35527",
+   0.8591
+  ],
+  [
+   "2612.11484",
+   0.8577
+  ],
+  [
+   "2612.06330",
+   0.8386
+  ],
+  [
+   "2612.16349",
+   0.8314
+  ],
+  [
+   "2612.20844",
+   0.8276
+  ],
+  [
+   "2612.40502",
+   0.8265
+  ],
+  [
+   "2612.12933",
+   0.823
+  ],
+  [
+   "2612.13730",
+   0.8182
+  ],
+  [
+   "2612.33075",
+   0.8165
+  ],
+  [
+   "2309.06180",
+   0.8125
+  ],
+  [
+   "2612.20313",
+   0.8118
+  ],
+  [
+   "2612.10052",
+   0.8025
+  ]
+ ]
+}

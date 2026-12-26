@@ -1,0 +1,103 @@
+{
+ "id": "2612.29132",
+ "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+ "authors": [
+  "Yilong Xu",
+  "Zilin Wang",
+  "Hangyu Ran",
+  "Shuangjie Fan",
+  "Zhuang Yu",
+  "Minrui Xu",
+  "Jiaqi Yuan",
+  "Haochen Tan",
+  "Zhong-Zhi Li",
+  "Chang Shu",
+  "Zihao Zhou",
+  "Xiao Liang",
+  "Shiyu Ni",
+  "Jingzhe Zhu",
+  "Shijie Zhang",
+  "Qingqing Sun",
+  "Yinhong Liu",
+  "Zhijiang Guo"
+ ],
+ "abstract": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.",
+ "published_at": "2026-12-17T16:56:37Z",
+ "summary": "We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms.",
+ "topics": [
+  "theory",
+  "reinforcement-learning"
+ ],
+ "code_url": "https://github.com/LARK-AI-Lab/Recurva",
+ "embedding": "9/4C/f0F/gcI/Ab+CAcAAvYHAPgC+f///vv++fbfBfoKAwAD+gH7AP8HAf8B/wAB+QD59wAHBQYHDQEBAgXyAAUG+v3/CAQHBAEDCQICCwQB/Pz8AgD+/gwD/QAA/QAB/gD6MAIBAQEA9gL++//9/wX+/wYHBwEBAQMB/wD2/gz9AgL++gEB/v38/wH8CAP68Q8CA//4/AP/+PwB//v8Avz/+gn79/z8AAP//f8A//zz/QQDBfn/AwL/Afz8A/cAAAEF+QUG+wb+AgP8/P77/wML+fwCAfj//wH8AQAG/uD+Bv4C+AH/AgICAP4FCAL/BPf//gcM9wD+FPgCBwAG/fYGBg0AAf4A//30+f34+v0CAAD8+voA+v/+/wMA+f0M+gL+AgL9Cf3/A/39/P39Cf0FBQD/A/4DB/8C+wINB9oA/wb/BgQCAPz9CgULAwAH/wf+AQkW+gIA+/kG/v79Cv8EBf0BAQADAgYIBwD/+vsF/vwF/wf//Pv4/QX/CAP9",
+ "votes": 64,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 2,
+ "stars": 61,
+ "similar": [
+  [
+   "2612.25282",
+   0.9298
+  ],
+  [
+   "2612.39353",
+   0.908
+  ],
+  [
+   "2612.12838",
+   0.8973
+  ],
+  [
+   "2612.33075",
+   0.8959
+  ],
+  [
+   "2612.11567",
+   0.8895
+  ],
+  [
+   "2612.18769",
+   0.8881
+  ],
+  [
+   "2612.41450",
+   0.8842
+  ],
+  [
+   "2610.14224",
+   0.881
+  ],
+  [
+   "2612.37516",
+   0.8798
+  ],
+  [
+   "2611.09218",
+   0.8531
+  ],
+  [
+   "2612.21234",
+   0.8456
+  ],
+  [
+   "2612.21970",
+   0.8432
+  ],
+  [
+   "2612.24800",
+   0.8429
+  ],
+  [
+   "2612.10994",
+   0.8425
+  ],
+  [
+   "2612.29253",
+   0.8419
+  ],
+  [
+   "2605.23904",
+   0.8396
+  ]
+ ]
+}

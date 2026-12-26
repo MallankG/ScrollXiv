@@ -1,0 +1,96 @@
+{
+ "id": "2612.10994",
+ "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+ "authors": [
+  "Derek Li",
+  "Shaopeng Guo",
+  "Chen Zhong",
+  "Zhenhang Weng",
+  "Siyu Qi",
+  "Qianyi Sun",
+  "Kaiyang Guo",
+  "Longfei Li",
+  "Yingxue Zhang",
+  "Feng Wen"
+ ],
+ "abstract": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+ "published_at": "2026-12-07T12:52:03Z",
+ "summary": "We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
+ "topics": [
+  "agents",
+  "reinforcement-learning",
+  "language-models"
+ ],
+ "code_url": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
+ "embedding": "+P0DAPwC/v8EAQT9BAgAAvkDBfX/AAT7/QL7/P3kAQEBBQIE+f8CAfwG/Pn9/P///P7+8/8HBAAGBwT+AAbvBAUG+v39BQICAwMIBfkACPsF+f4B//z9AAkD+wUC/foDAQD7MwP+/QAAAQP9/QP7AAD7AQQCAwH/AgAEAgP5/wz/AwT//AD/BPr5+Ab9CAX88g0GA/35+gED/f8EBf72A/j//AsC9vz8BQT/APv8/wH2AQUCBvT/A///BP0CBf8EBAMB+QYDAQIACAP6+fwB+gkK+gD8+/v+BQYCAv0DA9v5/wADAAL9//0B/f8CBf4C//sDBQAE7/4CFPsF/wIF+vsFAgr7Af79AgDz9f74AgECAQUE+vT7+gL+BAcD/f8EAwX6BP/9BwD8BgP5Avz/BP0FAAP/Bf8GBwAC+wIHA9sBAgb9BAP9/vr8BAMJAP4QAQH//QYY+wj8+fkJ/QL/Cv0ACAQE//8BAAcCA///9PwD+v8B+wwE+/r3+gb8CwD/",
+ "votes": 62,
+ "featured_at": "2026-12-21T00:00:00Z",
+ "comments": 2,
+ "stars": 3,
+ "similar": [
+  [
+   "2610.14224",
+   0.868
+  ],
+  [
+   "2605.23904",
+   0.8607
+  ],
+  [
+   "2612.28863",
+   0.8605
+  ],
+  [
+   "2612.21970",
+   0.8578
+  ],
+  [
+   "2612.38896",
+   0.8564
+  ],
+  [
+   "2612.10884",
+   0.8488
+  ],
+  [
+   "2612.25282",
+   0.8483
+  ],
+  [
+   "2612.24235",
+   0.8479
+  ],
+  [
+   "2612.41368",
+   0.847
+  ],
+  [
+   "2612.18192",
+   0.8467
+  ],
+  [
+   "2612.13675",
+   0.8434
+  ],
+  [
+   "2611.09218",
+   0.8429
+  ],
+  [
+   "2612.29132",
+   0.8425
+  ],
+  [
+   "2612.37516",
+   0.8416
+  ],
+  [
+   "2612.12838",
+   0.8362
+  ],
+  [
+   "2612.17072",
+   0.835
+  ]
+ ]
+}

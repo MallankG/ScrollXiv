@@ -1,0 +1,80 @@
+{
+ "id": "2612.34577",
+ "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+ "authors": [
+  "Yuheng Liu",
+  "Yuelin Xin",
+  "Baihan Yang",
+  "Chen Wang",
+  "Xin Lin",
+  "Tiexin Li",
+  "Xinke Li"
+ ],
+ "abstract": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We review every scene manually before release. Each Blender project preserves the camera trajectory alongside the geometry, materials, and lighting. Users can edit individual objects, add joints and physical properties, and render the resulting changes from the original viewpoints.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments.",
+ "topics": [
+  "3d",
+  "vision"
+ ],
+ "code_url": "https://github.com/lllab-org/llscenes",
+ "embedding": "/gEFAQ0D9f7+AwD2AwcD+f8FAwIE+gX7+Aj+/fzk//8BBP7+/gIAAv8E+vn//AX9//3/9v7/BAQFBQT9Awb2BggFAP8KAP3/AwAF/Pv9+/v+//wCAAcE/v4D+P7+BPj9BQAHOf4BBwYC/fsA+wj8/v8B/fwEBQD5/wsBAAD3AQ0FBQMN/AIG/gP+/gL9Agf//AYACvb7AgkC/QL+Avv6Av8B/gn68gQBAgT8AfwCAwXu/QcFAvz+BP/3/gIABQH//QYAAPwB+/8KAf0DAP4CAAAI9/sC/AEBBQD8APz5/Nv+BP8D/P//CP8D/wIBAgL9/vT9+QL69wQBGv4A//0B+v0EBQz/+f7+/wH2+v/5BwD//fsC//gD/AIBA/75/vkHAAD0Bv39BQMCBgUICQD+BgH8BQUDAPwABP0D+P0GAt74AAj8AAP+CPv7/gQFA/4K/AcA/QUT+QAH+fwCA/cABv3/CwIFAf4C/AgABAEFA///+gD9/AH+AwL4BgL4Bvz/",
+ "votes": 45,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 2,
+ "stars": 35,
+ "similar": [
+  [
+   "2612.17181",
+   0.8572
+  ],
+  [
+   "2612.34622",
+   0.8467
+  ],
+  [
+   "2612.36757",
+   0.8463
+  ],
+  [
+   "2612.39800",
+   0.8398
+  ],
+  [
+   "2612.14607",
+   0.8398
+  ],
+  [
+   "2612.10888",
+   0.8393
+  ],
+  [
+   "2612.11712",
+   0.8375
+  ],
+  [
+   "2612.07585",
+   0.8358
+  ],
+  [
+   "2612.39578",
+   0.8356
+  ],
+  [
+   "2612.01299",
+   0.8352
+  ],
+  [
+   "2612.30758",
+   0.8348
+  ],
+  [
+   "2612.10899",
+   0.8323
+  ],
+  [
+   "2612.10935",
+   0.8323
+  ]
+ ]
+}

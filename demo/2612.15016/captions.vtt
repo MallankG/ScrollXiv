@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.020 --> 00:00:01.532
+Picture a group walk where
+
+00:00:01.532 --> 00:00:03.045
+everyone waits for the slowest
+
+00:00:03.045 --> 00:00:04.730
+person at every corner.
+
+00:00:04.920 --> 00:00:06.845
+Graphics chips often train AI like
+
+00:00:06.845 --> 00:00:07.545
+that.
+
+00:00:08.300 --> 00:00:10.200
+Many users want their own version
+
+00:00:10.200 --> 00:00:11.670
+of one shared model.
+
+00:00:11.860 --> 00:00:13.910
+The shared part stays frozen,
+
+00:00:13.910 --> 00:00:15.660
+and each user trains a small add
+
+00:00:15.660 --> 00:00:16.360
+on.
+
+00:00:16.525 --> 00:00:18.113
+Since the add ons do not depend on
+
+00:00:18.113 --> 00:00:20.030
+each other, why wait at all?
+
+00:00:20.855 --> 00:00:22.380
+So any free chip takes the next
+
+00:00:22.380 --> 00:00:24.170
+job, from any user.
+
+00:00:24.350 --> 00:00:26.100
+It drops the result in ordinary
+
+00:00:26.100 --> 00:00:28.010
+memory, and moves on.
+
+00:00:28.200 --> 00:00:29.925
+The main processor does the final
+
+00:00:29.925 --> 00:00:31.980
+update, at its own pace.
+
+00:00:32.735 --> 00:00:34.973
+With many users and small jobs,
+
+00:00:34.973 --> 00:00:36.935
+it ran up to about five point six
+
+00:00:36.935 --> 00:00:38.160
+times faster.
+
+00:00:38.360 --> 00:00:39.798
+With just one user,
+
+00:00:39.798 --> 00:00:41.730
+it was about the same as before.
+
+00:00:42.545 --> 00:00:44.420
+So sometimes the fastest way to
+
+00:00:44.420 --> 00:00:46.770
+work together is to work apart.
+
+00:00:46.950 --> 00:00:48.725
+The big gains only show up when
+
+00:00:48.725 --> 00:00:50.450
+many jobs come in at once.

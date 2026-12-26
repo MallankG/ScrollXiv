@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.020 --> 00:00:00.795
+From a plane,
+
+00:00:00.795 --> 00:00:02.020
+you see roofs.
+
+00:00:02.020 --> 00:00:03.120
+You do not see what the tall
+
+00:00:03.120 --> 00:00:04.270
+buildings hide.
+
+00:00:04.525 --> 00:00:05.750
+Still, you could make a good
+
+00:00:05.750 --> 00:00:07.250
+guess, because you know what
+
+00:00:07.250 --> 00:00:08.510
+cities look like.
+
+00:00:09.330 --> 00:00:11.405
+Most methods need many photos,
+
+00:00:11.405 --> 00:00:13.017
+and start all over for each new
+
+00:00:13.017 --> 00:00:13.720
+city.
+
+00:00:13.945 --> 00:00:15.483
+This one has already learned what
+
+00:00:15.483 --> 00:00:16.760
+cities look like.
+
+00:00:17.530 --> 00:00:19.420
+It trains with a guessing game.
+
+00:00:19.620 --> 00:00:21.682
+Take a city made of small blocks,
+
+00:00:21.682 --> 00:00:23.770
+hide some, and ask the model to
+
+00:00:23.770 --> 00:00:24.720
+fill them in.
+
+00:00:24.960 --> 00:00:26.460
+Later it does the same for the
+
+00:00:26.460 --> 00:00:28.080
+parts the camera missed.
+
+00:00:28.840 --> 00:00:30.203
+They tested it on three new
+
+00:00:30.203 --> 00:00:32.690
+cities, with very few photos.
+
+00:00:32.890 --> 00:00:34.265
+Compared with the best other
+
+00:00:34.265 --> 00:00:35.865
+method in each city,
+
+00:00:35.865 --> 00:00:37.465
+the shape error fell by between
+
+00:00:37.465 --> 00:00:39.990
+twenty six and sixty six percent.
+
+00:00:40.805 --> 00:00:42.343
+So experience helps you see what
+
+00:00:42.343 --> 00:00:43.230
+is hidden.
+
+00:00:43.410 --> 00:00:44.160
+But remember,
+
+00:00:44.160 --> 00:00:46.310
+the hidden parts are good guesses.
+
+00:00:46.310 --> 00:00:47.750
+They are not measurements.

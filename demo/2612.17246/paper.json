@@ -1,0 +1,75 @@
+{
+ "id": "2612.17246",
+ "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+ "authors": [
+  "Fei Shen",
+  "Linrui Xu",
+  "Chuancheng Shi",
+  "Chenhang Cui",
+  "Yixin Xiang",
+  "Yue Feng",
+  "Shuyi Miao",
+  "Jian Yu",
+  "Xiaohao Liu",
+  "Jinhe Bi",
+  "Pengyang Shao",
+  "Yanpeng Sun",
+  "Xiaobo Xia",
+  "Tat-Seng Chua"
+ ],
+ "abstract": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to dark knowledge in distillation, and compare studies by content, internal carrier, method, and supporting evidence. Behavioral comparisons reveal when answers change, but attributing a change to knowledge access requires accounting for the evidence each condition provides. Probes can recover information absent from an answer, while targeted interventions on components and computational paths test whether the model uses it to reach a decision. When performance improves, we must also ask where the information comes from. A prompt may cue prior knowledge, a supervised readout may learn part of the task, and a donor model may supply an item-specific clue. We therefore assess reuse by asking how recipients perform on new inputs, whether they still need the donor at inference, and which original capabilities they retain. We also review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs. Open questions include how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation from new learning, and trace changes across architectures and updates. For scientific discovery, world models, and agents, the question is whether inferred regularities withstand independent tests, guide prediction and action in new settings, and can be revised in light of counterexamples.",
+ "published_at": "2026-12-10T00:00:00Z",
+ "summary": "We review how studies measure accessibility and stability, use internal signals to assess answer reliability and model capabilities, and weigh gains against computational costs.",
+ "topics": [
+  "agents",
+  "safety"
+ ],
+ "code_url": "https://github.com/muzishen/Awesome-Latent-Knowledge",
+ "embedding": "AgL9BAkDAP8FAQL/BAQFBPb+Bv4B9gYD/QL7+/7jAgEEBAEB+/4DBgMEBP76/gMA+Pj+8/4DBgcGBf0ECQPuBwQG+P/+AQECBAIIB/7+BfcFAP77/P37/QP//wL9///8BAL8N/8A/QIA/vz7Agj9BAD/BAAAAgH8/AYC/AD1+w0A/gP/+QIDAQAB/AL/CAX88BAIAf7+AQcA+gMB/fr9+gIA+wQAAfz8/fsH/AAA/f7y/wAFA/YBCPr+Av4AAwEE/wL9/wEF+v77Bfr+/AQBAAkA+wD+AAX9CQD+/wL9Adr7AgMF/Qb9AgL9AvsCAfoFA/oB/AEI8QADFP/6+/4J+/gI+gP9/v0B/P0C9gYA/fwHAgIAAPj5+wL9AwEB+vYI+/z7BP3/DP0CBQAI/fgFEPsFAQb8BfsKBv//+fYCAOEFBgf+AwX9AgD7BQQB/QEJ+gT5AQYV+wP+BPgH/gYBCgEABf4DAv0G/QYBBAIE+Pn8/f0BAgT8A//9+/sBBwj9",
+ "votes": 96,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 2,
+ "stars": 25,
+ "similar": [
+  [
+   "2612.29446",
+   0.841
+  ],
+  [
+   "2612.03355",
+   0.831
+  ],
+  [
+   "2612.24625",
+   0.8288
+  ],
+  [
+   "2612.28290",
+   0.8283
+  ],
+  [
+   "2612.38888",
+   0.8229
+  ],
+  [
+   "2612.40097",
+   0.8222
+  ],
+  [
+   "2612.18226",
+   0.8219
+  ],
+  [
+   "2612.10884",
+   0.8158
+  ],
+  [
+   "2612.29491",
+   0.813
+  ],
+  [
+   "2612.12272",
+   0.8127
+  ]
+ ]
+}

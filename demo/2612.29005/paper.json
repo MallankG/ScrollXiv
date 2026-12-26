@@ -1,0 +1,80 @@
+{
+ "id": "2612.29005",
+ "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+ "authors": [
+  "Junjie Chen",
+  "Yanbin Hao",
+  "Pengyu Liu",
+  "Meng Wang"
+ ],
+ "abstract": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.",
+ "published_at": "2026-12-17T15:58:28Z",
+ "summary": "We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams.",
+ "topics": [
+  "agents"
+ ],
+ "code_url": "https://github.com/CoderChen01/agentic-behavioral-perception",
+ "embedding": "+gn9/AMEBf8I+gn8Bf8GA/wA+v7/+AYE+gP7+PvqCQQJAf//+f3/Af7+BPr1/AP+9/n5+QIH/wYLCAIABAP2CAAE+f4AAAABBfwLBf/+B/8BAfz8//sC+PwC9QX9+/sD///8NP8DA/8D+f/6/An9/wL/BQEGAAf8/gQE+gHzAg0A+ggHAgYDA////wD/AAf99w4G/PkGAAX+A//5Bfv6Bv76AQcC9fv8AfoB/v0A+QT4Av3/A/v9CPr8AfsEAQT+AgL8AwQA8gMBBPr8A/0C/wsD/gH/Afv+AwP7AfsHBN/8BP4C/AYADgn9AvoBBggABv0A/gAC8gUCEwX+BPwH+fUFBgn5Avj7/AL2+/z/AP0CBgAI+fX6//38Bf4B//YI/AD7/wT5DfwCAwAB/fb9DQAF+gX+AP8PAwMD+vgGAuD+AgP7CwX/+f36BQQGAgEN/gX9//4T/gL+AfcB+vkABPz+Av7/AwEF/wn+CQIEAP4DAPsDBQQA/wD+/AL/DAT9",
+ "votes": 44,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 2,
+ "stars": 54,
+ "similar": [
+  [
+   "2612.11333",
+   0.8434
+  ],
+  [
+   "2612.32047",
+   0.84
+  ],
+  [
+   "2612.11004",
+   0.838
+  ],
+  [
+   "2612.03355",
+   0.8243
+  ],
+  [
+   "2612.35593",
+   0.8189
+  ],
+  [
+   "2612.26190",
+   0.8181
+  ],
+  [
+   "2612.10424",
+   0.8153
+  ],
+  [
+   "2612.13684",
+   0.811
+  ],
+  [
+   "2612.29446",
+   0.8109
+  ],
+  [
+   "2612.22396",
+   0.8074
+  ],
+  [
+   "2611.39809",
+   0.8068
+  ],
+  [
+   "2612.11568",
+   0.8055
+  ],
+  [
+   "2612.30173",
+   0.8031
+  ],
+  [
+   "2612.23105",
+   0.8031
+  ]
+ ]
+}

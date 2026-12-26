@@ -1,0 +1,52 @@
+{
+ "id": "2612.13820",
+ "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+ "authors": [
+  "Yifei Li",
+  "Juncheng Yan",
+  "Naichuan Zheng",
+  "Jack Tang",
+  "Peiyu Wang",
+  "Mingyu Zhang",
+  "Yiru Zhang",
+  "Wenrui Liang",
+  "Sicheng Dai",
+  "Yuntao Wang",
+  "Yuanchun Shi"
+ ],
+ "abstract": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals. Across 31 VLMs, emotion and eye state are recognized well above chance and gaze partly, but physiological estimates do not follow the contact sensors (r leq 0.17), regardless of model size or thinking mode. States follow the same split: driver attention, which depends on gaze, is judged above chance in nearly every run, while recent exercise, which depends on heart rate, is recognized in almost none. Given the measured heart rate as text, three large VLMs do recognize recent exercise, so the failure lies in perception. The pulse and breathing are present in the input frames but are lost in the visual encoder, whose early layers suppress the small color change of the pulse, and no component before the language model compares neighboring frames. PsyPhys-VLM adds skin-color averaging and frame comparison alongside the encoder of a 2B VLM. On held-out datasets, it outperforms every evaluated VLM on heart rate (4.9 bpm mean error) and respiration, and it recognizes recent exercise from its own readings at 60.9% balanced accuracy, compared with at most 52.7% for the VLMs.",
+ "published_at": "2026-12-08T00:00:00Z",
+ "summary": "We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and physiological signals, with physiological labels from contact sensors, and three states that depend on these signals.",
+ "topics": [
+  "language-models",
+  "vision"
+ ],
+ "code_url": "https://github.com/FacePhys/PsyPhys-Bench",
+ "embedding": "+gP/BAQIA/4F/wL6/AcFAQL//gID/AcE+gAB//zmCAAJB/sA+wX8Bvv8AP8D/PsA+/wA/gEI/wIJBgP7AwbxAgAA+/0B/v4DBv8A/wT7BQEEAvr8AwAA/v8A8/v7Avn/AAP8N/0CAAIG+v75/AX//gABBQUGAAT8+gAE9AL4BBAJ/w0B+voA/gYFAQIIAAv59BABAPgEBAj9AQD/Afz6Af/7/QUC/vn6AfkB/gQA/Qf4AfwEAPn/AP7///oAA/78+wL9/v0B9wH/AgD/BQD+/wgA/f0CAfr8Awb7Af39/dr/A/0H/gQBDgIDAfgACQgC/vb+AgP/9gQAEQH/AvcA+fYI/wgCAf/3AAL89f4E/PcAA/wH+/r59fr2BP4AAvoG//79B//8Df/9DQMAAf0CCAT/AAX7B/8C//4DAfgF/90ABAP//gb+/Pr7BAoG+wMJ/AoC/wMS+AADA/gGAP8BCAb6A/0AAQIM/Qj5BQQD//8AAQAFAQcBA/kC+QH8AAP8",
+ "votes": 72,
+ "featured_at": "2026-12-10T00:00:00Z",
+ "comments": 5,
+ "stars": 38,
+ "similar": [
+  [
+   "2612.32047",
+   0.8339
+  ],
+  [
+   "2612.15336",
+   0.8297
+  ],
+  [
+   "2612.35524",
+   0.8161
+  ],
+  [
+   "2612.23105",
+   0.8089
+  ],
+  [
+   "2506.01844",
+   0.8012
+  ]
+ ]
+}

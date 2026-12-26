@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:01.998
+A live translator listens and
+
+00:00:01.998 --> 00:00:03.550
+speaks at the same time.
+
+00:00:03.765 --> 00:00:05.578
+Too early, and you guess wrong.
+
+00:00:05.578 --> 00:00:07.740
+Too late, and everyone is waiting.
+
+00:00:08.520 --> 00:00:09.220
+At each step,
+
+00:00:09.220 --> 00:00:10.995
+this model makes one choice:
+
+00:00:10.995 --> 00:00:12.350
+wait, or speak.
+
+00:00:12.550 --> 00:00:13.775
+And once it speaks,
+
+00:00:13.775 --> 00:00:15.590
+it cannot take the words back.
+
+00:00:16.360 --> 00:00:18.010
+It practises by trying to speak a
+
+00:00:18.010 --> 00:00:19.147
+little earlier,
+
+00:00:19.147 --> 00:00:20.330
+or a little later.
+
+00:00:20.520 --> 00:00:22.332
+Good quality comes first.
+
+00:00:22.332 --> 00:00:23.408
+Among good answers,
+
+00:00:23.408 --> 00:00:24.920
+the quicker one wins.
+
+00:00:25.120 --> 00:00:26.470
+That stops it from cheating by
+
+00:00:26.470 --> 00:00:28.170
+being fast and wrong.
+
+00:00:28.940 --> 00:00:30.727
+From English to Chinese,
+
+00:00:30.727 --> 00:00:32.640
+it scored about eighty seven while
+
+00:00:32.640 --> 00:00:34.165
+hearing four and a half words at a
+
+00:00:34.165 --> 00:00:34.940
+time.
+
+00:00:35.130 --> 00:00:37.080
+With under three words at a time,
+
+00:00:37.080 --> 00:00:38.680
+the score dropped only by about
+
+00:00:38.680 --> 00:00:39.380
+one.
+
+00:00:40.195 --> 00:00:41.745
+So a good interpreter knows the
+
+00:00:41.745 --> 00:00:43.745
+language, and also knows when to
+
+00:00:43.745 --> 00:00:44.540
+speak.
+
+00:00:44.765 --> 00:00:46.765
+This model translates text,
+
+00:00:46.765 --> 00:00:48.340
+so a full voice system needs more
+
+00:00:48.340 --> 00:00:49.150
+parts.

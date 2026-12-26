@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.315
+Before a hard shot,
+
+00:00:01.315 --> 00:00:03.170
+a player pictures it first.
+
+00:00:03.360 --> 00:00:05.610
+For robots, real mistakes are slow
+
+00:00:05.610 --> 00:00:07.460
+and costly, so that would help a
+
+00:00:07.460 --> 00:00:08.180
+lot.
+
+00:00:08.950 --> 00:00:10.650
+The robot looks at the scene,
+
+00:00:10.650 --> 00:00:12.525
+and an AI writes code to rebuild
+
+00:00:12.525 --> 00:00:13.225
+it.
+
+00:00:13.260 --> 00:00:15.010
+It then tries different ideas in
+
+00:00:15.010 --> 00:00:16.635
+there, and keeps notes on what
+
+00:00:16.635 --> 00:00:17.450
+happened.
+
+00:00:17.640 --> 00:00:19.640
+The real robot reads those notes
+
+00:00:19.640 --> 00:00:20.800
+before it acts.
+
+00:00:21.580 --> 00:00:23.117
+A physics engine works out how
+
+00:00:23.117 --> 00:00:24.630
+things move and fall.
+
+00:00:24.810 --> 00:00:26.423
+Then a video model makes it look
+
+00:00:26.423 --> 00:00:27.285
+real.
+
+00:00:27.285 --> 00:00:28.698
+It learned from almost four
+
+00:00:28.698 --> 00:00:30.490
+thousand paired examples.
+
+00:00:31.260 --> 00:00:32.960
+On four real tasks,
+
+00:00:32.960 --> 00:00:34.485
+the notes cut the number of steps
+
+00:00:34.485 --> 00:00:36.090
+by sixty two percent.
+
+00:00:36.260 --> 00:00:37.885
+And the robot spent about forty
+
+00:00:37.885 --> 00:00:39.510
+percent less time moving.
+
+00:00:40.350 --> 00:00:42.150
+So a little practice in the head
+
+00:00:42.150 --> 00:00:43.475
+saves a lot of trouble in the
+
+00:00:43.475 --> 00:00:44.280
+hand.
+
+00:00:44.450 --> 00:00:45.820
+But it was only tried on four
+
+00:00:45.820 --> 00:00:46.760
+tasks.

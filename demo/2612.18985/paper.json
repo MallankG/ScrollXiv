@@ -1,0 +1,76 @@
+{
+ "id": "2612.18985",
+ "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+ "authors": [
+  "Weiyang Jin",
+  "Haoyu Wu",
+  "Songchun Zhang",
+  "Jun-hao Zhuang",
+  "Yaowei Li",
+  "Zihan Su",
+  "Yuming Li",
+  "Haoran Li",
+  "Xinyu Lian",
+  "Xiaoxiao Ma",
+  "Sihan Xu",
+  "Shuai Liu",
+  "Haoyang Huang",
+  "Zeyue Xue",
+  "Nan Duan",
+  "Xihui Liu"
+ ],
+ "abstract": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+ "published_at": "2026-12-11T00:00:00Z",
+ "summary": "We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms.",
+ "topics": [
+  "robotics"
+ ],
+ "code_url": "https://github.com/WayneJin0918/Echo-RoboWorld",
+ "embedding": "+v8BAAIIAQT9AwT8AgkB//cGAP0C+wj8+QL8+v/jAPcK/wAE+gT6BP8DAQD9/QT7+v/69gAAAgMECQb9/wX1BQAH+AD//v4ACAQAAAL8//v+//7//gMA/wAD9ggB//4CBwL8NQP/BQEG+v4D/wUC/QQBBAEEBQf6BQMF+PzzCA8E+wEB+gIEAgb/BAEFBv8A9Q4BAfoBAgsA//4CAfn6APj++gYB9v/8/QL8+wIB/gDxAv8DBPcEAQAC/QMCAwMD/wkD/QP8+f/8/v/7AAD/AgcH9foBAPv9/AL8//4CBNoB/wMF+QP+Df4D+/v/AgMABPYE/QL/9Ab9FP4B/wIF+vwH/Qz8AP36/QL0+vz6Bv0AAQED+PQCAQD7Cf8A/f4H+wX6AgP7CgoHCgICAPYACAQAAAf+BfkCAf8C9P8FBuL8AAf8/gf5AAL6BwgL/QEJ/wUA/gcR+QH9/vMH+f0BA/79CgEE/QH/Agr/BAED/PcB/vwD/gEEBP/4/AX+CAL3",
+ "votes": 39,
+ "featured_at": "2026-12-14T00:00:00Z",
+ "comments": 2,
+ "stars": 24,
+ "similar": [
+  [
+   "2612.12528",
+   0.8945
+  ],
+  [
+   "2612.00978",
+   0.8906
+  ],
+  [
+   "2612.07966",
+   0.89
+  ],
+  [
+   "2612.28590",
+   0.8892
+  ],
+  [
+   "2612.40964",
+   0.8891
+  ],
+  [
+   "2612.28983",
+   0.888
+  ],
+  [
+   "2612.29037",
+   0.8856
+  ],
+  [
+   "2612.34071",
+   0.8847
+  ],
+  [
+   "2612.36781",
+   0.8845
+  ],
+  [
+   "2612.23913",
+   0.8837
+  ]
+ ]
+}

@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.070 --> 00:00:01.095
+Walk through a building with a
+
+00:00:01.095 --> 00:00:03.057
+camera, and you slowly learn its
+
+00:00:03.057 --> 00:00:03.760
+shape.
+
+00:00:03.975 --> 00:00:05.525
+A robot has to do the same,
+
+00:00:05.525 --> 00:00:07.790
+live, one frame at a time.
+
+00:00:08.570 --> 00:00:09.745
+Keep every frame,
+
+00:00:09.745 --> 00:00:11.540
+and memory soon runs out.
+
+00:00:11.745 --> 00:00:12.895
+Forget too much,
+
+00:00:12.895 --> 00:00:14.507
+and small mistakes pile up until
+
+00:00:14.507 --> 00:00:15.710
+the map bends.
+
+00:00:16.525 --> 00:00:18.775
+Delta3R keeps a notebook that
+
+00:00:18.775 --> 00:00:19.920
+never grows.
+
+00:00:20.110 --> 00:00:21.435
+For each new frame,
+
+00:00:21.435 --> 00:00:23.060
+it decides how strongly to write
+
+00:00:23.060 --> 00:00:23.980
+each part.
+
+00:00:24.160 --> 00:00:25.885
+It also looks back at a few recent
+
+00:00:25.885 --> 00:00:28.320
+frames, to keep details sharp.
+
+00:00:29.080 --> 00:00:30.605
+They tested it on one hundred
+
+00:00:30.605 --> 00:00:32.000
+nineteen scenes.
+
+00:00:32.245 --> 00:00:33.958
+Depth, meaning how far away things
+
+00:00:33.958 --> 00:00:35.720
+are, improved the most,
+
+00:00:35.720 --> 00:00:37.320
+by almost ten points.
+
+00:00:38.145 --> 00:00:39.570
+So you do not need to remember
+
+00:00:39.570 --> 00:00:40.557
+everything.
+
+00:00:40.557 --> 00:00:42.380
+You need to update wisely.
+
+00:00:42.560 --> 00:00:44.310
+It led on most measures,
+
+00:00:44.310 --> 00:00:45.660
+but not on all of them.

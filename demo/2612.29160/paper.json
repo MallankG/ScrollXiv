@@ -1,0 +1,39 @@
+{
+ "id": "2612.29160",
+ "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+ "authors": [
+  "Zhixuan Liu",
+  "Ziyue Xu",
+  "Yixing Zhang",
+  "Zhuoyu Wu",
+  "Yufan Deng",
+  "Ruiyang Si",
+  "Kewei Zhang",
+  "Zhen Dong",
+  "Yuqi Su",
+  "Daquan Zhou"
+ ],
+ "abstract": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
+ "published_at": "2026-12-17T17:08:15Z",
+ "summary": "We introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution.",
+ "topics": [
+  "efficiency",
+  "safety"
+ ],
+ "code_url": "https://github.com/DAGroup-PKU/ESPA",
+ "embedding": "+/7/+v7+AwEE/wP7CQEE/vn/Bf0G+Pv/9AP9+vvnAP0HBAT+/v7/A/0F+gUFAAIG+P4EAfsGBgEICwP8/wf1DgID/PgC/gILAQMGCf8E/wEAAAEE/AH+AAX39QED/v8DAAf1MQYC/fv/+Pz8+gEBAP8CBwUMAQH/+wQBA/30/Q36AP8B+AQGBvz+Bv73Bgf9/AsLBPn1BAcC/AIDBQD6/f8C/gr97f8DBP8E/P0G/PzwAP4F+PgAAP34Bf7+APgF/AIB/P8I/f4GCf3//vr3AwQDAQAA/f7+AQMJ/AL+AeD8/QD/9wT7BwAA+vwLAQYABff/AQIB9AQFFfz9AfwE+vUEBAf7A/74AAL1+Pj+A/sDA/8D/f75AgX7A/38+vsE9/z9Av7+C/wECgIN/Pj8CAAI/gMACwEDAAAC+/sDAd39+Aj8Bgb9+gL8CAcGBf0I/AH7BgET/QALBvsG/fr6Bf8BAQACBQIH/gP//wP9+/0CCPsBAQYH/wL9+QIHBAH+",
+ "votes": 71,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 3,
+ "stars": 39,
+ "similar": [
+  [
+   "2612.36899",
+   0.8659
+  ],
+  [
+   "2612.06285",
+   0.8024
+  ]
+ ]
+}

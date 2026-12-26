@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.455
+Before you pour water,
+
+00:00:01.455 --> 00:00:02.705
+you can already picture the cup
+
+00:00:02.705 --> 00:00:03.580
+tilting.
+
+00:00:03.815 --> 00:00:05.190
+This robot does something like
+
+00:00:05.190 --> 00:00:05.920
+that.
+
+00:00:06.690 --> 00:00:08.477
+It takes one look at the scene,
+
+00:00:08.477 --> 00:00:10.160
+and reads the instruction.
+
+00:00:10.385 --> 00:00:12.372
+Then it imagines how every point
+
+00:00:12.372 --> 00:00:13.547
+in the scene will move through
+
+00:00:13.547 --> 00:00:15.635
+space, like a short film in its
+
+00:00:15.635 --> 00:00:16.335
+head.
+
+00:00:16.490 --> 00:00:18.040
+From that, it works out the whole
+
+00:00:18.040 --> 00:00:19.250
+path of the hand.
+
+00:00:20.040 --> 00:00:21.465
+They compared different ways to
+
+00:00:21.465 --> 00:00:22.320
+train it.
+
+00:00:22.545 --> 00:00:24.483
+Learning only the action worked
+
+00:00:24.483 --> 00:00:26.670
+twenty five percent of the time.
+
+00:00:26.670 --> 00:00:28.095
+Learning motion and action
+
+00:00:28.095 --> 00:00:30.045
+together reached ninety five
+
+00:00:30.045 --> 00:00:30.890
+percent.
+
+00:00:31.650 --> 00:00:33.525
+It trained only on scenes made by
+
+00:00:33.525 --> 00:00:34.410
+computer.
+
+00:00:34.665 --> 00:00:36.740
+Still, it worked on real tasks,
+
+00:00:36.740 --> 00:00:37.440
+with clutter,
+
+00:00:37.440 --> 00:00:38.290
+hidden objects,
+
+00:00:38.290 --> 00:00:39.560
+and even pouring.
+
+00:00:40.385 --> 00:00:42.010
+So a good imagination makes a
+
+00:00:42.010 --> 00:00:43.140
+better hand.
+
+00:00:43.350 --> 00:00:44.650
+With ten examples,
+
+00:00:44.650 --> 00:00:46.510
+it can also learn a new task.

@@ -1,0 +1,69 @@
+{
+ "id": "2611.38678",
+ "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+ "authors": [
+  "Jingyang Ou",
+  "Ziheng Chen",
+  "Hongzhou Zhu",
+  "Liangyu Yuan",
+  "Yicheng Ji",
+  "Wenbo Su",
+  "Bo Zheng",
+  "Chongxuan Li"
+ ],
+ "abstract": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students. This gap is commonly attributed to the teacher's own poor sampling: errors accumulate over multi-step autoregressive generation and are thought to propagate from the teacher to the student. We challenge this belief with a simple observation: in DMD, the causal teacher never generates videos itself; it only scores student rollouts. Whereas sampling on clean context accumulates errors, scoring does not have to: such error propagation can be substantially mitigated if the teacher avoids scoring student rollouts under a clean yet drifted context. Motivated by this insight, we propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated. Built on Wan2.2-5B, our few-step CSF student outperforms strictly matched distillation baselines with either bidirectional or causal teachers, and surpasses its own multi-step teacher. In minute-long generation, its advantage widens further, and it even matches or exceeds substantially larger world models.",
+ "published_at": "2026-11-28T00:00:00Z",
+ "summary": "We propose Causal Self Forcing (CSF), which lets a Diffusion-Forcing (DF) teacher score on-policy student rollouts under a heavily noised history context, where rollout errors are largely masked rather than propagated.",
+ "topics": [
+  "efficiency",
+  "generative-media"
+ ],
+ "code_url": "https://github.com/ML-GSAI/Causal-Self-Forcing",
+ "embedding": "/QH9+QcH+gAG/Af+/wj+BPcB//4D/AX9AwAC+f7gBfwBA/79+gD7Af0FAfr+/f4A9//4/f4E/QUDCAIBBAPqBAMHAgb8BPwDAwYEAgMCAPcD/gP+AfkB+AQA+AICAP4ABgMANwH9AwMJ//3+/AMA/AX9A/cFAQb8BAYH9gD0AQ4E+f4A+Qb++v8CAAEBCAL38xAECf4ABAj6/wQDAAD7/vf7/gQD//4FAP8B/gIBBP/3AP8GAfoACQEDAPwEAv4A+gP//wf//Pz6A/7+/gUAAgcB//wAAvsACQX+BP4BBNr6/gAE/AMABQj/BAABBf39Bff/+PsE+Af9Dv8CAwAIAPsB/wv/AfX///70+QL7APgFAfkF+vcC/AH/AvwC/voDAgb5AQYDDv4CBgP//fb+Df0BAQIABgMEAv0E+AAEA98BAAn+AAb//vz7BwYG/wAG+Af5/gIV+wD9//wK+P3+Bfz6A/sCBP0B/Ab/AwMK+/wCAfsBBP8I+gH8+gMCBgH8",
+ "votes": 34,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 2,
+ "stars": 9,
+ "similar": [
+  [
+   "2612.27215",
+   0.8582
+  ],
+  [
+   "2612.11322",
+   0.8395
+  ],
+  [
+   "2612.09310",
+   0.8392
+  ],
+  [
+   "2612.22396",
+   0.8248
+  ],
+  [
+   "2611.34397",
+   0.8234
+  ],
+  [
+   "2612.36522",
+   0.8228
+  ],
+  [
+   "2612.08251",
+   0.8228
+  ],
+  [
+   "2612.05783",
+   0.8203
+  ],
+  [
+   "2612.35151",
+   0.8191
+  ],
+  [
+   "2611.21339",
+   0.819
+  ]
+ ]
+}

@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.035 --> 00:00:02.248
+A robot folds a towel perfectly in
+
+00:00:02.248 --> 00:00:03.480
+a demo video.
+
+00:00:03.705 --> 00:00:05.055
+Move the towel a little,
+
+00:00:05.055 --> 00:00:06.755
+or ask it to fold something else,
+
+00:00:06.755 --> 00:00:07.870
+and it fails.
+
+00:00:08.675 --> 00:00:10.225
+This test changes one thing at a
+
+00:00:10.225 --> 00:00:12.610
+time, in ten different ways.
+
+00:00:12.815 --> 00:00:13.915
+A new background,
+
+00:00:13.915 --> 00:00:14.840
+a new camera,
+
+00:00:14.840 --> 00:00:15.715
+a new position,
+
+00:00:15.715 --> 00:00:16.830
+a new action.
+
+00:00:17.010 --> 00:00:18.610
+It covers more than five hundred
+
+00:00:18.610 --> 00:00:20.960
+lab tasks, plus fifty from real
+
+00:00:20.960 --> 00:00:21.660
+work.
+
+00:00:22.400 --> 00:00:24.400
+Twenty one models were tested.
+
+00:00:24.570 --> 00:00:26.332
+They handle new backgrounds and
+
+00:00:26.332 --> 00:00:27.940
+cameras fairly well.
+
+00:00:28.205 --> 00:00:29.805
+New positions are hard.
+
+00:00:29.805 --> 00:00:31.255
+And new actions are the biggest
+
+00:00:31.255 --> 00:00:32.100
+problem.
+
+00:00:32.895 --> 00:00:34.595
+More human videos in training do
+
+00:00:34.595 --> 00:00:35.295
+help.
+
+00:00:35.455 --> 00:00:37.280
+But mostly they teach the robot to
+
+00:00:37.280 --> 00:00:39.530
+see better, not to act better.
+
+00:00:40.355 --> 00:00:42.180
+So robots see the world better
+
+00:00:42.180 --> 00:00:43.500
+than they can act in it.
+
+00:00:43.670 --> 00:00:45.520
+And only a small part of the test
+
+00:00:45.520 --> 00:00:46.710
+is real work.

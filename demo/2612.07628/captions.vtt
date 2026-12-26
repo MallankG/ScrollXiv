@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.055 --> 00:00:01.080
+You pick your partner at the
+
+00:00:01.080 --> 00:00:01.980
+start.
+
+00:00:01.980 --> 00:00:02.980
+Hours later,
+
+00:00:02.980 --> 00:00:04.390
+it should still be there.
+
+00:00:04.605 --> 00:00:06.230
+For a video model that imitates
+
+00:00:06.230 --> 00:00:08.420
+the game, that is very hard.
+
+00:00:09.225 --> 00:00:10.813
+Most of these models train on
+
+00:00:10.813 --> 00:00:11.890
+short clips.
+
+00:00:12.100 --> 00:00:13.450
+They learn the controls,
+
+00:00:13.450 --> 00:00:14.750
+but not the story.
+
+00:00:14.965 --> 00:00:16.715
+After a menu or a battle,
+
+00:00:16.715 --> 00:00:17.940
+they can even show the wrong
+
+00:00:17.940 --> 00:00:18.780
+place.
+
+00:00:19.595 --> 00:00:21.420
+So training has three steps.
+
+00:00:21.420 --> 00:00:23.160
+It starts with short clips.
+
+00:00:23.385 --> 00:00:25.010
+Then come whole playthroughs,
+
+00:00:25.010 --> 00:00:26.635
+so it learns to carry its memory
+
+00:00:26.635 --> 00:00:27.430
+along.
+
+00:00:27.685 --> 00:00:29.635
+Last, it sees the same moment
+
+00:00:29.635 --> 00:00:31.460
+after two different pasts,
+
+00:00:31.460 --> 00:00:33.510
+and must end each one differently.
+
+00:00:34.270 --> 00:00:35.932
+With the usual training,
+
+00:00:35.932 --> 00:00:37.670
+it remembered the partner thirty
+
+00:00:37.670 --> 00:00:39.210
+one percent of the time.
+
+00:00:39.410 --> 00:00:40.510
+With the new training,
+
+00:00:40.510 --> 00:00:41.560
+ninety one.
+
+00:00:42.385 --> 00:00:44.910
+So memory is not only about size.
+
+00:00:44.910 --> 00:00:46.810
+It is about how you practise.
+
+00:00:47.055 --> 00:00:48.630
+So far, this was shown on one
+
+00:00:48.630 --> 00:00:50.650
+game, Pokémon Emerald.

@@ -1,0 +1,69 @@
+{
+ "id": "2612.37079",
+ "title": "Parallelizing Flows for One-Pass Action Generation",
+ "authors": [
+  "Kangye Ji",
+  "Yanze Zou",
+  "Hanyun Cui",
+  "Zhijian Fang",
+  "Yuzhi Huang",
+  "Jingyan Jiang",
+  "Chenglei Wu",
+  "Yuan Meng",
+  "Zhi Wang"
+ ],
+ "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+ "published_at": "2026-12-22T00:00:00Z",
+ "summary": "We present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy.",
+ "topics": [
+  "robotics"
+ ],
+ "code_url": "https://github.com/ky-ji/OneFlow",
+ "embedding": "+PoA/v0GAQQDAwf5BQP+//sDAvgG+gj8/wME9gLbCP8C/gUC/QP3BwAIA/wA/gH7+f//9wAABf8DCwL8/wXxCAAEAfsAB//+BgUEAQYABQD89v7++wMA/gID/AEFBfwHAv8ANf4BAwIB+v37AAL/+gr/BAEEAv0DAv8B/QH5BQ8BAQID/wEFAv3+AP/6BwP68gwBA/j6+woF/f8F/gH4BPj+/AgA9wD5/gP//f4A+gD5AgEFA/oE/wL/+QQABvsAAwP//wD/+PoDAv//+gH4Av4K/P0FAAEDAAEB/v4B/938/wAH9wL4BwUB//sAAggDCf0DBAQC8f/+GPkIBP4AAAECBAn8BP/8//z0/vv8Av0AAvsF+fr8/f7+BQP8/wAKAQX4AQD9DQQECQUB/vb9DP4EBAH8BP8AAQAB+gMABuL6/gb9AAn7/QH4EQIHAQIJ+wf7AAAQ/AEC+/oD+vwCAfr/Cv/+APwDARAAAAH8AfsB/AMD/gQIAf/4/gL3Bv/5",
+ "votes": 94,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 2,
+ "stars": 94,
+ "similar": [
+  [
+   "2612.29037",
+   0.879
+  ],
+  [
+   "2612.07941",
+   0.8542
+  ],
+  [
+   "2612.23913",
+   0.8406
+  ],
+  [
+   "2612.00978",
+   0.8355
+  ],
+  [
+   "2612.21728",
+   0.8343
+  ],
+  [
+   "2612.24235",
+   0.8316
+  ],
+  [
+   "2612.17132",
+   0.826
+  ],
+  [
+   "2612.35234",
+   0.8253
+  ],
+  [
+   "2612.38306",
+   0.8252
+  ],
+  [
+   "2612.18627",
+   0.8244
+  ]
+ ]
+}

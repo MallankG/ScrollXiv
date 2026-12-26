@@ -1,0 +1,73 @@
+{
+ "id": "2612.34071",
+ "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+ "authors": [
+  "Yongwei Chen",
+  "Zexin He",
+  "Zhi Hou",
+  "Xingang Pan"
+ ],
+ "abstract": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
+ "topics": [
+  "robotics",
+  "3d"
+ ],
+ "code_url": "https://github.com/cyw-3d/CoSiT",
+ "embedding": "9/7/AAME/gH9BAb9AgsE/vkCA/0E+gP7+Qb8+PzlA/kBAgAD/QP9AgAE//wAAQP//gH8+QIBAgIHBwT7AwfwBwQD/f4FAvr/AgQG/AD4//j7Av0A+gEF/AAB+QIA//0CAQEAOAT+BAQE+f8D/wX7AQAB/QECAQT8DAUCAP/wAgsCAAL/+QYBAAP+/QQCBQD8+Ar8Cfb/AggA/v/9A//3//f9+wn+9QABBv78/AD+/gPuAQIABvkDBQAB/AAB/P8D+Qv/BAP++QD/APwAAvz//AUF9foB/v4CAgQB//wEAdkEAf8D+QH9B/sC//8BAfwABfkB/f4E8wcBF/0DAv7/+/0E/hD7BP36AgH2/vz6B/0CAfsC+vX//QH+BwH/AP8F+wT2AQIACggFBgQDCAIAAgP/Awj+A/cFAP0E+P4EA9sABAv8/gj9/QL6BQcKAwQG/Qb++wQT+gMB/f0D+vwEAf3/BwAGAQABAQ7/AwUB/PgE+vwE+wQEAAD6/AT+CAL7",
+ "votes": 39,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 2,
+ "stars": 14,
+ "similar": [
+  [
+   "2612.00957",
+   0.8973
+  ],
+  [
+   "2612.18985",
+   0.8847
+  ],
+  [
+   "2612.39800",
+   0.8726
+  ],
+  [
+   "2612.17072",
+   0.8716
+  ],
+  [
+   "2612.28983",
+   0.8715
+  ],
+  [
+   "2612.40964",
+   0.8696
+  ],
+  [
+   "2612.00978",
+   0.864
+  ],
+  [
+   "2612.17324",
+   0.8608
+  ],
+  [
+   "2612.28590",
+   0.8606
+  ],
+  [
+   "2612.14607",
+   0.8597
+  ],
+  [
+   "2612.10781",
+   0.8587
+  ],
+  [
+   "2612.11007",
+   0.8584
+  ]
+ ]
+}

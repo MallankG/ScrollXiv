@@ -1,0 +1,73 @@
+{
+ "id": "2612.30173",
+ "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+ "authors": [
+  "Wei Wang",
+  "Xinchen Yu",
+  "Junchen Zhu",
+  "Chunze Lin",
+  "Qing Luan",
+  "Li Yi"
+ ],
+ "abstract": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction.",
+ "published_at": "2026-12-18T00:00:00Z",
+ "summary": "We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants.",
+ "topics": [
+  "robotics",
+  "agents"
+ ],
+ "embedding": "9QP7/vkECQUDAAoACAcD/vkHB/4D+QIB9gX6+fvnBvwDA/8D/fn9AAQDBvv/AAT7+Pv+/AEEBQICBwD8BgP6BwUE+/oB/wEABQMJBQX7Cv//+v0D/AQD+/0E+gYBAf7+APz8OAf+AAL/+vz4+wb6AAYDAgcE/wP/BwYEAgH3AA37AAkB/wEHBP79/v8AAwT7+QYG/PoD9wQE/PwAB/73/fkD/AsC9Pz8Af8AAP7+/wP3Af7/A/oBAvj//f4CAAAAAQL9/gL79gQCA/j9Afz9BP8H+v4AAfoCAwMD/AAKB9wB/wIA/QD6Bv4IAvwCAwf9A/oAAgEE8gL+Fv4CBPsF+foHAgz9Bf78Af32+/n/AQMAAvn7/PL7Afz7CAID/QAG/wH8AAAACQMEBPwC/P0FBvwBAAb2AfwIAwQH+gIFANkAAAr7BgH7/f79DQILBAEN/QP4AQMT+Aj///cC+fkCBf0EAPwGAv3+Awn+BQH++/0F//wB/AEDA/v6+gH/CgP3",
+ "votes": 46,
+ "featured_at": "2026-12-23T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.33998",
+   0.8846
+  ],
+  [
+   "2612.18627",
+   0.8693
+  ],
+  [
+   "2612.15352",
+   0.8662
+  ],
+  [
+   "2612.00978",
+   0.8646
+  ],
+  [
+   "2612.37516",
+   0.8614
+  ],
+  [
+   "2612.27404",
+   0.8596
+  ],
+  [
+   "2612.02290",
+   0.8568
+  ],
+  [
+   "2612.24235",
+   0.8552
+  ],
+  [
+   "2612.00957",
+   0.8542
+  ],
+  [
+   "2611.39809",
+   0.8532
+  ],
+  [
+   "2612.38306",
+   0.8502
+  ],
+  [
+   "2612.35514",
+   0.8463
+  ]
+ ]
+}

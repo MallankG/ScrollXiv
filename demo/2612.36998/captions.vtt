@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:01.838
+AI often sounds sure,
+
+00:00:01.838 --> 00:00:03.220
+even when it is wrong.
+
+00:00:03.455 --> 00:00:04.980
+That is a problem if you need to
+
+00:00:04.980 --> 00:00:05.850
+trust it.
+
+00:00:06.635 --> 00:00:08.160
+A model can think longer by
+
+00:00:08.160 --> 00:00:09.580
+writing more words.
+
+00:00:09.795 --> 00:00:11.270
+A looped model does it another
+
+00:00:11.270 --> 00:00:13.420
+way: it runs the same layers
+
+00:00:13.420 --> 00:00:15.120
+again, in silence.
+
+00:00:15.875 --> 00:00:16.775
+With more loops,
+
+00:00:16.775 --> 00:00:17.800
+it gets less sure,
+
+00:00:17.800 --> 00:00:19.650
+but mostly when it is wrong.
+
+00:00:19.650 --> 00:00:21.100
+That is what we want.
+
+00:00:21.280 --> 00:00:22.255
+With more writing,
+
+00:00:22.255 --> 00:00:23.918
+it can get surer of everything,
+
+00:00:23.918 --> 00:00:25.200
+right or wrong.
+
+00:00:25.960 --> 00:00:27.885
+It is still overconfident.
+
+00:00:27.885 --> 00:00:29.185
+On some questions,
+
+00:00:29.185 --> 00:00:31.090
+giving an answer made it surer.
+
+00:00:31.270 --> 00:00:33.095
+Its confidence rose from about
+
+00:00:33.095 --> 00:00:35.445
+thirty one to forty two percent,
+
+00:00:35.445 --> 00:00:37.020
+but it was right only eleven
+
+00:00:37.020 --> 00:00:38.360
+percent of the time.
+
+00:00:39.195 --> 00:00:40.970
+So thinking again is better than
+
+00:00:40.970 --> 00:00:42.000
+talking more.
+
+00:00:42.170 --> 00:00:43.858
+But even looped models are too
+
+00:00:43.858 --> 00:00:45.100
+sure of themselves.

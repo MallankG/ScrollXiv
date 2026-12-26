@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:02.265
+AI can now solve very hard maths
+
+00:00:02.265 --> 00:00:03.680
+and physics problems.
+
+00:00:03.850 --> 00:00:04.850
+But in a lab,
+
+00:00:04.850 --> 00:00:06.825
+the answer has to come from noisy,
+
+00:00:06.825 --> 00:00:08.280
+imperfect tools.
+
+00:00:09.085 --> 00:00:10.935
+So this test copies a table full
+
+00:00:10.935 --> 00:00:12.597
+of lasers and mirrors,
+
+00:00:12.597 --> 00:00:13.830
+faults included.
+
+00:00:14.030 --> 00:00:15.418
+Parts are slightly off,
+
+00:00:15.418 --> 00:00:16.805
+heat makes things drift,
+
+00:00:16.805 --> 00:00:18.440
+and detectors are noisy.
+
+00:00:18.630 --> 00:00:19.905
+And if you are careless,
+
+00:00:19.905 --> 00:00:21.630
+you can break something for good.
+
+00:00:22.390 --> 00:00:24.015
+The agent has to find a hidden
+
+00:00:24.015 --> 00:00:26.500
+value by adjusting and measuring.
+
+00:00:26.680 --> 00:00:28.430
+It has a limited budget,
+
+00:00:28.430 --> 00:00:30.117
+and it must also say how sure it
+
+00:00:30.117 --> 00:00:30.817
+is.
+
+00:00:31.570 --> 00:00:33.570
+Plans written by experts solve at
+
+00:00:33.570 --> 00:00:35.395
+least ninety two percent in every
+
+00:00:35.395 --> 00:00:36.382
+topic.
+
+00:00:36.382 --> 00:00:37.970
+So the test is fair.
+
+00:00:38.200 --> 00:00:40.425
+Many AI agents did not even get
+
+00:00:40.425 --> 00:00:42.725
+both laser beams onto the target,
+
+00:00:42.725 --> 00:00:44.320
+on one key task.
+
+00:00:45.135 --> 00:00:47.272
+So good science needs steady hands
+
+00:00:47.272 --> 00:00:48.980
+as well as a sharp mind.
+
+00:00:49.160 --> 00:00:51.648
+And this is still a simulated lab.
+
+00:00:51.648 --> 00:00:53.410
+Not every part was checked against
+
+00:00:53.410 --> 00:00:54.410
+real data.

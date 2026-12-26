@@ -1,0 +1,107 @@
+{
+ "id": "2612.24800",
+ "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+ "authors": [
+  "Guangran Cheng",
+  "Youqing Fang",
+  "Xincong Hu",
+  "Lingkai Kong",
+  "Xintian Shen",
+  "Hanyu Sun",
+  "Yanan Sun",
+  "Yinhao Tang",
+  "Yue Wu",
+  "Yicheng Xu",
+  "Lin Yang",
+  "Zhuo Zhang",
+  "Qi Zhang"
+ ],
+ "abstract": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side, turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
+ "published_at": "2026-12-15T00:00:00Z",
+ "summary": "We present 1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation.",
+ "topics": [
+  "evaluation",
+  "theory",
+  "reinforcement-learning"
+ ],
+ "code_url": "https://github.com/InternLM/Sage-Evolve",
+ "embedding": "9gEB/gYF/gMC/Af8BAT///kBAvsA+wP6AAD6/f3gBfwE//0C+wD+AP8J/P4B+wIC9wH49wAIAwQIBgEAAgbwAgMH+/wBAwQIBQEGDQEACAAF/PwAAwIDAAgC/AcBAf0EBP/7NAUE/wIC9/z9/wAA/gABAgH9BAL//QAJ/gH4/A/9+/8E+fsB/fwC/Qb0Cwj49A4F/v79/gMA//sA/wH7+vf7+wn69wABAQEA//38APn4/wAECfn7Bv7+AQEEBfsEBgMB9wQFAgD8BgL6/gL+/wUG/P4BBf4CAQP9BgP+ANsEAAAE/wL9BwL+CAICAwAB//QC/gMF8QT/FPgAAvoAAfkJAgb6/f8A/QPw/wEAAv0DAf8C+fj3+wj//wL++fwK+wD7Bvr6AwACAgX+/fr+Bf4GAwIABAAIBPsA9/oIBeH/AgP9BQX5/PsAAQIHBf8L9Qv5AQUU/f4AAfwH+f/8Cf3+CQAB/QIH/QkIBwAD+fn+Af0F/ggD//r4+gn9BwL+",
+ "votes": 38,
+ "featured_at": "2026-12-16T00:00:00Z",
+ "comments": 4,
+ "stars": 49,
+ "similar": [
+  [
+   "2612.09708",
+   0.8548
+  ],
+  [
+   "2612.39353",
+   0.8503
+  ],
+  [
+   "2612.20551",
+   0.8486
+  ],
+  [
+   "2612.18769",
+   0.8482
+  ],
+  [
+   "2612.29132",
+   0.8429
+  ],
+  [
+   "2612.28863",
+   0.8395
+  ],
+  [
+   "2612.25282",
+   0.8386
+  ],
+  [
+   "2611.09218",
+   0.8355
+  ],
+  [
+   "2612.41368",
+   0.8355
+  ],
+  [
+   "2605.23904",
+   0.8355
+  ],
+  [
+   "2612.11567",
+   0.835
+  ],
+  [
+   "2612.15230",
+   0.8339
+  ],
+  [
+   "2612.10994",
+   0.8242
+  ],
+  [
+   "2612.12838",
+   0.8233
+  ],
+  [
+   "2612.09310",
+   0.8233
+  ],
+  [
+   "2612.10395",
+   0.8226
+  ],
+  [
+   "2605.03042",
+   0.8223
+  ],
+  [
+   "2612.33075",
+   0.8213
+  ]
+ ]
+}

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.730
+An AI that improves itself,
+
+00:00:01.730 --> 00:00:02.918
+again and again,
+
+00:00:02.918 --> 00:00:04.670
+sounds like science fiction.
+
+00:00:04.895 --> 00:00:06.470
+This study tests a small,
+
+00:00:06.470 --> 00:00:07.800
+real version of it.
+
+00:00:08.560 --> 00:00:10.872
+The model’s brain stays frozen.
+
+00:00:10.872 --> 00:00:12.735
+What changes is its harness:
+
+00:00:12.735 --> 00:00:14.820
+the tools and rules around it.
+
+00:00:15.020 --> 00:00:16.695
+The agent tries tasks,
+
+00:00:16.695 --> 00:00:17.845
+studies its record,
+
+00:00:17.845 --> 00:00:19.360
+and rewrites the harness.
+
+00:00:19.560 --> 00:00:21.285
+If the new version does better,
+
+00:00:21.285 --> 00:00:22.997
+it is kept, and the loop starts
+
+00:00:22.997 --> 00:00:23.730
+again.
+
+00:00:24.545 --> 00:00:26.307
+Then comes the honest part:
+
+00:00:26.307 --> 00:00:27.845
+a test on tasks it never
+
+00:00:27.845 --> 00:00:28.870
+practised.
+
+00:00:29.060 --> 00:00:30.610
+The best model gained about eight
+
+00:00:30.610 --> 00:00:31.523
+points.
+
+00:00:31.523 --> 00:00:33.480
+Another gained almost nothing.
+
+00:00:34.300 --> 00:00:35.600
+One model got better at its
+
+00:00:35.600 --> 00:00:37.580
+science practice tasks.
+
+00:00:37.750 --> 00:00:39.295
+But on new science tasks,
+
+00:00:39.295 --> 00:00:40.470
+it got worse.
+
+00:00:40.470 --> 00:00:41.745
+It had learned the practice,
+
+00:00:41.745 --> 00:00:42.870
+not the skill.
+
+00:00:43.685 --> 00:00:45.610
+So yes, AI can improve its own
+
+00:00:45.610 --> 00:00:47.180
+tools, a little.
+
+00:00:47.360 --> 00:00:49.010
+But this was a small study,
+
+00:00:49.010 --> 00:00:50.650
+with one hundred tasks.

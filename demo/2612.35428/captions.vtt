@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:00.025 --> 00:00:01.450
+You would not learn to drive on a
+
+00:00:01.450 --> 00:00:02.380
+bicycle.
+
+00:00:02.560 --> 00:00:04.635
+But AI models are often trained in
+
+00:00:04.635 --> 00:00:07.120
+one setup, and used in another.
+
+00:00:07.925 --> 00:00:10.000
+This model was trained inside the
+
+00:00:10.000 --> 00:00:11.700
+same workshop it works in.
+
+00:00:11.925 --> 00:00:13.400
+There, it writes code to call
+
+00:00:13.400 --> 00:00:15.600
+tools, and hands small jobs to
+
+00:00:15.600 --> 00:00:16.820
+helper agents.
+
+00:00:17.590 --> 00:00:19.490
+It does everything through code.
+
+00:00:19.670 --> 00:00:21.245
+It can pass parts of the job to
+
+00:00:21.245 --> 00:00:22.200
+helpers.
+
+00:00:22.370 --> 00:00:24.108
+And when its memory fills up,
+
+00:00:24.108 --> 00:00:25.595
+it shortens its own notes and
+
+00:00:25.595 --> 00:00:26.670
+carries on.
+
+00:00:27.420 --> 00:00:29.245
+It was compared with another model
+
+00:00:29.245 --> 00:00:30.910
+grown from the same base.
+
+00:00:31.085 --> 00:00:32.885
+It won on thirteen of fourteen
+
+00:00:32.885 --> 00:00:33.935
+tests.
+
+00:00:33.935 --> 00:00:35.622
+On office automation,
+
+00:00:35.622 --> 00:00:37.110
+it scored about seventy five
+
+00:00:37.110 --> 00:00:38.980
+percent against sixty five.
+
+00:00:39.805 --> 00:00:41.605
+So where you practise matters as
+
+00:00:41.605 --> 00:00:43.420
+much as how much you practise.
+
+00:00:43.600 --> 00:00:45.062
+And the weights and most of the
+
+00:00:45.062 --> 00:00:47.650
+tools are open for anyone to use.

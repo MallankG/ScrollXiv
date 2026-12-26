@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.075 --> 00:00:02.188
+Sometimes an AI gets stuck,
+
+00:00:02.188 --> 00:00:03.612
+saying the same thing again and
+
+00:00:03.612 --> 00:00:04.370
+again.
+
+00:00:04.590 --> 00:00:06.140
+In one new kind of model,
+
+00:00:06.140 --> 00:00:07.970
+there is a very clear reason.
+
+00:00:08.790 --> 00:00:10.790
+Models save memory by dropping the
+
+00:00:10.790 --> 00:00:11.990
+oldest text.
+
+00:00:12.185 --> 00:00:13.935
+Older designs cope well.
+
+00:00:13.935 --> 00:00:15.560
+But newer mixed designs fall into
+
+00:00:15.560 --> 00:00:16.370
+loops.
+
+00:00:17.130 --> 00:00:18.843
+It turns out the first word acts
+
+00:00:18.843 --> 00:00:19.860
+like an anchor.
+
+00:00:20.050 --> 00:00:21.475
+When old text is dropped,
+
+00:00:21.475 --> 00:00:22.825
+the anchor goes too,
+
+00:00:22.825 --> 00:00:24.650
+because old state leaks in.
+
+00:00:24.900 --> 00:00:26.688
+So ReSink treats that one edge
+
+00:00:26.688 --> 00:00:28.300
+word as a fresh start.
+
+00:00:28.300 --> 00:00:29.870
+Nothing else changes.
+
+00:00:30.625 --> 00:00:31.612
+With the fix,
+
+00:00:31.612 --> 00:00:33.488
+models stayed steady on texts of
+
+00:00:33.488 --> 00:00:35.430
+up to a million word pieces.
+
+00:00:35.610 --> 00:00:37.160
+It needs no new training,
+
+00:00:37.160 --> 00:00:39.085
+and slows things down by less than
+
+00:00:39.085 --> 00:00:40.130
+one percent.
+
+00:00:40.955 --> 00:00:42.592
+So a big problem can hide in a
+
+00:00:42.592 --> 00:00:43.680
+single word.
+
+00:00:43.890 --> 00:00:45.565
+This one is about mixed design
+
+00:00:45.565 --> 00:00:46.503
+models.
+
+00:00:46.503 --> 00:00:48.077
+Older designs did not need the
+
+00:00:48.077 --> 00:00:48.880
+fix.

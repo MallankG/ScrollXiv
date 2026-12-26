@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.075 --> 00:00:02.225
+Some AI models write pictures the
+
+00:00:02.225 --> 00:00:03.620
+way you write words.
+
+00:00:03.840 --> 00:00:05.565
+They pick from a set of codes,
+
+00:00:05.565 --> 00:00:07.290
+like letters in an alphabet.
+
+00:00:08.045 --> 00:00:09.845
+But how do you teach the letters?
+
+00:00:09.845 --> 00:00:11.545
+The usual training cannot reach
+
+00:00:11.545 --> 00:00:12.680
+them directly.
+
+00:00:12.910 --> 00:00:14.935
+So people add extra hints.
+
+00:00:14.935 --> 00:00:16.435
+The authors found those hints
+
+00:00:16.435 --> 00:00:18.220
+often point the wrong way.
+
+00:00:18.990 --> 00:00:20.815
+The new method asks one question
+
+00:00:20.815 --> 00:00:21.910
+for each code.
+
+00:00:22.120 --> 00:00:23.445
+Would using it make the picture
+
+00:00:23.445 --> 00:00:24.145
+better?
+
+00:00:24.145 --> 00:00:25.995
+If so, pull it closer.
+
+00:00:25.995 --> 00:00:27.570
+If not, push it away.
+
+00:00:27.750 --> 00:00:29.488
+And this reaches every code,
+
+00:00:29.488 --> 00:00:31.350
+so none is left unused.
+
+00:00:32.105 --> 00:00:34.030
+With both parts trained together,
+
+00:00:34.030 --> 00:00:35.855
+the error in new pictures dropped
+
+00:00:35.855 --> 00:00:37.970
+by eighteen to thirty percent.
+
+00:00:38.150 --> 00:00:40.025
+And the training became simpler,
+
+00:00:40.025 --> 00:00:42.170
+with one goal in place of several.
+
+00:00:42.985 --> 00:00:44.810
+So the best teacher is the final
+
+00:00:44.810 --> 00:00:46.070
+result itself.
+
+00:00:46.280 --> 00:00:47.830
+These tests used fairly small
+
+00:00:47.830 --> 00:00:50.620
+images, so larger ones come next.

@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.405
+You can point at a cat.
+
+00:00:01.405 --> 00:00:03.710
+An AI model only has words.
+
+00:00:03.955 --> 00:00:05.205
+So how can it say:
+
+00:00:05.205 --> 00:00:06.192
+this exact shape,
+
+00:00:06.192 --> 00:00:07.040
+right here?
+
+00:00:07.845 --> 00:00:09.895
+This method gives every object a
+
+00:00:09.895 --> 00:00:12.020
+name made of two special codes.
+
+00:00:12.245 --> 00:00:12.995
+You click on it,
+
+00:00:12.995 --> 00:00:14.845
+draw a box, or trace it,
+
+00:00:14.845 --> 00:00:16.750
+and you get the same kind of code.
+
+00:00:16.930 --> 00:00:18.705
+The model uses the codes like
+
+00:00:18.705 --> 00:00:20.643
+words, and they can turn back into
+
+00:00:20.643 --> 00:00:21.970
+the exact shape.
+
+00:00:22.765 --> 00:00:23.827
+To learn this,
+
+00:00:23.827 --> 00:00:25.453
+it needed pictures where every
+
+00:00:25.453 --> 00:00:27.060
+object is described.
+
+00:00:27.230 --> 00:00:29.042
+They made over eleven million,
+
+00:00:29.042 --> 00:00:31.380
+linking each phrase to its object.
+
+00:00:32.190 --> 00:00:33.990
+One small model can now describe a
+
+00:00:33.990 --> 00:00:35.628
+scene and mark each thing it
+
+00:00:35.628 --> 00:00:36.620
+mentions.
+
+00:00:36.790 --> 00:00:38.240
+And it still answers normal
+
+00:00:38.240 --> 00:00:40.565
+questions about pictures almost as
+
+00:00:40.565 --> 00:00:41.740
+well as before.
+
+00:00:42.565 --> 00:00:43.815
+So a good name makes pointing
+
+00:00:43.815 --> 00:00:44.580
+easy.
+
+00:00:44.800 --> 00:00:46.288
+The price is small:
+
+00:00:46.288 --> 00:00:47.725
+half a point on general picture
+
+00:00:47.725 --> 00:00:48.740
+questions.

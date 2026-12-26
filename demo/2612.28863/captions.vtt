@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:02.082
+Every programmer knows this one:
+
+00:00:02.082 --> 00:00:02.845
+it works here,
+
+00:00:02.845 --> 00:00:03.920
+but not there.
+
+00:00:04.140 --> 00:00:06.340
+AI agents have the same problem.
+
+00:00:07.130 --> 00:00:08.993
+This test gives an agent the same
+
+00:00:08.993 --> 00:00:10.910
+task on twin computers.
+
+00:00:11.090 --> 00:00:12.528
+The only difference is one
+
+00:00:12.528 --> 00:00:13.290
+setting.
+
+00:00:13.495 --> 00:00:15.232
+Everything else is the same,
+
+00:00:15.232 --> 00:00:16.670
+so any drop comes from that
+
+00:00:16.670 --> 00:00:17.490
+change.
+
+00:00:18.250 --> 00:00:19.738
+On the normal computer,
+
+00:00:19.738 --> 00:00:22.130
+agents solved ninety nine percent.
+
+00:00:22.365 --> 00:00:23.465
+Change one thing,
+
+00:00:23.465 --> 00:00:25.450
+and it fell to about forty eight.
+
+00:00:26.275 --> 00:00:28.675
+Some changes give no error at all.
+
+00:00:28.675 --> 00:00:30.237
+Then what helps is to look around
+
+00:00:30.237 --> 00:00:31.050
+first.
+
+00:00:31.270 --> 00:00:33.157
+Agents that did not check almost
+
+00:00:33.157 --> 00:00:34.583
+never succeeded.
+
+00:00:34.583 --> 00:00:36.345
+Those that did passed about fifty
+
+00:00:36.345 --> 00:00:37.390
+eight percent.
+
+00:00:38.205 --> 00:00:39.230
+So before you start,
+
+00:00:39.230 --> 00:00:40.393
+look at where you are.
+
+00:00:40.393 --> 00:00:42.250
+That goes for AI too.
+
+00:00:42.425 --> 00:00:43.975
+But simply telling it to check
+
+00:00:43.975 --> 00:00:45.850
+everything makes each task cost
+
+00:00:45.850 --> 00:00:46.720
+much more.

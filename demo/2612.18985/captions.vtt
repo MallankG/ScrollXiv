@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.070 --> 00:00:01.870
+Robots learn from demos,
+
+00:00:01.870 --> 00:00:03.358
+and each demo takes time to
+
+00:00:03.358 --> 00:00:04.210
+record.
+
+00:00:04.410 --> 00:00:06.285
+Could AI turn one recording into
+
+00:00:06.285 --> 00:00:06.985
+many?
+
+00:00:07.775 --> 00:00:10.088
+A robot video alone does not tell
+
+00:00:10.088 --> 00:00:12.370
+you what the robot was told to do.
+
+00:00:12.615 --> 00:00:14.803
+So every new video here comes with
+
+00:00:14.803 --> 00:00:16.780
+the exact commands behind it.
+
+00:00:17.550 --> 00:00:18.975
+The method takes the recorded
+
+00:00:18.975 --> 00:00:21.100
+actions and marks where each hand
+
+00:00:21.100 --> 00:00:21.930
+should go.
+
+00:00:22.155 --> 00:00:23.680
+Then a video model paints the
+
+00:00:23.680 --> 00:00:24.480
+rest.
+
+00:00:24.695 --> 00:00:25.920
+You get a new view of the same
+
+00:00:25.920 --> 00:00:28.090
+actions, ready for training.
+
+00:00:28.860 --> 00:00:30.298
+On a test of movement,
+
+00:00:30.298 --> 00:00:32.323
+it scored about seventy five,
+
+00:00:32.323 --> 00:00:33.860
+against fifty nine for another
+
+00:00:33.860 --> 00:00:34.580
+model.
+
+00:00:34.810 --> 00:00:36.985
+More of this data also made robot
+
+00:00:36.985 --> 00:00:38.635
+models better at predicting
+
+00:00:38.635 --> 00:00:39.630
+actions.
+
+00:00:40.435 --> 00:00:42.447
+So AI video can stretch a small
+
+00:00:42.447 --> 00:00:44.320
+pile of robot demos.
+
+00:00:44.495 --> 00:00:46.107
+But do not overdo it.
+
+00:00:46.107 --> 00:00:47.108
+In one test,
+
+00:00:47.108 --> 00:00:48.495
+swapping in too much hurt the
+
+00:00:48.495 --> 00:00:49.450
+results.

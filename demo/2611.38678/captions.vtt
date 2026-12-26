@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.075 --> 00:00:01.675
+Some great coaches were never
+
+00:00:01.675 --> 00:00:02.870
+great players.
+
+00:00:03.050 --> 00:00:05.212
+It turns out that AI video models
+
+00:00:05.212 --> 00:00:06.830
+have the same surprise.
+
+00:00:07.590 --> 00:00:09.378
+Fast video models learn from a
+
+00:00:09.378 --> 00:00:10.560
+slower teacher.
+
+00:00:10.810 --> 00:00:12.285
+One kind of teacher builds the
+
+00:00:12.285 --> 00:00:13.860
+video step by step,
+
+00:00:13.860 --> 00:00:15.435
+like the student does.
+
+00:00:15.435 --> 00:00:16.960
+But it makes mistakes that pile
+
+00:00:16.960 --> 00:00:17.660
+up.
+
+00:00:17.825 --> 00:00:19.000
+So people thought it would be a
+
+00:00:19.000 --> 00:00:20.130
+bad teacher.
+
+00:00:20.885 --> 00:00:22.210
+But the teacher never makes the
+
+00:00:22.210 --> 00:00:23.010
+video.
+
+00:00:23.010 --> 00:00:25.200
+It only scores the student’s.
+
+00:00:25.400 --> 00:00:26.662
+There is one trick:
+
+00:00:26.662 --> 00:00:28.062
+blur the earlier part,
+
+00:00:28.062 --> 00:00:29.900
+so old errors do not confuse the
+
+00:00:29.900 --> 00:00:30.710
+teacher.
+
+00:00:31.480 --> 00:00:33.105
+The student did better than those
+
+00:00:33.105 --> 00:00:35.180
+taught by other kinds of teacher.
+
+00:00:35.360 --> 00:00:37.230
+It even beat its own teacher.
+
+00:00:37.410 --> 00:00:39.035
+And in videos a minute long,
+
+00:00:39.035 --> 00:00:40.330
+the lead got bigger.
+
+00:00:41.145 --> 00:00:42.670
+So judging and doing are different
+
+00:00:42.670 --> 00:00:43.560
+skills.
+
+00:00:43.770 --> 00:00:45.932
+This was shown on one base model,
+
+00:00:45.932 --> 00:00:47.720
+so others should be tried too.

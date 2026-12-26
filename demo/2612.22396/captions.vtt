@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.020 --> 00:00:01.620
+Push a glass off a table,
+
+00:00:01.620 --> 00:00:03.330
+and you know what comes next.
+
+00:00:03.595 --> 00:00:05.620
+Many AI videos look great,
+
+00:00:05.620 --> 00:00:07.220
+but do they get cause and effect
+
+00:00:07.220 --> 00:00:07.940
+right?
+
+00:00:08.745 --> 00:00:10.683
+This model learns cause and effect
+
+00:00:10.683 --> 00:00:11.660
+in steps.
+
+00:00:11.850 --> 00:00:13.850
+It plans the events in order,
+
+00:00:13.850 --> 00:00:15.275
+and it makes picture and sound
+
+00:00:15.275 --> 00:00:16.080
+together.
+
+00:00:16.305 --> 00:00:17.805
+Then it is rewarded when the
+
+00:00:17.805 --> 00:00:19.090
+result is good.
+
+00:00:19.880 --> 00:00:21.705
+A second version adds a coding
+
+00:00:21.705 --> 00:00:22.500
+agent.
+
+00:00:22.680 --> 00:00:24.880
+It builds a small world in code,
+
+00:00:24.880 --> 00:00:26.180
+so when you change something,
+
+00:00:26.180 --> 00:00:27.580
+the change stays.
+
+00:00:28.340 --> 00:00:30.040
+On a well known video quality
+
+00:00:30.040 --> 00:00:32.040
+test, the first model came in
+
+00:00:32.040 --> 00:00:33.110
+first place.
+
+00:00:33.320 --> 00:00:35.170
+They also built a new test,
+
+00:00:35.170 --> 00:00:36.770
+with thirty eight kinds of physics
+
+00:00:36.770 --> 00:00:37.670
+tasks.
+
+00:00:38.485 --> 00:00:40.235
+So the next goal for AI video is
+
+00:00:40.235 --> 00:00:41.310
+not prettier.
+
+00:00:41.310 --> 00:00:42.440
+It is truer.
+
+00:00:42.615 --> 00:00:44.702
+It is not the best at everything.
+
+00:00:44.702 --> 00:00:46.652
+On one public ranking it is fourth
+
+00:00:46.652 --> 00:00:47.853
+without sound,
+
+00:00:47.853 --> 00:00:49.450
+and ninth with sound.

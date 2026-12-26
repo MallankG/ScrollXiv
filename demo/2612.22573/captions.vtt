@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:01.868
+A panorama photo captures
+
+00:00:01.868 --> 00:00:03.230
+everything around you.
+
+00:00:03.465 --> 00:00:05.065
+Flatten it into a picture,
+
+00:00:05.065 --> 00:00:06.578
+and the top and bottom stretch out
+
+00:00:06.578 --> 00:00:07.410
+of shape.
+
+00:00:08.220 --> 00:00:09.982
+Most vision models learned from
+
+00:00:09.982 --> 00:00:11.440
+ordinary photos.
+
+00:00:11.620 --> 00:00:12.995
+When the camera tilts,
+
+00:00:12.995 --> 00:00:14.145
+everything bends,
+
+00:00:14.145 --> 00:00:15.220
+and their view of the scene
+
+00:00:15.220 --> 00:00:16.080
+drifts.
+
+00:00:16.885 --> 00:00:19.372
+This method uses one simple fact:
+
+00:00:19.372 --> 00:00:21.530
+rotating the camera hides nothing.
+
+00:00:21.735 --> 00:00:23.247
+Every direction still shows the
+
+00:00:23.247 --> 00:00:25.600
+same thing, just in a new place.
+
+00:00:25.825 --> 00:00:27.675
+So a student model learns to
+
+00:00:27.675 --> 00:00:29.688
+predict what a teacher model sees
+
+00:00:29.688 --> 00:00:31.110
+at the matching points.
+
+00:00:31.365 --> 00:00:32.840
+No labels are needed,
+
+00:00:32.840 --> 00:00:34.340
+and the model itself is not
+
+00:00:34.340 --> 00:00:35.430
+redesigned.
+
+00:00:36.235 --> 00:00:38.435
+One pass over eighty five thousand
+
+00:00:38.435 --> 00:00:40.435
+panoramas takes just one and a
+
+00:00:40.435 --> 00:00:42.520
+half hours on a graphics chip.
+
+00:00:42.700 --> 00:00:44.025
+And it helped with rotated
+
+00:00:44.025 --> 00:00:46.300
+pictures on fifteen of the sixteen
+
+00:00:46.300 --> 00:00:47.630
+models they tried.
+
+00:00:48.480 --> 00:00:49.618
+So remember:
+
+00:00:49.618 --> 00:00:50.530
+turn the picture,
+
+00:00:50.530 --> 00:00:51.605
+match the points,
+
+00:00:51.605 --> 00:00:53.130
+and the model learns the round
+
+00:00:53.130 --> 00:00:53.900
+world.
+
+00:00:54.135 --> 00:00:55.922
+This is about panoramas.
+
+00:00:55.922 --> 00:00:57.535
+Everyday photos follow different
+
+00:00:57.535 --> 00:00:58.400
+rules.

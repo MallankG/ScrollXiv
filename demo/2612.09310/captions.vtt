@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.030 --> 00:00:02.092
+A small model can learn by copying
+
+00:00:02.092 --> 00:00:03.440
+a stronger teacher.
+
+00:00:03.625 --> 00:00:04.400
+Push it harder,
+
+00:00:04.400 --> 00:00:05.800
+and it learns more.
+
+00:00:05.800 --> 00:00:06.950
+Until, some days,
+
+00:00:06.950 --> 00:00:08.360
+it just collapses.
+
+00:00:09.120 --> 00:00:10.670
+The authors looked closely at the
+
+00:00:10.670 --> 00:00:12.050
+runs that failed.
+
+00:00:12.255 --> 00:00:13.880
+Each time, the variety in the
+
+00:00:13.880 --> 00:00:16.050
+model’s answers dropped suddenly.
+
+00:00:16.240 --> 00:00:17.865
+It kept giving the same short,
+
+00:00:17.865 --> 00:00:19.270
+broken replies.
+
+00:00:20.060 --> 00:00:22.160
+The fix is called ECOS.
+
+00:00:22.160 --> 00:00:23.185
+Before each push,
+
+00:00:23.185 --> 00:00:24.530
+it checks one thing.
+
+00:00:24.710 --> 00:00:26.085
+Would this make the model lose
+
+00:00:26.085 --> 00:00:27.630
+variety too fast?
+
+00:00:27.830 --> 00:00:29.480
+If not, the push stays.
+
+00:00:29.480 --> 00:00:31.390
+If so, it is made softer.
+
+00:00:32.170 --> 00:00:33.870
+They tried it in fifteen different
+
+00:00:33.870 --> 00:00:34.760
+settings.
+
+00:00:35.000 --> 00:00:36.325
+Models did better,
+
+00:00:36.325 --> 00:00:38.075
+and results changed less from one
+
+00:00:38.075 --> 00:00:39.320
+run to the next.
+
+00:00:40.125 --> 00:00:41.850
+So a student who stops exploring
+
+00:00:41.850 --> 00:00:43.000
+stops learning.
+
+00:00:43.210 --> 00:00:44.710
+This was shown for one type of
+
+00:00:44.710 --> 00:00:46.535
+training, where a model learns
+
+00:00:46.535 --> 00:00:47.560
+from a teacher.

@@ -1,0 +1,91 @@
+{
+ "id": "2612.11004",
+ "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+ "authors": [
+  "Yijing Chen",
+  "Shaojie Zhang",
+  "Kaipeng Huang",
+  "Wenhui Tan",
+  "Ruoceng Zhang",
+  "Xin Cheng",
+  "Kaisi Guan",
+  "Pei Fu",
+  "Jian Luan",
+  "Ruihua Song"
+ ],
+ "abstract": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
+ "published_at": "2026-12-15T00:00:00Z",
+ "summary": "We introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction.",
+ "topics": [
+  "audio",
+  "evaluation"
+ ],
+ "code_url": "https://github.com/SeerRay-Lab/AV-DuplexBench",
+ "embedding": "+P38/v8HA/8EAgH7AgQLAAD8//wC/AIC+AL4+ALhBgUJAPr//QcA//4F/vT8+/37+wD+8wMCAAgHCQQAA//zCwIG+/z/AfoDBf8F/wD+AP8CAPz/AQME//769AMCAAL/A/0DMgD/APwG+v73/Aj7/Qb/BQgIAgX4BQf++wH1AxH8/QsG/gUABAQBAP8DAQD++xMD//4CAQUD+wH+AwH7Afv9/wX89/j///79/gP//wPzAvkCAPf9BAD7BfoCAQH//wn//wb/9wYCAvr8AP/6AgoE+v4CBP/6AQX/AAED/94FAwEE+AX8DAH+//4CBwACA/kAAAP/9QQEFPsDBv0I+PcDBwn6APv2AQD49/oA/fgBA/wBAvf8+gD/AgMB//sEAQH+AQD5DAADCQQA/vj6CgQB+wH/B/wJ/wQE+/gDBdz+BQP5CQH0+/z5BwYF/QgQAQb9/wQSAQj+/PgC/Pn9C/4CA/0CAgIEAgf+AwMFAPv//PsG/wIC/wAB+QMBBQH6",
+ "votes": 41,
+ "featured_at": "2026-12-16T00:00:00Z",
+ "comments": 2,
+ "stars": 17,
+ "similar": [
+  [
+   "2612.35593",
+   0.8892
+  ],
+  [
+   "2604.27393",
+   0.8834
+  ],
+  [
+   "2612.38500",
+   0.8553
+  ],
+  [
+   "2612.13684",
+   0.851
+  ],
+  [
+   "2612.11568",
+   0.8498
+  ],
+  [
+   "2612.12517",
+   0.8441
+  ],
+  [
+   "2410.17799",
+   0.8441
+  ],
+  [
+   "2612.13699",
+   0.8389
+  ],
+  [
+   "2612.29005",
+   0.838
+  ],
+  [
+   "2612.15490",
+   0.8377
+  ],
+  [
+   "2612.28817",
+   0.8327
+  ],
+  [
+   "2612.23105",
+   0.8248
+  ],
+  [
+   "2612.22396",
+   0.8237
+  ],
+  [
+   "2612.11333",
+   0.8237
+  ],
+  [
+   "2612.28983",
+   0.8228
+  ]
+ ]
+}

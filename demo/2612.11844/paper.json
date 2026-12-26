@@ -1,0 +1,101 @@
+{
+ "id": "2612.11844",
+ "title": "Coding2Anything",
+ "authors": [
+  "Ke Wang",
+  "Jingtong Tan",
+  "Chengyu Shen",
+  "Zhen Hao Wong",
+  "Runming He",
+  "Haoyuan Liang",
+  "Xi Chen",
+  "Dave Christian Thio",
+  "Yunpu Xu",
+  "Guowen Li",
+  "Qiuyan Sun",
+  "Zhen Huang",
+  "Yizhi Gao",
+  "Yukang Huo",
+  "Fanyu Lin",
+  "Xinyu Liu",
+  "Bohan Zeng",
+  "Zhou Liu",
+  "Hongcheng Gao",
+  "Shipeng Luo",
+  "Guanting Dong",
+  "Gangtao Xin",
+  "Chong Chen",
+  "Zhenyu Liu",
+  "Wentao Zhang"
+ ],
+ "abstract": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review representative systems, methods, and benchmarks across seven domains, examining what generated code controls, how it is executed, and how its outcomes are evaluated. Our analysis distinguishes successful execution from task completion and examines whether requirements are preserved across revisions. By bringing these findings together, we aim to clarify what these systems share as a generative paradigm. We close with a brief outlook on how this paradigm might support interactive worlds that evolve during use and physical workflows that adapt to new observations.",
+ "published_at": "2026-12-06T00:00:00Z",
+ "summary": "We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control.",
+ "topics": [
+  "agents"
+ ],
+ "code_url": "https://github.com/OpenDCAI/Coding2Anything",
+ "embedding": "/f//+AIE/AMAAwIEBgMDA/YA//UL/QL59wb4/gDlAAMLBP/++vv4BQED//38/AT8+AL7+/wHAgEDC/z9BAD0BAgJ+/3+Bv0CAwULAf/8Af36+vkF+wP/AgoD+gEC/gAE/gT/OQL6BAAE+/3+AQL8AwIBBP//BQH7Awb//QL5Aw3+/AEK+gUB/P0E/AAGDwH5+QcFBP4A/QMA+v4ECP39/f4C+Qr+9wMBBwL6/gH6/vzyAwMJBfsEA/z4Av7+AwEAAQUF/wb9+PsCB//+AfwCAAQF9PwFAfj+AAj/A/kGBNwBAfz9/QD4+/0F/v4A/vsBAPoDA/4G8/v/EQEKBQAE/fYCBgX7AP7+APv6Afj4+v8B+/wB/vb6AQEABQUB+f8FAAL7Bfv/Dff8AgH8/gD8BAUGAQP9/v8I/f0C+fgAAN7+/wP6Awv//QQGAwIABQML+gb9BQoY/gn/AwAFAP4EDP77AwAHBQEA/QUCAgb++AAA+f0CAAT//gD+AwP9BwP6",
+ "votes": 139,
+ "featured_at": "2026-12-10T00:00:00Z",
+ "comments": 3,
+ "stars": 57,
+ "similar": [
+  [
+   "2612.26709",
+   0.8631
+  ],
+  [
+   "2511.12884",
+   0.8631
+  ],
+  [
+   "2612.13254",
+   0.858
+  ],
+  [
+   "2612.32326",
+   0.8444
+  ],
+  [
+   "2612.29253",
+   0.8437
+  ],
+  [
+   "2612.21234",
+   0.8411
+  ],
+  [
+   "2612.33947",
+   0.8411
+  ],
+  [
+   "2610.22732",
+   0.8362
+  ],
+  [
+   "2612.17181",
+   0.8357
+  ],
+  [
+   "2612.28863",
+   0.8308
+  ],
+  [
+   "2610.14224",
+   0.824
+  ],
+  [
+   "2612.07890",
+   0.8236
+  ],
+  [
+   "2612.13801",
+   0.8233
+  ],
+  [
+   "2612.25624",
+   0.8215
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "2612.22942",
+ "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+ "authors": [
+  "Jini Yang",
+  "Chenglin Cui",
+  "Seungryong Kim",
+  "Changjae Oh"
+ ],
+ "abstract": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+ "published_at": "2026-12-14T00:00:00Z",
+ "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.",
+ "topics": [
+  "3d",
+  "robotics"
+ ],
+ "code_url": "https://github.com/cvlab-kaist/TAM",
+ "embedding": "+f0D/wIJAQEABwv9/gz9/voJAvgE/AL+/QL9+/zjAfsDA/sB/gP9//0F/voC+gj9/f7+9wABBAIFAQL9BQf0AwIHAP0CA/sCBAX+/gT8+/r/+/n8/gAA+gIC9wT/Af3/BP/4LwT/BwUD+v3++gQD//37CP4FBwL6CP4G+/v3/BICAAQC8gUDBAL7AAT9CQX7+A7+BP38AgsC/gECBP74A/j8+wcA8P//AAD5BAL6Agjw9wQCBfYAAv0ABgICCAIGAQUH/wEA+QD9/v39AQH8AP8J/AAC+QMABAT7/f0GBt0C/AcD/QH9CPwF/QIABQD9BvYBAfr6+wUAFAEB/wMC8/8FAgz8Af37/QT1/P/7BQAEBfgE+/cA/wL7Avv//voEAgX4/gP9BQkBCgH/BPn3CAgCAwH8B/YDBP8B+QAKB938BQoAAQv5AgP3BAEJ/AMI+wj5/QYP/gX++/cH+/7/AAP+DAQE/AUG/Qn3BQP/AfkD+/wB/AcEAf31/wT8BPwA",
+ "votes": 36,
+ "featured_at": "2026-12-15T00:00:00Z",
+ "comments": 2,
+ "stars": 7,
+ "similar": [
+  [
+   "2612.24998",
+   0.8765
+  ],
+  [
+   "2612.21728",
+   0.8627
+  ],
+  [
+   "2611.40739",
+   0.8624
+  ],
+  [
+   "2612.07966",
+   0.8618
+  ],
+  [
+   "2612.24835",
+   0.8617
+  ],
+  [
+   "2612.36781",
+   0.8513
+  ],
+  [
+   "2612.29037",
+   0.8508
+  ],
+  [
+   "2612.18985",
+   0.8481
+  ],
+  [
+   "2612.40964",
+   0.8457
+  ]
+ ]
+}

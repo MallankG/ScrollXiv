@@ -1,0 +1,126 @@
+{
+ "id": "2612.35428",
+ "title": "INTELLECT-4: Technical Report",
+ "authors": [
+  "Prime Intellect",
+  "Konstantin Dunas",
+  "Mika Senghaas",
+  "Daniel Auras",
+  "Xuan-Phi Nguyen",
+  "Fares Obeid",
+  "Garrett Goon",
+  "Florian Brand",
+  "Seth Karten",
+  "Sebastian Müller",
+  "Elie Bakouch",
+  "Mario Sieg",
+  "Alex Zhang",
+  "Radhika Gaonkar",
+  "Eli Gottlieb",
+  "Kyle Wong",
+  "Parker Pettit",
+  "Anirudh Ravichandran",
+  "Brendan Rappazzo",
+  "Ilija Lichkovski",
+  "Hubert Pyskło",
+  "Christian Reetz",
+  "Will Brown",
+  "Damian Barabonkov",
+  "Stu Cao",
+  "Andrew Kirillov",
+  "Simon Kirsten",
+  "Aiman Ismail",
+  "Sai Krishna",
+  "Scott Cabrinha",
+  "Minh Hoang",
+  "Kevin Thomas",
+  "Chi McIsaac",
+  "Jannik Straube",
+  "Johannes Hagemann",
+  "Vincent Weisser",
+  "Sami Jaghouar",
+  "Phi Nguyen"
+ ],
+ "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+ "published_at": "2026-12-22T00:00:00Z",
+ "summary": "We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation.",
+ "topics": [
+  "agents",
+  "efficiency",
+  "reinforcement-learning"
+ ],
+ "embedding": "+wD6AQAC+wAF/wX5BwUGAfkEBvoF9QH7+gb++P7gBwQCAv8F+v39+gEEAQMD/P4B+P4B/fwGAgEDBwT8AwnyBQME+vsAAQYKBvsCDAL/BQAC/vn9/QAA/gH+/QYA/gEEA/z3NwUA/AMC/AH//wf++wYCAwAGAf8AAP4EAQH5+hH9AQIC/v8FBAMA/wQCBwD59wwF/P38AAMF/P8CBf3yA/YC/gv79/v+/gIFAAAD/v/2AAMFAfr8Afn9//n///0F/wUC//3//AD7AQH9/fz/BAUH+fv+Avv/BQH///sD/90AAfoD+wkABQIEAwABBQYHA/QFAwH+8QQDEv0EAf4E/fML/gwGAP7//v709gb3AvsG/wEC/vX7+wb9BQT5+wEF+AL9//z8CfsDAAH+APsCC/8EAAL5BfoKCAME9vsD/+EHAgn+/gP4/PkCCAIGAf0M9gb+/QgU/QT9APwCAP8ABf8ECf0BCAAF/ggCAAT8+/r+Av0B/AcAAQD9/fz8CQIA",
+ "votes": 37,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 3,
+ "similar": [
+  [
+   "2612.11484",
+   0.8775
+  ],
+  [
+   "2605.23904",
+   0.8583
+  ],
+  [
+   "2612.21970",
+   0.8534
+  ],
+  [
+   "2612.35146",
+   0.8526
+  ],
+  [
+   "2612.41368",
+   0.844
+  ],
+  [
+   "2612.18226",
+   0.8438
+  ],
+  [
+   "2612.31345",
+   0.8413
+  ],
+  [
+   "2605.03042",
+   0.8389
+  ],
+  [
+   "2612.18627",
+   0.8381
+  ],
+  [
+   "2612.39625",
+   0.8378
+  ],
+  [
+   "2507.19457",
+   0.8367
+  ],
+  [
+   "2610.14224",
+   0.8364
+  ],
+  [
+   "2612.12838",
+   0.8332
+  ],
+  [
+   "2612.27713",
+   0.8327
+  ],
+  [
+   "2611.39809",
+   0.8321
+  ],
+  [
+   "2612.25636",
+   0.8317
+  ],
+  [
+   "2612.02442",
+   0.8312
+  ]
+ ]
+}

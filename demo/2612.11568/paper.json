@@ -1,0 +1,85 @@
+{
+ "id": "2612.11568",
+ "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+ "authors": [
+  "Yang Liu",
+  "Bo Wang",
+  "Enxi Wang",
+  "Luozhijie Jin",
+  "Yuqian Yao",
+  "Yikai Zhang",
+  "Xiaojie Li",
+  "Jianhan Liao",
+  "Yuchen Ni",
+  "Fengye Yuan",
+  "Xinchi Chen",
+  "Yining Zheng",
+  "Xipeng Qiu"
+ ],
+ "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+ "published_at": "2026-12-07T00:00:00Z",
+ "summary": "Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. These findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+ "topics": [
+  "language-models"
+ ],
+ "code_url": "https://github.com/Linxi000/attention-misalignment",
+ "embedding": "+AEA/wAECAEG/v8AAwcGBf39APwA/Qb/9P/1+f3kAgUIBfsE//wEAf4D/Pz//QH/+AAA9QEGCgkDCwQBAgLyBgD/+f36BPwDAgEFBAADCfgDAfr+AP8ABAL4+wD//QAE/wD5Mv8AAP0A+gH9/Aj+/AP+CQYLBAb7BAP8//35BA/8+AUD+QUCAwH8AQQFAwD/+BYD/vn9/QMA+P7+APz3Af4B8QgB+v38/wED+wIAAQb0Av4CBP3/Avv9BP0F/v0C/wj8AQUA9/39Afv8AgL7BQ0B+fr//f32BQf8BAEJA97+AAAC9wcDCgYE/PsDBgH8A/n+AAMB8wECEgL6AP0I+vcECgr6+wP7AQL39f77/fsAA/wCAvn6+/3/Av4B/vz+/P/9AAD9Cv0GBf8MAPoFCgIF/Qn/BPoMAgAH/fIA/N4CAAf+CQf4/QL6CAIE/QYIAAP7AAIV/Av8APcB/P39BP8EAv8BBAUAAwf8BAYE/vj9AP4CAgUE/v8AAQP/BgD8",
+ "votes": 109,
+ "featured_at": "2026-12-17T00:00:00Z",
+ "comments": 3,
+ "stars": 59,
+ "similar": [
+  [
+   "2612.11004",
+   0.8498
+  ],
+  [
+   "2612.35593",
+   0.8365
+  ],
+  [
+   "2504.19413",
+   0.8275
+  ],
+  [
+   "2604.27393",
+   0.819
+  ],
+  [
+   "2612.03355",
+   0.8151
+  ],
+  [
+   "2612.32047",
+   0.8073
+  ],
+  [
+   "2612.29005",
+   0.8055
+  ],
+  [
+   "2612.23105",
+   0.805
+  ],
+  [
+   "2612.38500",
+   0.8032
+  ],
+  [
+   "2611.38708",
+   0.8028
+  ],
+  [
+   "2612.12517",
+   0.8021
+  ],
+  [
+   "2612.35151",
+   0.8012
+  ],
+  [
+   "2612.37536",
+   0.8001
+  ]
+ ]
+}

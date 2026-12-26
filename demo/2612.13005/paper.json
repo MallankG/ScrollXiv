@@ -1,0 +1,80 @@
+{
+ "id": "2612.13005",
+ "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+ "authors": [
+  "Minkyung Kwon",
+  "Youngjin Shin",
+  "Jooho Son",
+  "Sangoh Kim",
+  "Seungryong Kim",
+  "Jin-Hwa Kim"
+ ],
+ "abstract": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that completes unobserved regions from a single image, but they generate objects in a normalized space without metric scale. We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views. It generates a city in overlapping chunks, first generating voxel occupancy from the input views, then a textured mesh within occupied voxels, and assembles the chunks into a complete mesh. Its main component, Masked Voxel Completion, trains the generative model to recover masked voxel tokens from the unmasked ones, so it learns to complete unobserved regions behind tall buildings. A geometry-anchored shortcut feeds the noisy latent and the observed geometry of every token to the decoder. Geo-Semantic Conditioning provides each chunk of a fixed metric size with a point cloud and image features aggregated from the input views. We train on real aerial images paired with city meshes, supplemented with synthetic data from public city models. On three cities unseen during training, MetroMesh reduces the Chamfer distance by 26-66% over the best baseline per city in the extremely sparse setting, and its distilled variant runs 1.2-2.0x faster than 2DGS.",
+ "published_at": "2026-12-08T00:00:00Z",
+ "summary": "We present MetroMesh, which brings this prior to city mesh generation from sparse aerial views.",
+ "topics": [
+  "3d",
+  "efficiency",
+  "vision"
+ ],
+ "code_url": "https://github.com/naver-ai/metro-mesh",
+ "embedding": "BQECBwMI9f4AA/33AgcCBPsLBv8G/AL9/gIA/P7iAwEG/wIB+gf8AgAE//oB/wH8/fwB9/4EAwQABgH+/wPzBAYC+/wCAQAFAAQGAfv//PoCAf4E/v8A//8F+Pn6Aff9BAQANfr/Bf4F/fn/+gT6/P4IAvgHAfn++wgC/wL5/Q0LBQIK/AMF/QT89wT9AwUB+gn+Afn2BQL6/QT+AQL+Bv76/Az8+fwF/gH7/QYDAgDw//8F/PYABQH2/P/7/wMC+/8D/QH+AP4D//z9/P8GAAIK/vYE/wMDCAD4A/r1+90BBPn7+AACB/8I/QIF/gP8CPn7AgH89QP8GP8DBQH///0BAw0E+gP7AgH1/vz/BwMDAPoF8/z+/vz+AwH8/fYKAfv6AQMACAABCQEGCP7/BgIDAgUGBQH9AQQF/foF/N39BQX//wf/AvsABQf+A/4HAAT++wYU9/sC+PkFAP//CP7+C/0IAQD+BQgF/QMFCPsC//8DAAgE/vv8BAD9A/z/",
+ "votes": 48,
+ "featured_at": "2026-12-09T00:00:00Z",
+ "comments": 2,
+ "stars": 42,
+ "similar": [
+  [
+   "2612.16851",
+   0.883
+  ],
+  [
+   "2512.14692",
+   0.8492
+  ],
+  [
+   "2612.11712",
+   0.8378
+  ],
+  [
+   "2612.19038",
+   0.8266
+  ],
+  [
+   "2612.07585",
+   0.8263
+  ],
+  [
+   "2612.34577",
+   0.8262
+  ],
+  [
+   "2612.30758",
+   0.8252
+  ],
+  [
+   "2612.17181",
+   0.823
+  ],
+  [
+   "2612.41443",
+   0.822
+  ],
+  [
+   "2612.38632",
+   0.8203
+  ],
+  [
+   "2612.17346",
+   0.8191
+  ],
+  [
+   "2612.22573",
+   0.8153
+  ],
+  [
+   "2612.01299",
+   0.8146
+  ]
+ ]
+}

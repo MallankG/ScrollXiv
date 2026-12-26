@@ -1,0 +1,72 @@
+{
+ "id": "2612.11702",
+ "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+ "authors": [
+  "Chaofan Luo",
+  "Zihao Yang",
+  "Wangbo Yu",
+  "Wenbo Hu",
+  "Xiao-Lei Li",
+  "Yiran Wang",
+  "Zhihang Zhong",
+  "Shaofeng Zhang",
+  "Ying Shan",
+  "Yanyong Zhang"
+ ],
+ "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
+ "published_at": "2026-12-07T00:00:00Z",
+ "summary": "We introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency.",
+ "topics": [
+  "generative-media",
+  "evaluation",
+  "3d"
+ ],
+ "code_url": "https://github.com/TencentARC/WorldRender",
+ "embedding": "/gH9AgUE9/v/BAf3BQz+BPsDAfoF+wX9+gP+/QLg//f+Bfz5+Qb6AvsGAv/6/wIB+/3/+AADAAIHCgP9AgLzCAEH/QEB//wDBAL/Af8B+vkEAf/9Af7+//v/8wEDAvr8CAX/MQT+BgIG/fkB/AL8+QEAAPoDBAP7AAEE/AP2BgsFAAEM+QUD/gUAAvoDBQH/+QsBA/kABAj9AAEAAAL7Avr7/wgA9v8C/QX5AQT/AwPsBQIAAfYBBQD3BAADBAUA/AcIAAAC/PkI/v/9+AH/AAYJ+Pz8/gQECP8AAwP4A90AAQAJ/AL+CwP+AQADBP0ABfQC+v4A+gj9F/38/gMG+/wD/A79+/j8AALy/wH6A/3//vsI/PX/AAD8Cfz7AP8BBAP4BPr4CAIEBwkFBvoACgH9/QkABP4GAf3+9P4CAd/6AQ3/+wYBAvr/AwkE/QEMAAMA+gEV/QEB/voB/vv+BgD8CgUFBAIFAAb//gIGB/YD/v8DAAUG/vz3/wH8Afr9",
+ "votes": 93,
+ "featured_at": "2026-12-08T00:00:00Z",
+ "comments": 2,
+ "stars": 160,
+ "similar": [
+  [
+   "2612.39578",
+   0.8826
+  ],
+  [
+   "2612.35523",
+   0.8733
+  ],
+  [
+   "2612.29238",
+   0.8715
+  ],
+  [
+   "2612.12528",
+   0.862
+  ],
+  [
+   "2612.30758",
+   0.8614
+  ],
+  [
+   "2612.11686",
+   0.8583
+  ],
+  [
+   "2612.31529",
+   0.8571
+  ],
+  [
+   "2612.09618",
+   0.8564
+  ],
+  [
+   "2612.13504",
+   0.8523
+  ],
+  [
+   "2612.22951",
+   0.8515
+  ]
+ ]
+}

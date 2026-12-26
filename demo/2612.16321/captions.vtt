@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:02.115
+Online shops run on pictures,
+
+00:00:02.115 --> 00:00:03.670
+and many of them are messy.
+
+00:00:03.890 --> 00:00:05.840
+General AI models see them,
+
+00:00:05.840 --> 00:00:07.650
+but do not really know shopping.
+
+00:00:08.430 --> 00:00:10.790
+A shop needs AI for many jobs.
+
+00:00:10.995 --> 00:00:12.970
+Finding a product from a photo,
+
+00:00:12.970 --> 00:00:14.095
+helping shoppers,
+
+00:00:14.095 --> 00:00:15.920
+and blocking bad content.
+
+00:00:16.110 --> 00:00:17.423
+And it all has to be quick and
+
+00:00:17.423 --> 00:00:18.150
+cheap.
+
+00:00:18.965 --> 00:00:20.915
+So the team took a general model
+
+00:00:20.915 --> 00:00:22.760
+and trained it on shop data.
+
+00:00:22.970 --> 00:00:24.933
+They added skills step by step,
+
+00:00:24.933 --> 00:00:26.720
+checking that old ones stayed.
+
+00:00:26.935 --> 00:00:28.623
+In the end, separate skills were
+
+00:00:28.623 --> 00:00:30.140
+joined in one model.
+
+00:00:30.900 --> 00:00:32.650
+On picking out the brand name,
+
+00:00:32.650 --> 00:00:34.288
+the small version reached about
+
+00:00:34.288 --> 00:00:35.840
+eighty seven percent.
+
+00:00:36.055 --> 00:00:38.230
+A similar open model reached about
+
+00:00:38.230 --> 00:00:39.250
+seventy two.
+
+00:00:40.075 --> 00:00:41.400
+So for a special job,
+
+00:00:41.400 --> 00:00:42.740
+train a specialist.
+
+00:00:42.955 --> 00:00:44.430
+Do note that the main shopping
+
+00:00:44.430 --> 00:00:46.150
+test was built in house.

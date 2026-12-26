@@ -1,0 +1,76 @@
+{
+ "id": "2612.29408",
+ "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+ "authors": [
+  "Hanoona Rasheed",
+  "Mohammed Irfan Kurpath",
+  "Mohamed Atef Abouelhadid",
+  "Ankan Deria",
+  "Diaa Addeen Abuhani",
+  "Mazen Hany",
+  "Jaseel Muhammad",
+  "Fadillah Adamsyah Maani",
+  "Md Haider Zama",
+  "Bin Ren",
+  "Mubarak Shah",
+  "Ming-Hsuan Yang",
+  "Hisham Cholakkal",
+  "Fahad Shahbaz Khan",
+  "Salman Khan"
+ ],
+ "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+ "published_at": "2026-12-17T18:54:49Z",
+ "summary": "We introduce AutoCV-Bench, 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget.",
+ "topics": [
+  "vision",
+  "efficiency"
+ ],
+ "code_url": "https://github.com/mbzuai-oryx/autocv-bench",
+ "embedding": "/QICAAYFAQL+/AvzAwgA/fsDCv7/+v77/QAD9f/h//4KBQD8/f8B+QAC//wA+gD99/0E+QME+gQGBwT/BAbxBQUG/P0CAgEG/wIBAQP4APj+/Pr7AwUA+wcA/QECAPkAAvgANAUCA/oE+vv7/gEAAwAC/v0CAAT/+QEF/P79BBAEAg0E/vwGAwcD+/36CAX+9gj8AwD4CAMDBAEBAADzBgH++gwA9vsAAAUD/wEC/QDw/vwE/vkBAQD7//r+Av8E+gQCAgP8AP4C/wD+/Pf7AgEF+fj9APsAAgj+AP8AAdr+/vz+/wH/B/0EBAADAAT+Bfj6AAUB8wIDEfcD//gA+/oB/QYDAQMB/v/3+gL8BwIBAP0BAfn6+gMBCgH+/foOAgX3A/7/D/4BCf0GAvv7DAAFAwkBAv/+BAMB9f0GBeACAQUA+wH3//z8/wgDAgIK+gv//QUV+gAE//UFAgMADv4CBgIAAQEG/wj9BAcDA/r9//z9+wgDAwL4/QT6AgL8",
+ "votes": 51,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 4,
+ "stars": 51,
+ "similar": [
+  [
+   "2612.13699",
+   0.833
+  ],
+  [
+   "2612.15996",
+   0.8234
+  ],
+  [
+   "2612.35146",
+   0.8211
+  ],
+  [
+   "2612.28879",
+   0.8144
+  ],
+  [
+   "2506.01844",
+   0.8144
+  ],
+  [
+   "2612.31345",
+   0.8126
+  ],
+  [
+   "2612.39846",
+   0.8099
+  ],
+  [
+   "2612.06392",
+   0.8079
+  ],
+  [
+   "2612.18627",
+   0.8073
+  ],
+  [
+   "2612.19038",
+   0.8056
+  ]
+ ]
+}

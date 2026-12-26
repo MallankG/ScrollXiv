@@ -1,0 +1,73 @@
+{
+ "id": "2612.37032",
+ "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+ "authors": [
+  "Yifan Yang",
+  "Yanlin Jin",
+  "Bowen Yang",
+  "Yunliang Wang",
+  "Zishuo Li",
+  "Zhaowen Zhou",
+  "Changtao Miao",
+  "Zhao Zhang",
+  "Qun Zhang",
+  "Yingtian Xu",
+  "Bo Zhang",
+  "Zhe Li",
+  "Kai Zhu"
+ ],
+ "abstract": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
+ "published_at": "2026-12-22T00:00:00Z",
+ "summary": "We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. FeelFormer improves response vIoU over tactile specialists.",
+ "topics": [
+  "robotics"
+ ],
+ "code_url": "https://github.com/ant-research/Touch-AoE",
+ "embedding": "+gID/P0GBf//AwD5/ggD/gAH+wIF+gL6+gL8/PzmAQYCAvsE/f78/PsAAf8H/gP//fsB+wMGCQQEBQD+BwT3DAQB/foE+wEAAwIC///3+Pv8BvkB/QIJ+gIC8gP6/vwABv74Mfz+B/oF/f/79QcDAPn8BQAFBAf1AgEA+v32/REB9Qf+9wECAv8ABgoBAQb+/g37Af//AwX9A/79Bf37BP0A+goC8P7+/wT+/wIFBQT3+f4LBPgDA/0BCfwFAgMC/gYD/gAA+AUACgL9AgP7BAUJ/gAF+gEACAT9APz+/t8CAf8B+gH7DPcC/vwDAwECBfYE9wAB/QQBEAD9/PoD+fsFAQv9///2/f/x+P37+vz/B/kE+Pb7/QP+C/4BBPcDBAX7AfwBCgUECAALBf/6BgP+AAQABwEH/QEG+f8JBd0BBAz5Agj5Avz5AgkIAgAL/QH2+gUU/QH++/MG9f0C/QD/BPr9/QYI/Qf7BQYAA/7/AP0HAAUCAvz9/QcBBP4C",
+ "votes": 33,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 2,
+ "stars": 11,
+ "similar": [
+  [
+   "2612.24835",
+   0.9051
+  ],
+  [
+   "2612.13532",
+   0.8879
+  ],
+  [
+   "2612.24998",
+   0.8782
+  ],
+  [
+   "2612.24999",
+   0.8546
+  ],
+  [
+   "2611.40739",
+   0.8544
+  ],
+  [
+   "2612.09718",
+   0.8359
+  ],
+  [
+   "2612.28983",
+   0.831
+  ],
+  [
+   "2612.28590",
+   0.8276
+  ],
+  [
+   "2612.37522",
+   0.8263
+  ],
+  [
+   "2612.04362",
+   0.8246
+  ]
+ ]
+}

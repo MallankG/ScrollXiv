@@ -1,0 +1,80 @@
+{
+ "id": "2612.15230",
+ "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+ "authors": [
+  "Xikai Liu",
+  "Chunyang Li",
+  "Yingxin Li",
+  "Kaiyu Jiang",
+  "Bin Wen",
+  "Tingting Gao"
+ ],
+ "abstract": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning); and (2) an evolution loop restricted to practice tasks that performs bottom-up diagnosis from judge-independent execution signals, applies ledger-guided single-layer edits, and filters candidates via a three-state acceptance gate. We evaluate SearchEvo on DRACO, ResearchRubrics, BrowseComp, and WideSearch using frozen DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen3.5-9B backbones. SearchEvo outperforms six external harnesses across model scales, improving DRACO scores by up to 10.1 points over the strongest external baseline, reducing tool calls by a factor of up to 6.9, and lowering end-to-end cost by up to 57%. Under uncapped evolution, DeepSeek-V4.1-Flash-1017 reaches 82.4 on ResearchRubrics and 88.3% accuracy on the full BrowseComp benchmark. These gains also generalize to unseen tasks. Harnesses evolved solely on the DRACO practice set transfer unchanged to ResearchRubrics, yielding zero-shot gains of up to 15.9 points.",
+ "published_at": "2026-12-09T00:00:00Z",
+ "summary": "We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, zero-cache gateway, and judge) from four causally ordered Evolvable Execution Layers (retrieval tools, evidence memory, loop control, and research planning)...",
+ "topics": [
+  "agents"
+ ],
+ "embedding": "+P3+Av4D+gMG/QkACAcG//cGA/wC/gMA/AX+/PzfAfYHAQMB/P0AAgQF/wH/AQIC9AP3+AEJBAEGC/0BBwX0CAcF+f39CAUF/gAEDf8CCfv//QP///wCAAYDAgEB/fwE/AP/NAEFAP0B+QEAAf8CAAgBAQL/AgP/+P0DAf/8/w7+/wAC+wUBAvwB+QP4BgX87w8B/vn2/QQA+vgDAv36/fkB+goA8/4A/QEDAP0A+/v1AQL+A/v7Bfj8/v0CCvz+BAMA/QMB/v8EBwH4AwEA+gQH+QL9AAD7AQMCBf3/At/z+wAA+gUAAQb6A/wFBP0G/vwDAwEH8AUAFgP//wMA/PMHBAn8BP8B+wHz+wD7/P0FAAEF//X4/gD9/wT9/P0D/gT7Avr5CfsF/gEA/QIDCQAI/v8BBfoGBgAB+PkGA+D//wT7BgX5AP76CQADAQMHAAYA/Qka/AMAAfkG/P/9CfwCCfwCAf4CAwcGBv8B/vkF/v0A/QP9AP/6+wP+CQYC",
+ "votes": 38,
+ "featured_at": "2026-12-11T00:00:00Z",
+ "comments": 2,
+ "similar": [
+  [
+   "2612.28290",
+   0.8853
+  ],
+  [
+   "2612.16984",
+   0.8838
+  ],
+  [
+   "2610.14224",
+   0.8824
+  ],
+  [
+   "2612.39766",
+   0.8531
+  ],
+  [
+   "2612.41368",
+   0.8527
+  ],
+  [
+   "2612.12838",
+   0.8526
+  ],
+  [
+   "2611.09218",
+   0.8503
+  ],
+  [
+   "2612.29491",
+   0.8484
+  ],
+  [
+   "2612.28028",
+   0.8472
+  ],
+  [
+   "2612.41450",
+   0.8449
+  ],
+  [
+   "2612.21234",
+   0.8399
+  ],
+  [
+   "2612.18769",
+   0.8374
+  ],
+  [
+   "2612.29132",
+   0.8348
+  ],
+  [
+   "2612.24800",
+   0.8339
+  ]
+ ]
+}

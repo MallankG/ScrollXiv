@@ -1,0 +1,73 @@
+{
+ "id": "2612.34691",
+ "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+ "authors": [
+  "Shuqi Lu",
+  "Hongwang Xiao",
+  "Hui Wang",
+  "Haotian Liu",
+  "Angxiao Yue",
+  "Chaofan Li",
+  "Si Cheng",
+  "Rong Liu",
+  "Minghui Jiang",
+  "Hongteng Xu",
+  "Qiwei Ye",
+  "Zheng Liu"
+ ],
+ "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+ "published_at": "2026-12-21T00:00:00Z",
+ "summary": "We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary...",
+ "topics": [
+  "science",
+  "agents"
+ ],
+ "code_url": "https://github.com/ShuqiLu/LiveGeneBench",
+ "embedding": "+QAAAAQABQUB/AT3BgUCAfYE/QAC/Qf9+gX/AfzgBAEKAAIA/v77AwADBAAEAwED+/3//AINBP8BAv0CBAbzBwkG+vkDAQIDAwUECAP8Cf///v8B/AH++/8B//sHAfoEA/4ANwMA+AT+9vz8AQIAAAgBAQMJAPz8AP8CAQQC/w7++woG+AIA/vz89/39AgP49AYIAfn+AwP//foFB/78/voD+Q8A+P4ABgEE/QME+Pz4/wAFA/n9BP37AAAC/gQG/QP/+QH+/v0DBwH8+/37/gsC/QD8BPcAAAAHA/0FAt36/f37/wH9Bf8CB/0A/v4CA/cDBf4G9QP+FP//B/wB//YGAQb5/P37/vz09/z8//8GA/sH+/r9/AL8AwcA/wEF9vsAB/gBD/wHAgAD9fkDBf4DA/8BBf4HBP8D/PX+AN8I/gP+AQr5/v4B/gcFAP8K+wD5AQIW+gQG//kD/vgBCPoGCP77/P0IAgQFBwL7//0G/AD+/Ab+CQH/+wMC/Qz7",
+ "votes": 33,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 2,
+ "stars": 23,
+ "similar": [
+  [
+   "2612.34550",
+   0.8506
+  ],
+  [
+   "2612.25928",
+   0.8461
+  ],
+  [
+   "2612.01540",
+   0.8236
+  ],
+  [
+   "2612.18769",
+   0.8157
+  ],
+  [
+   "2612.35038",
+   0.8142
+  ],
+  [
+   "2612.35112",
+   0.8114
+  ],
+  [
+   "2605.03042",
+   0.8108
+  ],
+  [
+   "2612.10395",
+   0.8081
+  ],
+  [
+   "2612.37602",
+   0.8042
+  ],
+  [
+   "2612.16318",
+   0.8004
+  ]
+ ]
+}

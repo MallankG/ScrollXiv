@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.050 --> 00:00:01.775
+Ask a video model to draw a path
+
+00:00:01.775 --> 00:00:02.850
+through a maze,
+
+00:00:02.850 --> 00:00:04.190
+and it may look right.
+
+00:00:04.390 --> 00:00:06.015
+But did it work out the answer,
+
+00:00:06.015 --> 00:00:07.580
+or just copy a pattern?
+
+00:00:08.395 --> 00:00:09.920
+So the authors built a ladder of
+
+00:00:09.920 --> 00:00:10.770
+tests.
+
+00:00:10.945 --> 00:00:12.745
+It starts with tasks the model has
+
+00:00:12.745 --> 00:00:13.757
+trained on.
+
+00:00:13.757 --> 00:00:15.570
+Then it mixes the rules.
+
+00:00:15.805 --> 00:00:17.155
+Then come new tasks,
+
+00:00:17.155 --> 00:00:17.955
+and at last,
+
+00:00:17.955 --> 00:00:19.770
+a completely different test.
+
+00:00:20.530 --> 00:00:21.605
+Before training,
+
+00:00:21.605 --> 00:00:23.690
+the models scored close to zero.
+
+00:00:23.895 --> 00:00:24.920
+After training,
+
+00:00:24.920 --> 00:00:27.240
+they did well on familiar tasks.
+
+00:00:27.450 --> 00:00:28.750
+But on new tasks,
+
+00:00:28.750 --> 00:00:30.670
+they fell back to almost nothing.
+
+00:00:31.420 --> 00:00:33.045
+They even learned each rule on its
+
+00:00:33.045 --> 00:00:33.745
+own.
+
+00:00:33.920 --> 00:00:35.170
+Put the rules together,
+
+00:00:35.170 --> 00:00:36.440
+and it fell apart.
+
+00:00:37.275 --> 00:00:39.500
+So for now, video models draw.
+
+00:00:39.500 --> 00:00:41.040
+They do not really reason.
+
+00:00:41.285 --> 00:00:42.973
+Big commercial models were not
+
+00:00:42.973 --> 00:00:44.873
+tested, and training them on
+
+00:00:44.873 --> 00:00:46.770
+puzzles from the start might help.

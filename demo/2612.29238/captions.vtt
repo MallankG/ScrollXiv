@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.815
+AI can now make worlds you can
+
+00:00:01.815 --> 00:00:02.980
+look around in.
+
+00:00:03.200 --> 00:00:04.400
+They look beautiful.
+
+00:00:04.400 --> 00:00:06.010
+But do they hold together?
+
+00:00:06.830 --> 00:00:08.205
+WorldAtlas looks at the whole
+
+00:00:08.205 --> 00:00:10.690
+world, not only the first picture.
+
+00:00:10.915 --> 00:00:12.090
+How good it looks,
+
+00:00:12.090 --> 00:00:13.603
+and whether it stays the same from
+
+00:00:13.603 --> 00:00:14.740
+every side.
+
+00:00:14.955 --> 00:00:16.480
+Whether things move as they
+
+00:00:16.480 --> 00:00:18.117
+should, and whether it follows
+
+00:00:18.117 --> 00:00:19.330
+your controls.
+
+00:00:20.100 --> 00:00:21.988
+Until now, each type of model had
+
+00:00:21.988 --> 00:00:23.180
+its own test.
+
+00:00:23.405 --> 00:00:24.830
+Here, all of them get the same
+
+00:00:24.830 --> 00:00:27.040
+start and the same instruction.
+
+00:00:27.275 --> 00:00:28.675
+Then the results are compared as
+
+00:00:28.675 --> 00:00:29.675
+videos.
+
+00:00:29.675 --> 00:00:31.590
+Forty four models took part.
+
+00:00:32.360 --> 00:00:34.147
+The best looking models often had
+
+00:00:34.147 --> 00:00:35.660
+weak camera control,
+
+00:00:35.660 --> 00:00:37.080
+or strange physics.
+
+00:00:37.260 --> 00:00:38.823
+And in long sessions,
+
+00:00:38.823 --> 00:00:40.748
+a smooth world can slowly forget
+
+00:00:40.748 --> 00:00:41.850
+what it looked like.
+
+00:00:42.665 --> 00:00:44.640
+So do not judge an AI world by its
+
+00:00:44.640 --> 00:00:45.680
+first picture.
+
+00:00:45.905 --> 00:00:47.817
+This paper gives us the ruler.
+
+00:00:47.817 --> 00:00:50.130
+Building better worlds comes next.

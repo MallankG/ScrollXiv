@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.020 --> 00:00:01.370
+People come and go.
+
+00:00:01.370 --> 00:00:02.170
+They interrupt,
+
+00:00:02.170 --> 00:00:03.800
+and they change their minds.
+
+00:00:04.050 --> 00:00:06.025
+Most robots stop and think,
+
+00:00:06.025 --> 00:00:07.550
+but the world does not stop with
+
+00:00:07.550 --> 00:00:08.250
+them.
+
+00:00:08.960 --> 00:00:10.848
+This robot has a fast part and a
+
+00:00:10.848 --> 00:00:11.860
+slow part.
+
+00:00:12.070 --> 00:00:13.870
+The fast one talks with people,
+
+00:00:13.870 --> 00:00:15.433
+and stops at once if something is
+
+00:00:15.433 --> 00:00:16.410
+unsafe.
+
+00:00:16.600 --> 00:00:18.563
+The slow one runs the whole job in
+
+00:00:18.563 --> 00:00:19.670
+the background.
+
+00:00:20.485 --> 00:00:22.185
+Here is a tricky problem:
+
+00:00:22.185 --> 00:00:23.747
+by the time a plan is ready,
+
+00:00:23.747 --> 00:00:25.280
+it may be out of date.
+
+00:00:25.525 --> 00:00:27.000
+So each plan is tied to what
+
+00:00:27.000 --> 00:00:27.975
+caused it.
+
+00:00:27.975 --> 00:00:29.050
+If that is over,
+
+00:00:29.050 --> 00:00:30.450
+the plan is dropped.
+
+00:00:31.245 --> 00:00:32.458
+To run all day,
+
+00:00:32.458 --> 00:00:34.360
+it must not fill up its memory.
+
+00:00:34.565 --> 00:00:36.077
+In an eight hour test,
+
+00:00:36.077 --> 00:00:38.040
+tidy memory cut the use by about
+
+00:00:38.040 --> 00:00:39.260
+ninety percent.
+
+00:00:40.085 --> 00:00:41.948
+So a helpful robot is not only
+
+00:00:41.948 --> 00:00:42.735
+smart.
+
+00:00:42.735 --> 00:00:44.180
+It is also present.
+
+00:00:44.370 --> 00:00:45.945
+For now it uses a fixed set of
+
+00:00:45.945 --> 00:00:46.945
+skills.
+
+00:00:46.945 --> 00:00:49.080
+Learning new ones is future work.

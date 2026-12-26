@@ -1,0 +1,121 @@
+{
+ "id": "2612.31362",
+ "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+ "authors": [
+  "Shengqiong Wu",
+  "Yu Zhao",
+  "Tianjie Ju",
+  "Jundong Xu",
+  "Bobo Li",
+  "Jingkang Yang",
+  "Shulin Tian",
+  "Daoan Zhang",
+  "Yanguang Zhao",
+  "Xuan Ju",
+  "Haoyu Zhao",
+  "Yuchen Zhou",
+  "Xiangtai Li",
+  "Zhedong Zheng",
+  "Joy Hsu",
+  "Xin Kong",
+  "Ruining Li",
+  "Cheng Zhang",
+  "Chengzu Li",
+  "Jiafei Duan",
+  "Yu Bryan Zhou",
+  "Kenneth Li",
+  "Chuanxia Zheng",
+  "Lei Cui",
+  "Furu Wei",
+  "Elisa Ricci",
+  "Nanyun Peng",
+  "Paul Pu Liang",
+  "Ziwei Liu",
+  "Heng Ji",
+  "Steven K. Feiner",
+  "Kai-Wei Chang",
+  "Jianfei Cai",
+  "Jiebo Luo",
+  "Yong Jae Lee",
+  "Nicu Sebe",
+  "Andrew J. Davison",
+  "Ming-Hsuan Yang",
+  "Hao Fei"
+ ],
+ "abstract": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
+ "published_at": "2026-12-18T00:00:00Z",
+ "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI).",
+ "topics": [
+  "robotics",
+  "vision",
+  "3d"
+ ],
+ "code_url": "https://github.com/spatial-agi/awesome-spatial-intelligence",
+ "embedding": "AfsH/QUDAwEGAAX4AgoC/vgGBvcD/AD++Ab7/PnmBQQJ//b+/Af+AP7/Bf3/+//8+Pj++/wDAAgCCgH+BwPzAgUC+voD+P8EAwAJ/vwBA/oDBvgD/QL6/QYE+gD8/wH+Bf0BNv7+CAEF+//2+wr6/fsKAAADBAD8AQcC/wL2AAv+/ggF/gYFBQUA+AMDAwj+/gwC/v/8AwP6APv7AAT2BP0D/w0C+Pz/Av/+AAEB/gPyAv0BAvsEAP75AfwC/gICAAEE/wb6/P8D/fr8AfwEBQII/fsF/AD7Bv79A/0C++D+AQD7/gAAC/8L/f8CAQD+Cfb+AwcA+QAAFPwEBvsF//oFAQT/+/z5/gD69v76BgAAAv0F/fb+AQD8CAT8AAEJ/f79/wIBEAD+DvsNBAAADQL/Agb+BfcGAwEF+/oC/9wHAgX++QQCAvz6AgMB/P4HAAj1/wkZ/AT/Avf9//kACPsABwICAAEF/wcAAQUAAvn8//n/+gT/Af75/AP3Bv75",
+ "votes": 157,
+ "featured_at": "2026-12-22T00:00:00Z",
+ "comments": 2,
+ "stars": 46,
+ "similar": [
+  [
+   "2612.18693",
+   0.8595
+  ],
+  [
+   "2612.14252",
+   0.8579
+  ],
+  [
+   "2612.38632",
+   0.8516
+  ],
+  [
+   "2612.19038",
+   0.8476
+  ],
+  [
+   "2611.39809",
+   0.8467
+  ],
+  [
+   "2612.29393",
+   0.8456
+  ],
+  [
+   "2612.39846",
+   0.8437
+  ],
+  [
+   "2612.28817",
+   0.8326
+  ],
+  [
+   "2612.17181",
+   0.8315
+  ],
+  [
+   "2612.28983",
+   0.8279
+  ],
+  [
+   "2612.22951",
+   0.825
+  ],
+  [
+   "2612.29238",
+   0.821
+  ],
+  [
+   "2612.13699",
+   0.8194
+  ],
+  [
+   "2612.35593",
+   0.8154
+  ],
+  [
+   "2612.14607",
+   0.8148
+  ]
+ ]
+}

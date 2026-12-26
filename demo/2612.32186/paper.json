@@ -1,0 +1,51 @@
+{
+ "id": "2612.32186",
+ "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+ "authors": [
+  "Mingfei Lu",
+  "Xixuan Hao",
+  "Zinuo Li",
+  "Xichong Zhang",
+  "Zhuo Cai"
+ ],
+ "abstract": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly to ReSink, a training-free rule that evaluates only the boundary token from a zero linear state while passing prefix states to all subsequent tokens. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead. Across seven KV eviction policies, three sparse routers, long-video QA, and mid-CoT reasoning, ReSink consistently outperforms prior sink remedies without extra KV slots. It maintains stable perplexity and loop-free generation up to 1M tokens, and integrates directly into unmodified vLLM and SGLang to substantially improve valid goodput.",
+ "published_at": "2026-12-19T00:00:00Z",
+ "summary": "Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. ReSink uses no extra KV slots or special tokens, avoids RoPE drift on pinned sinks, and adds under 0.7% latency overhead.",
+ "topics": [
+  "language-models"
+ ],
+ "embedding": "+AD+AfkA/QAE+gP7CAoFBfkBA/kJ+wYB/AID///aAv7+BP/99QH+BfsHAfkC9/7+/AL6+wcHAggLCAb7AwX3AgEE/wL+BwEB/gMEAQQCBP8G//z5/AL5/gH8+QEC/vgCAAX8MwEB+/sC/PwA9wX++gMAB/8JAAEB+QL9+gX4/gsDAAEDAAEAAwH8A/v/BQQC8g36//sCAgYC8QQCAf77A/399wn8+gD6/PwB/wIA+wXy+v0F+/r9BwP4A/sABPwE/gf//f4E/P4ABP38Bf//BQgE+f8B/wP8AAUAAQIE/9r6Av8E9gYBCwL6/vb/BAAFA/kB/gAG+AACFfgEAQIFAv8AAwgCAQH7APz0/P/5//wDBPwB/P3//fz7/gP9/P8BBgX+AgH4BwD+BQcC//YADP8L/wMBCf0CBv8CAP4E/d4CAAQDCAP8/QL4CwkD/gEN/QP8/wYU/gT8/wEG//sDBgEBBv8GBQAKAgH7AAIH/v/+//sD/gcD//37/wb9AwD2",
+ "votes": 72,
+ "featured_at": "2026-12-25T00:00:00Z",
+ "comments": 1,
+ "similar": [
+  [
+   "2612.10052",
+   0.8731
+  ],
+  [
+   "2612.20844",
+   0.8657
+  ],
+  [
+   "2612.16310",
+   0.8501
+  ],
+  [
+   "2612.32044",
+   0.84
+  ],
+  [
+   "2612.16368",
+   0.8396
+  ],
+  [
+   "2309.06180",
+   0.8356
+  ],
+  [
+   "2612.35527",
+   0.8278
+  ]
+ ]
+}

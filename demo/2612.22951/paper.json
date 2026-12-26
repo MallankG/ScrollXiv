@@ -1,0 +1,79 @@
+{
+ "id": "2612.22951",
+ "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+ "authors": [
+  "Canyu Zhao",
+  "Xunzhi Xiang",
+  "Zhu Yu",
+  "Wenbo Hu",
+  "Kunhao Liu",
+  "Hao Chen",
+  "Mingyu Liu",
+  "Weijie Wang",
+  "Hua Geng",
+  "Duochao Shi",
+  "Liyang Li",
+  "Ying Shan",
+  "Chunhua Shen"
+ ],
+ "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+ "published_at": "2026-12-14T00:00:00Z",
+ "summary": "We propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes.",
+ "topics": [
+  "agents",
+  "3d",
+  "generative-media"
+ ],
+ "code_url": "https://github.com/TencentARC/JiT-World",
+ "embedding": "+wEC/gQF/AEBAQj9AggD//QBA/wI/Ab89/77//7mAgAEA/v8+f39AgEEAvz7+gUA+vr+9vsAAgEGCQP7AQD3BAYH/gEG//8GAwAFAAP//vr+AAD/+wAA/v4C9QMAAQACAQUBOAH/BwEG/Pv+/Qb6AQECBPwABQH7AgkD+QP1AQ4D/wEJ+wUAAgMC/P0GCAT7/QcLAvv+/gP/AAH8BP33Afj9/gkC9QD+A//5/AP/BAPtBgEIAPkGA/r6Af///gIG+gUEAQP9+PsCAf/7AP0E/wQF+Pn/AP0DBAD/APr8A939/gICAAL3CQME+wIABP7+B/cCAQD+8wYAGPwDAAMF/PcDAQn9/vr5/gP0+//4BQD9/v0F/vH9BAD9C///+AAHAAL3BQH5Cv4CCQEFBPkABgEGBAf+/voCBP8E9v0A/tz/AwX8/gYCBP8CBQUGAwEL/wcAAAUZ/AYD/vcC/Pv/Bfv8BAMG/wIB/wkFAAYBAPYD+vgEAgIDAAD8/wT6B/75",
+ "votes": 75,
+ "featured_at": "2026-12-16T00:00:00Z",
+ "comments": 3,
+ "stars": 138,
+ "similar": [
+  [
+   "2612.26709",
+   0.9087
+  ],
+  [
+   "2612.29238",
+   0.8945
+  ],
+  [
+   "2612.09618",
+   0.8825
+  ],
+  [
+   "2612.17181",
+   0.8758
+  ],
+  [
+   "2612.28983",
+   0.8751
+  ],
+  [
+   "2612.07890",
+   0.8719
+  ],
+  [
+   "2612.12528",
+   0.8681
+  ],
+  [
+   "2611.35062",
+   0.8655
+  ],
+  [
+   "2612.38306",
+   0.8646
+  ],
+  [
+   "2612.34622",
+   0.862
+  ],
+  [
+   "2612.39578",
+   0.8612
+  ]
+ ]
+}

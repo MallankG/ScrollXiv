@@ -1,0 +1,54 @@
+{
+ "id": "2612.13082",
+ "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+ "authors": [
+  "Hongjin Qian",
+  "Jingsong Gao",
+  "Lei Xiong",
+  "Yuyang Hu",
+  "Guanting Dong",
+  "Yutao Zhu",
+  "Zhicheng Dou",
+  "Zheng Liu"
+ ],
+ "abstract": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage. Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances. We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement. Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+ "published_at": "2026-12-09T00:00:00Z",
+ "summary": "Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances.",
+ "topics": [
+  "language-models",
+  "science",
+  "agents"
+ ],
+ "code_url": "https://github.com/qhjqhj00/OpticsLab",
+ "embedding": "9QIDAgH//QP8+gb6AgUE+vv/BAAG9//7+wgA+/ziA/0ABAEA/Pv5BQP7/gAF+QL9+P769v8B/AYCBQH/AQXyBgYC//gGAAACAgEFBP/5CPz99vz//QL+AAED/v/7Av/+A/sFOwH9/QAD/vz+/gYAAgT9/f4H+gH8/QX9+gX3/goAAgf7/v8FAgH6AQj9Bgf7+wv+Avv8BQQB/QX+AAf4AvwEAgr5/P8DAv3/Af78+gPzAPwD//8BBAD8+fv8//0D/gX8Af/79/sFAQIGBAAHAwIE9/b8/Pr9AwP+AP8F99f+/f8I/QMBCAICA/32Afz9AvsCAQT79wP/EwACAP0B/gACBQYBAQL/AP36+gP9A/sEA/sFAff++gT++wMGA/4JAAD8C/z/EP8KA/4DAP8FEgQAAwIBAQIABv0D+v8BAd4ACQz4/gP6AP76Av8FBQAG+gMABgEX/QEHCP/8AQABCPwDA/8CBQIIBAT+CAEC/fr//P0B/gQAAP0DAgABCP0C",
+ "votes": 48,
+ "featured_at": "2026-12-10T00:00:00Z",
+ "comments": 5,
+ "stars": 45,
+ "similar": [
+  [
+   "2612.18501",
+   0.8375
+  ],
+  [
+   "2612.37602",
+   0.8371
+  ],
+  [
+   "2612.25628",
+   0.8259
+  ],
+  [
+   "2612.34082",
+   0.8208
+  ],
+  [
+   "2612.35038",
+   0.815
+  ],
+  [
+   "2612.00957",
+   0.8048
+  ]
+ ]
+}

@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.228
+A good teacher looks at your
+
+00:00:01.228 --> 00:00:02.840
+mistakes before giving you
+
+00:00:02.840 --> 00:00:03.670
+homework.
+
+00:00:03.895 --> 00:00:05.382
+This method does the same for an
+
+00:00:05.382 --> 00:00:06.220
+AI.
+
+00:00:07.000 --> 00:00:08.575
+The model tries tasks in a
+
+00:00:08.575 --> 00:00:09.912
+computer terminal,
+
+00:00:09.912 --> 00:00:11.580
+and its attempts are saved.
+
+00:00:11.790 --> 00:00:13.715
+They show which steps it misses,
+
+00:00:13.715 --> 00:00:15.178
+and new tasks are built around
+
+00:00:15.178 --> 00:00:16.180
+those steps.
+
+00:00:16.415 --> 00:00:17.415
+Then it trains,
+
+00:00:17.415 --> 00:00:19.060
+and the cycle starts again.
+
+00:00:19.885 --> 00:00:21.973
+Some new tasks take an old one and
+
+00:00:21.973 --> 00:00:23.490
+add the skill it lacks.
+
+00:00:23.705 --> 00:00:25.168
+Others start in the middle,
+
+00:00:25.168 --> 00:00:26.530
+at a point the model reached
+
+00:00:26.530 --> 00:00:27.400
+before.
+
+00:00:28.160 --> 00:00:30.472
+On a well known terminal test,
+
+00:00:30.472 --> 00:00:32.260
+it used to solve about forty three
+
+00:00:32.260 --> 00:00:33.990
+percent on the first try.
+
+00:00:34.205 --> 00:00:35.418
+After this training,
+
+00:00:35.418 --> 00:00:36.905
+it solved about sixty three
+
+00:00:36.905 --> 00:00:37.740
+percent.
+
+00:00:38.555 --> 00:00:40.180
+So do not just give an AI more
+
+00:00:40.180 --> 00:00:41.268
+practice.
+
+00:00:41.268 --> 00:00:42.890
+Give it the right practice.
+
+00:00:43.115 --> 00:00:44.990
+These results are for one model,
+
+00:00:44.990 --> 00:00:47.170
+so others may gain more or less.

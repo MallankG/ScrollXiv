@@ -1,0 +1,27 @@
+{
+ "id": "2612.07628",
+ "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+ "authors": [
+  "Minhyuk Hwang",
+  "Joonghyuk Shin",
+  "Jaesik Park"
+ ],
+ "abstract": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.",
+ "published_at": "2026-12-04T00:00:00Z",
+ "summary": "We provide extensive analyses, probing how game logic evolves inside the model.",
+ "topics": [
+  "reinforcement-learning"
+ ],
+ "code_url": "https://github.com/SNU-VGILab/pokeworld",
+ "embedding": "+/8F/gMH/AIE/wEABQYB//sA+QEF+QT9/AP3/ADn/wACBvf+/f//Bf8JBPz8/P/8+P39+v4DBQgJCggA/wP2AwEJ9gEA/PoH/gcACAD9AQD8/PwDA/7//QICAwkBAgIFAgL5MgH9/wcG+ff3+wIA/QMCAwoEBAD//wYD+AT5BQ0F/QMD9gUABQT7/AMDAQj99QsJAQL/+gL8//0B/wP9//T8AwMA9wAD//v8/P77//zw/QEEB/oBAv35BQEAAf/+AP8D+f/9/v76AwT6AAQE+AsC9/v+BgMBAwH+BfoAAtgA/wEE+wH6Bf4H/gH8BQEDAvcH+vcD8gP8Ffz5/QQC/P4HAAkA/vz6AP30+wH8AAIEAQIJ/vf8+Qj9BwD//fgI/gH5BP/5Bv79BAgD+/oDBAEJCv/9BgIKBvsD9gICAdsACAcBAAX+A/4HAAoB/AQL/gn9CAYU/f8A//sA/vX6BQf9Af8DAAMA/QD+BQQD/PgC+foB/wEHAv8A/gT5DQH+",
+ "votes": 37,
+ "featured_at": "2026-12-07T00:00:00Z",
+ "comments": 3,
+ "stars": 14,
+ "similar": [
+  [
+   "2611.35062",
+   0.8001
+  ]
+ ]
+}

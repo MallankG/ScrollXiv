@@ -1,0 +1,68 @@
+{
+ "id": "2612.09310",
+ "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+ "authors": [
+  "Chengxiang Huang",
+  "Haopeng Zhang",
+  "Rui Dai",
+  "Kaikui Liu",
+  "Xiangxiang Chu",
+  "Piotr Koniusz"
+ ],
+ "abstract": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of these failures: the entropy of the student's generation drops abruptly, sampling becomes nearly deterministic, and the model produces short, degenerate outputs. To mitigate this instability, we introduce Exploration-Calibrated On-policy Self-distillation (ECOS). ECOS estimates each extrapolated target's effect on generation entropy, preserves targets whose entropy reduction remains consistent with the teacher, and recalibrates those that would reduce entropy too aggressively. Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
+ "published_at": "2026-12-06T00:00:00Z",
+ "summary": "We introduce Exploration-Calibrated On-policy Self-distillation (ECOS). Experiments across fifteen task--scale settings show that ECOS achieves superior task performance with improved cross-seed stability.",
+ "topics": [
+  "efficiency",
+  "reinforcement-learning",
+  "theory"
+ ],
+ "code_url": "https://github.com/AMAP-ML/ECOS",
+ "embedding": "+gEE+f8FAAIF/Qr/BAkCBfcFBf0F9v/7/wH9+f3iBvv/AfoC+gX7AAAF/Pv9+/z/9v74+/4GAQYFBv8AAATtAgQJ+gEBBAMDBQYHBwABBPwC+f/+A/4F/AgE/f/+//0BAgb+NAMEAgMD+f39+/78/wD+/wAIAwX+/wIF/AD4+g/8A//7/AP+AP0AAQj+Dgjz9QsEBv37+gH/+vwIAf75/fb8/A4EAQMCAPsCAgH9APv0/v8GBPb/AwH9Avr/AfsCAwH7+Af7/f77Bf4CBAT//gYB/AL+AfwBAgf8AQIAAdr4/wMD/AX/AgP+AvwEA/0DAPoDAwIH8QH7EgAG//sG/PwDAgr8APcBA/v39QD7//oBBv4F9P0A/QP6AQD9/v4D/wb5BAP+CQX+BP////kCCfsFAP0BBP0DBvsG/AIKAt4F/woE/wn8/wH3AgMDAAQK+Qn7AwkVAAT+/f8H9/4ABv0ACgD+AQEH+AX7BQEF/vwAA////AkH+v77+wEHCP3/",
+ "votes": 85,
+ "featured_at": "2026-12-09T00:00:00Z",
+ "comments": 2,
+ "stars": 88,
+ "similar": [
+  [
+   "2612.08251",
+   0.8851
+  ],
+  [
+   "2612.11322",
+   0.8609
+  ],
+  [
+   "2611.34397",
+   0.8598
+  ],
+  [
+   "2612.36522",
+   0.8549
+  ],
+  [
+   "2612.20551",
+   0.8481
+  ],
+  [
+   "2612.10884",
+   0.8467
+  ],
+  [
+   "2612.21487",
+   0.8464
+  ],
+  [
+   "2611.38678",
+   0.8392
+  ],
+  [
+   "2612.24800",
+   0.8233
+  ],
+  [
+   "2612.38896",
+   0.8228
+  ]
+ ]
+}

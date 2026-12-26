@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.070 --> 00:00:01.782
+One loop makes a system better at
+
+00:00:01.782 --> 00:00:02.810
+its task.
+
+00:00:03.045 --> 00:00:04.583
+What if a second loop makes the
+
+00:00:04.583 --> 00:00:05.870
+first loop better?
+
+00:00:06.655 --> 00:00:08.830
+Recurva is a workshop for building
+
+00:00:08.830 --> 00:00:10.300
+and checking these loops.
+
+00:00:10.480 --> 00:00:12.480
+The inner loop improves a tool.
+
+00:00:12.480 --> 00:00:14.130
+The outer loop improves the inner
+
+00:00:14.130 --> 00:00:14.830
+loop.
+
+00:00:15.000 --> 00:00:16.113
+And a hidden test,
+
+00:00:16.113 --> 00:00:17.125
+sealed away,
+
+00:00:17.125 --> 00:00:18.940
+shows if the gain is real.
+
+00:00:19.735 --> 00:00:20.710
+In one test,
+
+00:00:20.710 --> 00:00:22.860
+about finding security bugs,
+
+00:00:22.860 --> 00:00:24.472
+the score rose from about twenty
+
+00:00:24.472 --> 00:00:26.310
+eight percent to forty three.
+
+00:00:26.480 --> 00:00:27.630
+But on a second test,
+
+00:00:27.630 --> 00:00:28.580
+with legal work,
+
+00:00:28.580 --> 00:00:30.060
+there was no clear gain.
+
+00:00:30.825 --> 00:00:32.875
+With bugs, the feedback is clear:
+
+00:00:32.875 --> 00:00:34.175
+the program crashes,
+
+00:00:34.175 --> 00:00:35.330
+or it does not.
+
+00:00:35.530 --> 00:00:36.905
+Without a clear signal,
+
+00:00:36.905 --> 00:00:38.860
+the loop has little to learn from.
+
+00:00:39.690 --> 00:00:41.652
+So self improvement works best
+
+00:00:41.652 --> 00:00:43.228
+when the feedback is honest and
+
+00:00:43.228 --> 00:00:44.010
+clear.
+
+00:00:44.190 --> 00:00:46.315
+And sometimes the inner loop only
+
+00:00:46.315 --> 00:00:47.920
+learned the practice test.

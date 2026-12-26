@@ -1,0 +1,132 @@
+{
+ "id": "2612.39625",
+ "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+ "authors": [
+  "Venus Team",
+  "Weizhi Chen",
+  "Sunhao Dai",
+  "Yong Deng",
+  "Jigang Ding",
+  "Changlong Gao",
+  "Xuanang Gao",
+  "Zhangxuan Gu",
+  "Yuan Guo",
+  "Weitong Huang",
+  "Jianrong Jiang",
+  "Runze Li",
+  "Changle Qu",
+  "Shuheng Shen",
+  "Xinyan Shi",
+  "Minghao Tang",
+  "Qiao Tong",
+  "Guoqing Wang",
+  "Wei Wang",
+  "Xiaofeng Wu",
+  "Hexiong Yang",
+  "Changshuo Zhang",
+  "Yunzhu Zhang",
+  "Beitong Zhou",
+  "Jing Zhou",
+  "Shiwen Cui",
+  "Xinhao Deng",
+  "Xiaohu Du",
+  "Yanrui Du",
+  "Yue Fang",
+  "Zichun Guo",
+  "Chunya Liu",
+  "Yuxuan Liu",
+  "Jianan Ma",
+  "Hongliang Mao",
+  "Yuqi Qing",
+  "Shuo Shao",
+  "Wujun Shi",
+  "Yuhao Sun",
+  "Qiwen Wang",
+  "Ming Wen",
+  "Jialin Wu",
+  "Zhuoer Xu",
+  "Zihan Yan",
+  "Kun Yang",
+  "Sibo Yi",
+  "Shenglin Yin",
+  "Yitong Zhang",
+  "Zhe Zhao",
+  "Jinzhen Lin",
+  "Nanjun Yu",
+  "Wenliang Zeng",
+  "Lianrun Zhang",
+  "Changhua Meng",
+  "Weiqiang Wang"
+ ],
+ "abstract": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+ "published_at": "2026-12-23T00:00:00Z",
+ "summary": "We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety.",
+ "topics": [
+  "agents",
+  "safety"
+ ],
+ "code_url": "https://github.com/inclusionAI/Agent-Venus",
+ "embedding": "9vv9+wD/BgIF/wP6BQf/AvoFCfn//QMC+gIA+vvjAgECAQAB9/wA+gECAP///QYC+PsC9gAIAgEHCv8FAQX2AgUH9P4CAwQFBP4HEQP5CAID+fT/+v4CAQb//wUD/gX+A//4MQf//wUB+wL4AP7/AgP/AQMFAAf+/gAHAAD2AQ7+AwUD/v8G/fv+/wD5Cgb5+goDAPoB+wID/f/9Bf/z/wAA/BD/+P4DAwQD//4A9fz3/gIBAfj+Bvz/Afr9/vwLBAYBAQMB+QMBAfz9APsAAAMJ9/v+APkEBQn+AAINAN37/fn8AAH7//4DAPoDAwEAAfkFAgID7/4CE/oC//0E+vgJAAT/Av4A/vvz+Pv3B/sBAwP7APf8AAf9AwP/+/8H+Qb4Bf71Dv3+A/sAAfsFC/4I/gT8BQIOBQIA+AAG/eECAAj3/Qf+/vsACAEHAP4J/AQAAQYX/gMEA/n/+v0BCfkDBv8DBf4BAQ0ABP34+/0CA/v//gL+CAD8/QMACgb8",
+ "votes": 56,
+ "featured_at": "2026-12-24T00:00:00Z",
+ "comments": 3,
+ "stars": 67,
+ "similar": [
+  [
+   "2601.18491",
+   0.8708
+  ],
+  [
+   "2605.23904",
+   0.857
+  ],
+  [
+   "2612.22634",
+   0.8555
+  ],
+  [
+   "2605.31264",
+   0.8477
+  ],
+  [
+   "2610.14224",
+   0.8454
+  ],
+  [
+   "2612.41368",
+   0.841
+  ],
+  [
+   "2612.31967",
+   0.8403
+  ],
+  [
+   "2605.03042",
+   0.8391
+  ],
+  [
+   "2612.21970",
+   0.8386
+  ],
+  [
+   "2612.35428",
+   0.8378
+  ],
+  [
+   "2612.21234",
+   0.8376
+  ],
+  [
+   "2612.31345",
+   0.832
+  ],
+  [
+   "2612.25636",
+   0.8313
+  ],
+  [
+   "2612.25282",
+   0.8308
+  ]
+ ]
+}

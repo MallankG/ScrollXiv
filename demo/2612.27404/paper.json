@@ -1,0 +1,99 @@
+{
+ "id": "2612.27404",
+ "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+ "authors": [
+  "Jin Hyeon Kim",
+  "Seonghu Jeon",
+  "Hyunkoo Lee",
+  "Tongmin Kim",
+  "Junsu Kim",
+  "MinSeo Kim",
+  "Jiwon Kang",
+  "Junhyeok Choi",
+  "Suhwan Choi",
+  "Jaeyoon Jung",
+  "Woojin Cheong",
+  "Jaeeun Lee",
+  "Kyochul Jang",
+  "Jisang Han",
+  "Hyeongmin Lee",
+  "Yuke Zhu",
+  "Danfei Xu",
+  "Jiajun Wu",
+  "Marc Pollefeys",
+  "Sunghwan Hong",
+  "Youngjae Yu",
+  "Seungryong Kim",
+  "Yunsung Lee"
+ ],
+ "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+ "published_at": "2026-12-16T19:04:53Z",
+ "summary": "We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration.",
+ "topics": [
+  "robotics"
+ ],
+ "code_url": "https://github.com/worv-ai/COOK-E",
+ "embedding": "+AAA/wAGAgED/wX4BAYD/fcEA/wC9gH8+gX5+P3kB/8IAQEHAQACAQEBA/v+Af389P7++AEFBgYHBAP8AwTxBwQD+v0B/f8ECgUDBQH3BP7/AfsB+wYAAQIC+AQBAfr/Af/3N/sCBAAE+wP6AAf6APwEBQMJ/wL6BQcC//33Ag///AgAAAAABgMBAQMH/wb4/gsFAfkCAQYF/AAAAvv3AvsB+QUD9P0AAv4C+wH//AX1BvwF//z//wMCA/wDAv4C/wcDAgT8+f/9AP35Bfv9BgUG+Pz/Bf0FAQb//wMEBt8DAfsD+f/8AgAKAfkF/wL+BPcCAP8C9gT/FPgDAPkI+vkEBg76Af/2/P7z/vz8AP4BAv//+e79//75CAIF+f0M/gb7AgH9CQMDBgEE/vr/CwAAAwf6AP0GAAT/+f4DA90GAQb8AAL8/Pv9BgQGAwAG/QL1/gkU+gIAAPcI+/z/BP8DBv/+AQABAgz9BAIB+vwB/Pn9AAMAA/n3/v8CCAL2",
+ "votes": 50,
+ "featured_at": "2026-12-18T00:00:00Z",
+ "comments": 4,
+ "stars": 23,
+ "similar": [
+  [
+   "2612.15352",
+   0.8874
+  ],
+  [
+   "2612.05701",
+   0.8728
+  ],
+  [
+   "2612.28817",
+   0.8672
+  ],
+  [
+   "2612.18627",
+   0.8671
+  ],
+  [
+   "2612.33998",
+   0.867
+  ],
+  [
+   "2612.37516",
+   0.8631
+  ],
+  [
+   "2611.39809",
+   0.8628
+  ],
+  [
+   "2612.00978",
+   0.8621
+  ],
+  [
+   "2612.21936",
+   0.8611
+  ],
+  [
+   "2612.34004",
+   0.8611
+  ],
+  [
+   "2612.17072",
+   0.8609
+  ],
+  [
+   "2612.28983",
+   0.86
+  ],
+  [
+   "2612.30173",
+   0.8596
+  ],
+  [
+   "2612.24235",
+   0.8588
+  ]
+ ]
+}

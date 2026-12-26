@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.045 --> 00:00:00.970
+You know a name,
+
+00:00:00.970 --> 00:00:02.470
+but it will not come to you.
+
+00:00:02.695 --> 00:00:04.370
+Something like that happens inside
+
+00:00:04.370 --> 00:00:05.840
+AI models too.
+
+00:00:06.650 --> 00:00:08.275
+Ask a question one way,
+
+00:00:08.275 --> 00:00:09.890
+and the model gets it right.
+
+00:00:10.115 --> 00:00:11.190
+Change the wording,
+
+00:00:11.190 --> 00:00:13.080
+and the same fact can vanish.
+
+00:00:13.895 --> 00:00:14.920
+So how do you find hidden
+
+00:00:14.920 --> 00:00:15.820
+knowledge?
+
+00:00:15.820 --> 00:00:18.080
+First, ask in different ways.
+
+00:00:18.345 --> 00:00:20.345
+Next, read the signals inside the
+
+00:00:20.345 --> 00:00:21.195
+model.
+
+00:00:21.195 --> 00:00:22.733
+They can hold facts missing from
+
+00:00:22.733 --> 00:00:23.680
+the answer.
+
+00:00:23.890 --> 00:00:25.290
+Then change one part,
+
+00:00:25.290 --> 00:00:27.440
+and see if the answer changes too.
+
+00:00:28.195 --> 00:00:29.358
+But be careful.
+
+00:00:29.358 --> 00:00:30.870
+A better answer may come from
+
+00:00:30.870 --> 00:00:31.880
+somewhere else.
+
+00:00:32.095 --> 00:00:33.908
+Maybe the question gave a hint,
+
+00:00:33.908 --> 00:00:36.010
+or another model supplied a clue.
+
+00:00:36.835 --> 00:00:39.135
+So a wrong answer does not always
+
+00:00:39.135 --> 00:00:40.910
+mean the model does not know.
+
+00:00:41.135 --> 00:00:42.748
+This paper is a review,
+
+00:00:42.748 --> 00:00:44.285
+so it gathers what other studies
+
+00:00:44.285 --> 00:00:45.090
+found.

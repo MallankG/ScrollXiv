@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.070 --> 00:00:01.770
+Ask a smart robot to pick up a
+
+00:00:01.770 --> 00:00:03.495
+cup, and it may stop to think
+
+00:00:03.495 --> 00:00:04.300
+first.
+
+00:00:04.480 --> 00:00:05.980
+It writes long reasoning before
+
+00:00:05.980 --> 00:00:08.430
+every move, and that takes time.
+
+00:00:09.185 --> 00:00:10.848
+But code already holds much of
+
+00:00:10.848 --> 00:00:11.890
+that thinking.
+
+00:00:12.090 --> 00:00:13.540
+It says where things are,
+
+00:00:13.540 --> 00:00:14.615
+what comes first,
+
+00:00:14.615 --> 00:00:16.080
+and what depends on what.
+
+00:00:16.315 --> 00:00:18.115
+So this robot writes code,
+
+00:00:18.115 --> 00:00:19.640
+with short notes only for what the
+
+00:00:19.640 --> 00:00:21.010
+code cannot say.
+
+00:00:21.795 --> 00:00:23.420
+Each decision takes about one
+
+00:00:23.420 --> 00:00:24.220
+second.
+
+00:00:24.400 --> 00:00:26.312
+It uses at least eighteen times
+
+00:00:26.312 --> 00:00:28.512
+fewer words than a reasoning robot
+
+00:00:28.512 --> 00:00:29.938
+of the same size,
+
+00:00:29.938 --> 00:00:31.010
+and does better.
+
+00:00:31.770 --> 00:00:34.207
+It learned only in simulation.
+
+00:00:34.207 --> 00:00:36.007
+Then it was tested on new tasks
+
+00:00:36.007 --> 00:00:37.290
+and new robots.
+
+00:00:37.470 --> 00:00:39.208
+It succeeded about sixty percent
+
+00:00:39.208 --> 00:00:41.090
+of the time on both tests.
+
+00:00:41.905 --> 00:00:43.980
+So a good way to speed up a robot
+
+00:00:43.980 --> 00:00:45.590
+is to give it less to say.
+
+00:00:45.770 --> 00:00:47.320
+It still fails often,
+
+00:00:47.320 --> 00:00:49.490
+and it trained only in simulation.

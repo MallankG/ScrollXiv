@@ -1,0 +1,73 @@
+{
+ "id": "2612.12272",
+ "title": "Demystifying Thinking With Images",
+ "authors": [
+  "Bingyang Wang",
+  "Xinyan Velocity Yu",
+  "Yunjie Tian",
+  "Haozheng Luo",
+  "Di Fu",
+  "Nuno Vasconcelos",
+  "Yijiang Li"
+ ],
+ "abstract": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
+ "published_at": "2026-12-08T00:00:00Z",
+ "summary": "We demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the...",
+ "topics": [
+  "vision",
+  "reasoning",
+  "theory"
+ ],
+ "code_url": "https://github.com/Irisicy4/DemystifyingTWI",
+ "embedding": "/gL9/wMH/wMDAAL2CgsEAvwCBP4B+QT8/v3/+P7kBwIECPoB+AX8+QH/+/r4/Pv4+fz99PwD+QkDCQUBBgbuBgT//QP+AwAEAwUIAv8AAvcFAgEAAQH5/AP9/v35//0BAv36NP0BB/8B+wH99wb5/AMEBAAG/wQB/wT/+//2Ag///gQA/QIDBAP9/gj+BggB9Q8AAf78BAb6AAED/v3+A/399wr8/vz7//wBAgb++wP1/v8CB/gBBgD8AvgCAP8D/AL/+gMA/gQAAv38/v0BAgcF+P//AAT+CAL9AgP9/Nv7AQIC+wIDBgID/wAAAPwBBvcA/AoC8QQAFv4DBf0J/PkH/ggA/fj+AP309v/6AQL/AgD++vb++f/8AQX8AP4F/gD6AQP+BgIHBwEFAvYBCggCAQX+CfkKAf8F9voEA90GBQUBBwsBAvr4Awr//AMI+Ab9/QYU+gL+AfcHAQABBP79BP4BAgIDAwb9BAMIAfr8AgL//QgABf/5/gT9CAMA",
+ "votes": 127,
+ "featured_at": "2026-12-21T00:00:00Z",
+ "comments": 5,
+ "stars": 3,
+ "similar": [
+  [
+   "2612.13699",
+   0.8927
+  ],
+  [
+   "2612.29446",
+   0.8724
+  ],
+  [
+   "2612.06439",
+   0.8552
+  ],
+  [
+   "2612.09674",
+   0.8549
+  ],
+  [
+   "2612.16368",
+   0.8467
+  ],
+  [
+   "2612.19990",
+   0.8432
+  ],
+  [
+   "2612.19038",
+   0.8414
+  ],
+  [
+   "2612.14240",
+   0.8393
+  ],
+  [
+   "2612.38632",
+   0.8357
+  ],
+  [
+   "2611.31397",
+   0.8353
+  ],
+  [
+   "2612.17346",
+   0.8333
+  ]
+ ]
+}

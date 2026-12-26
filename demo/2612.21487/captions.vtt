@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.040 --> 00:00:01.390
+You get a puzzle wrong.
+
+00:00:01.390 --> 00:00:02.365
+Do you start fresh,
+
+00:00:02.365 --> 00:00:03.940
+or fix your last try?
+
+00:00:04.150 --> 00:00:06.280
+AI models face the same choice.
+
+00:00:07.090 --> 00:00:07.940
+Start fresh,
+
+00:00:07.940 --> 00:00:09.565
+and you get more variety,
+
+00:00:09.565 --> 00:00:10.752
+but you learn nothing from your
+
+00:00:10.752 --> 00:00:11.720
+mistakes.
+
+00:00:11.915 --> 00:00:13.290
+Fix the last try,
+
+00:00:13.290 --> 00:00:14.728
+and you often stay stuck in the
+
+00:00:14.728 --> 00:00:16.090
+same bad idea.
+
+00:00:16.895 --> 00:00:17.495
+This method,
+
+00:00:17.495 --> 00:00:18.570
+called FLEx,
+
+00:00:18.570 --> 00:00:20.157
+runs both and compares them,
+
+00:00:20.157 --> 00:00:21.340
+word by word.
+
+00:00:21.540 --> 00:00:23.253
+The difference shows where the old
+
+00:00:23.253 --> 00:00:24.540
+mistakes are pulling.
+
+00:00:24.750 --> 00:00:26.525
+Then it pushes the other way.
+
+00:00:26.525 --> 00:00:28.500
+No extra training is needed.
+
+00:00:29.265 --> 00:00:30.627
+With eight tries each,
+
+00:00:30.627 --> 00:00:32.102
+it beat fresh starts by about
+
+00:00:32.102 --> 00:00:33.190
+three points.
+
+00:00:33.415 --> 00:00:35.215
+Against fixing old tries,
+
+00:00:35.215 --> 00:00:36.615
+the gain was more than eleven
+
+00:00:36.615 --> 00:00:37.440
+points.
+
+00:00:38.265 --> 00:00:40.252
+So a wrong answer is useful,
+
+00:00:40.252 --> 00:00:41.880
+if you use it as a warning.
+
+00:00:42.090 --> 00:00:43.915
+The price is extra work,
+
+00:00:43.915 --> 00:00:45.190
+since the model has to look at
+
+00:00:45.190 --> 00:00:46.450
+both versions.

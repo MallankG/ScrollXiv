@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.010 --> 00:00:01.510
+If you see the same exam each
+
+00:00:01.510 --> 00:00:03.360
+year, you learn the answers,
+
+00:00:03.360 --> 00:00:04.600
+not the subject.
+
+00:00:04.820 --> 00:00:06.770
+AI models do the same with public
+
+00:00:06.770 --> 00:00:07.610
+tests.
+
+00:00:08.405 --> 00:00:09.830
+So this system runs separate
+
+00:00:09.830 --> 00:00:10.590
+loops.
+
+00:00:10.830 --> 00:00:12.305
+One trains the model,
+
+00:00:12.305 --> 00:00:13.605
+and the other keeps building new
+
+00:00:13.605 --> 00:00:14.500
+tests.
+
+00:00:14.720 --> 00:00:16.520
+The test maker stays separate,
+
+00:00:16.520 --> 00:00:18.240
+so the training cannot peek.
+
+00:00:19.010 --> 00:00:20.360
+The questions change,
+
+00:00:20.360 --> 00:00:22.110
+and they cover many skills.
+
+00:00:22.290 --> 00:00:23.890
+The model never sees them,
+
+00:00:23.890 --> 00:00:25.365
+and a few stay fixed,
+
+00:00:25.365 --> 00:00:27.190
+so you can compare over time.
+
+00:00:27.940 --> 00:00:29.702
+They used it to improve a middle
+
+00:00:29.702 --> 00:00:30.840
+sized model.
+
+00:00:31.030 --> 00:00:32.655
+The gains carried over to public
+
+00:00:32.655 --> 00:00:34.880
+tests, like ninety eight on one
+
+00:00:34.880 --> 00:00:36.450
+about long texts.
+
+00:00:37.265 --> 00:00:39.552
+So the best way to teach an AI may
+
+00:00:39.552 --> 00:00:41.128
+be a teacher who keeps changing
+
+00:00:41.128 --> 00:00:42.160
+the exam.
+
+00:00:42.400 --> 00:00:44.075
+So far it was shown at one model
+
+00:00:44.075 --> 00:00:44.890
+size.
